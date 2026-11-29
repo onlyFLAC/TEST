@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-29 18:16">
+<fm_catalog date="2026-11-29 18:45">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7411,18 +7411,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>860</price>
-      </offer>
-      <offer sku="00000011214">
-        <name>Шнек для мотобуров, грунт, d=150 мм, однозаходный, ЗУБР</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373306921</barcode>
-          <barcode>4606373317187</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14519</price>
       </offer>
       <offer sku="00000011256">
         <name>Шнур Сибин капрон 1.5 мм 100 м 50526</name>

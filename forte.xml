@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-29 18:45">
+<fm_catalog date="2026-11-29 19:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22256,17 +22256,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>48730</price>
-      </offer>
-      <offer sku="УТ-00060279">
-        <name>Смеситель Frap для кухни F40994-6 Черный из нержавеющий стали</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477623486</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21760</price>
       </offer>
       <offer sku="УТ-00060281">
         <name>Смеситель для кухни Frap оружейная сталь F40899-9</name>

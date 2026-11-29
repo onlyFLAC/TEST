@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-29 21:12">
+<fm_catalog date="2026-11-29 21:42">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -17006,14 +17006,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37880</price>
-      </offer>
-      <offer sku="00000069984">
-        <name>55 Передний мост (20X158) для тележки гидравлической DB (Shaft 20X158), шт</name>
-        <vendor>TOR</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2400</price>
       </offer>
       <offer sku="00000070234">
         <name>Стяжка цепная TOR R 6-8 мм 1179 кг (2600 lbs, талреп с храповиком), шт</name>

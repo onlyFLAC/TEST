@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 02:06">
+<fm_catalog date="2026-11-30 02:35">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10112,17 +10112,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>25900</price>
-      </offer>
-      <offer sku="00000024802">
-        <name>Рубанок сетевой ALTECO PL 650 30123</name>
-        <vendor>ALTECO</vendor>
-        <barcodes>
-          <barcode>4870216454302</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28500</price>
       </offer>
       <offer sku="00000024804">
         <name>Сабельная пила RS 0514 ALTECO</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-29 20:43">
+<fm_catalog date="2026-11-29 21:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -16380,17 +16380,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2110</price>
-      </offer>
-      <offer sku="00000064157">
-        <name>Вешалка настенная ЗМИ ''Норма 5'' Белый</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610093785225</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2050</price>
       </offer>
       <offer sku="00000064165">
         <name>Вешалка настенная ЗМИ "ДРУЖБА 4" ВН319 серая</name>

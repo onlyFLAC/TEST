@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 04:04">
+<fm_catalog date="2026-11-30 04:33">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -6602,17 +6602,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8820</price>
-      </offer>
-      <offer sku="00000008708">
-        <name>Нож складной STAYER 75 мм 47600-1_z01</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229120276</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3191</price>
       </offer>
       <offer sku="00000008752">
         <name>Нож сапожный, 180 мм, ЗУБР</name>

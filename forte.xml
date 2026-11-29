@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-29 16:19">
+<fm_catalog date="2026-11-29 16:48">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4135,17 +4135,6 @@
         </pickup-options>
         <price>39990</price>
       </offer>
-      <offer sku="УТ-00028793">
-        <name>Вешалка настенная ЗМИ "ТОРОНТО 5" графит ВНТ5 ГР</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610195633110</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4970</price>
-      </offer>
       <offer sku="УТ-00028794">
         <name>Вешалка настенная ЗМИ "ТОРОНТО 7" ВНТ7 графит</name>
         <vendor>ЗМИ</vendor>
@@ -8128,17 +8117,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7490</price>
-      </offer>
-      <offer sku="00000015066">
-        <name>Лом-гвоздодер Сибртех 600х25х12 мм 25243</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4044996140094</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4190</price>
       </offer>
       <offer sku="00000015068">
         <name>Лом-гвоздодёр мини, 250x21x9мм// Gross</name>
@@ -16478,17 +16456,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13380</price>
-      </offer>
-      <offer sku="00000064189">
-        <name>Подставка для обуви ЗМИ "АЛЬФА 23" ПДОА23 белая</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610093787588</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9840</price>
       </offer>
       <offer sku="00000064191">
         <name>Подставка для обуви с сиденьем ЗМИ "АЛЬФА 23" ПДОА23С белая (ПДОСС89)</name>

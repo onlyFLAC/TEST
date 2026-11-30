@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 07:59">
+<fm_catalog date="2026-11-30 08:28">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -593,6 +593,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13964</price>
+      </offer>
+      <offer sku="УТ-00005412">
+        <name>Лестница-стремянка двусторонняя Nika ННДС4</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111503631</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17396</price>
       </offer>
       <offer sku="УТ-00005413">
         <name>Корзина для белья на металлокаркасе Nika HSC3/1 бамбук</name>
@@ -10102,6 +10113,17 @@
         </pickup-options>
         <price>25900</price>
       </offer>
+      <offer sku="00000024802">
+        <name>Рубанок сетевой ALTECO PL 650 30123</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870216454302</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>28500</price>
+      </offer>
       <offer sku="00000024804">
         <name>Сабельная пила RS 0514 ALTECO</name>
         <vendor>ALTECO</vendor>
@@ -15553,6 +15575,17 @@
         </pickup-options>
         <price>11195</price>
       </offer>
+      <offer sku="00000059133">
+        <name>Вешалка с полкой 80 ЗМИ Белый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093784785</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7410</price>
+      </offer>
       <offer sku="00000059139">
         <name>Вешалка настенная ЗМИ "НОРМА 3" ВН64 черная</name>
         <vendor>ЗМИ</vendor>
@@ -19677,6 +19710,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>19190</price>
+      </offer>
+      <offer sku="УТ-00045165">
+        <name>Двигатель для аккумуляторной дрели-шуруповерта BOSCH 1607000C5K</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952057743</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8888</price>
       </offer>
       <offer sku="УТ-00045173">
         <name>Комплект угольных щеток BOSCH 1617014126</name>

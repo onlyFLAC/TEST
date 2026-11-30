@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 08:57">
+<fm_catalog date="2026-11-30 09:27">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10856,6 +10856,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>20500</price>
+      </offer>
+      <offer sku="00000031906">
+        <name>Стремянка односторонняя KRAUSE SOLIDY 5 ступ. 126238</name>
+        <vendor>Krause</vendor>
+        <barcodes>
+          <barcode>4009199126238</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>48000</price>
       </offer>
       <offer sku="00000031981">
         <name>Сейф VALBERG ASM-120 Т</name>

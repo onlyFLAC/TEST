@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 11:54">
+<fm_catalog date="2026-11-30 12:23">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -16405,7 +16405,7 @@
         <price>2780</price>
       </offer>
       <offer sku="00000063684">
-        <name>Уплотнитель резиновый, 12 м, профиль "D", коричневый// Сибртех</name>
+        <name>Уплотнитель резиновый для окон и дверей Сибртех 12 м, профиль "D", коричневый 88910</name>
         <vendor>Сибртех</vendor>
         <barcodes>
           <barcode>4044996198392</barcode>
@@ -19538,17 +19538,6 @@
         </pickup-options>
         <price>50781</price>
       </offer>
-      <offer sku="УТ-00002495">
-        <name>ACTP 60 - Электрический насос 220В для ДТ и керосина</name>
-        <vendor>Petropump</vendor>
-        <barcodes>
-          <barcode>4631163809214</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>52842</price>
-      </offer>
       <offer sku="УТ-00002496">
         <name>DCTP-24 - Погружной насос 24В для ДТ и воды</name>
         <vendor>Petropump</vendor>
@@ -22155,7 +22144,7 @@
         <price>54340</price>
       </offer>
       <offer sku="УТ-00059847">
-        <name>Перфоратор аккумуляторный Bosch GBH 18V-18 Без ЗУ и АКБ 0611927000</name>
+        <name>Перфоратор аккумуляторный BOSCH GBH 18V-18 0611927000 (без АКБ и ЗУ)</name>
         <vendor>BOSCH</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>

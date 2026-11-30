@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 10:55">
+<fm_catalog date="2026-11-30 11:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5119,6 +5119,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1490</price>
+      </offer>
+      <offer sku="00000004157">
+        <name>Водосгон ЗУБР "Мастер", 160мм</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373132209</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>990</price>
       </offer>
       <offer sku="00000004252">
         <name>Герметик силиконовый ЗУБР "ЭКСПЕРТ" белый универсальный 280 мл 41233-0</name>
@@ -21293,6 +21304,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>23989</price>
+      </offer>
+      <offer sku="УТ-00056072">
+        <name>ЗУБР КОБАЛЬТ 6-30мм, 13 ступеней, винтовая проточка, сверло ступенчатое, ПРОФЕССИОНАЛ (29674-6-30-13)</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19920</price>
       </offer>
       <offer sku="УТ-00056077">
         <name>KRAFTOOL COBALT 3 шт., 4-32мм, азотирование, винтовая спираль, набор сверл ступенчатых(29691-4-32-H3)</name>

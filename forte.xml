@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 15:48">
+<fm_catalog date="2026-11-30 16:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23555,6 +23555,14 @@
         </pickup-options>
         <price>2933</price>
       </offer>
+      <offer sku="УТ-00064837">
+        <name>Нож с сегментированным лезвием ЗУБР ПРО-25 09175</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3640</price>
+      </offer>
       <offer sku="УТ-00064869">
         <name>Трещотка реверсивная Kraftool 1/4" 150 мм 25890</name>
         <vendor>KRAFTOOL</vendor>
@@ -24827,17 +24835,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6990</price>
-      </offer>
-      <offer sku="УТ-00087349">
-        <name>Пылесос строительный TT ПС-25/1600</name>
-        <vendor>Total Tools</vendor>
-        <barcodes>
-          <barcode>4870024325498</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>31500</price>
       </offer>
       <offer sku="УТ-00087376">
         <name>Шланг морозостойкий TT "Эластик" ШВ-20/12</name>

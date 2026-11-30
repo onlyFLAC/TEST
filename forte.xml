@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 16:47">
+<fm_catalog date="2026-11-30 17:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4085,6 +4085,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12852</price>
+      </offer>
+      <offer sku="УТ-00026340">
+        <name>Сушилка напольная Nika СБ1/Б белый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075832558</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7000</price>
       </offer>
       <offer sku="УТ-00026626">
         <name>Машина снегоуборочная ALTECO SBG 318 59924</name>

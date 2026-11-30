@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 08:28">
+<fm_catalog date="2026-11-30 08:57">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -6163,18 +6163,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4800</price>
-      </offer>
-      <offer sku="00000007634">
-        <name>Набор сегментированных лезвий Olfa 9 мм 10 шт. OL-ABB-10B</name>
-        <vendor>Olfa</vendor>
-        <barcodes>
-          <barcode>0091511501117</barcode>
-          <barcode>091511501117</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2990</price>
       </offer>
       <offer sku="00000007682">
         <name>Леска для триммера КРУГ 2.0 мм 15 м ЗУБР</name>

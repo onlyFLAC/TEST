@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 21:12">
+<fm_catalog date="2026-11-30 21:41">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -193,17 +193,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>55200</price>
-      </offer>
-      <offer sku="УТ-00003976">
-        <name>Мультиметр цифровой CROWN CT44051</name>
-        <vendor>CROWN</vendor>
-        <barcodes>
-          <barcode>7640177426468</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7990</price>
       </offer>
       <offer sku="УТ-00003991">
         <name>Перфоратор электрический Crown SDS+ CT18211 BMC без аксессуаров</name>
@@ -22609,17 +22598,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>10200</price>
-      </offer>
-      <offer sku="УТ-00060532">
-        <name>Доска гладильная Nika Н5 (в ассортименте)</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075830073</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8899</price>
       </offer>
       <offer sku="УТ-00060540">
         <name>Этажерка Nika ЭТ4/А коричневый</name>

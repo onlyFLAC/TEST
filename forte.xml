@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 21:41">
+<fm_catalog date="2026-11-30 22:11">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -25885,17 +25885,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4630</price>
-      </offer>
-      <offer sku="УТ-00091618">
-        <name>Отвертка короткая BOSCH 6 предметов 1600A032UK</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4053423301755</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6750</price>
       </offer>
       <offer sku="УТ-00091625">
         <name>Молоток слесарный BOSCH 300 г 1600A032UW</name>

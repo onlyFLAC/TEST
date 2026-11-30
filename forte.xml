@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 09:27">
+<fm_catalog date="2026-11-30 09:56">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -18294,17 +18294,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9020</price>
-      </offer>
-      <offer sku="УТ-00000558">
-        <name>ЗУБР 12 л бак, опрыскиватель аккумуляторный, 12В, 8Ач</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373404054</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22526</price>
       </offer>
       <offer sku="УТ-00000565">
         <name>УШМ ЗУБР, УШМ-125-1005, 125 мм, 1000 Вт</name>

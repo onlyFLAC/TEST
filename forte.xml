@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 10:26">
+<fm_catalog date="2026-11-30 10:55">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12115,6 +12115,17 @@
         </pickup-options>
         <price>63230</price>
       </offer>
+      <offer sku="00000032984">
+        <name>Пылесос аккумуляторный Bosch GAS 12V Без ЗУ И АКБ</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140773188</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>36850</price>
+      </offer>
       <offer sku="00000033015">
         <name>Рубанок аккумуляторный BOSCH GHO 18 V-LI SOLO 06015A0300</name>
         <vendor>BOSCH</vendor>
@@ -13048,17 +13059,6 @@
         </pickup-options>
         <price>2790</price>
       </offer>
-      <offer sku="00000035405">
-        <name>Набор пилок для ножовочных пил Bosch S1531L 240 мм 5 шт. 2608650676</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140016056</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7350</price>
-      </offer>
       <offer sku="00000035409">
         <name>Набор сабельных пилок Bosch S1542K 2 шт. 2608650681</name>
         <vendor>BOSCH</vendor>
@@ -13201,6 +13201,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1790</price>
+      </offer>
+      <offer sku="00000035537">
+        <name>Бур по бетону BOSCH SDS+ 10x200x260 мм 2608680275</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>6949509205940</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1496</price>
       </offer>
       <offer sku="00000035540">
         <name>Бур по бетону BOSCH SDS+ 12x100x160 мм 2608680277</name>
@@ -14060,6 +14071,17 @@
         </pickup-options>
         <price>4624</price>
       </offer>
+      <offer sku="00000036919">
+        <name>ПАЗОВАЯ ФРЕЗА 16/12</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140420297</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6532</price>
+      </offer>
       <offer sku="00000036922">
         <name>Фреза пазовая Bosch 12х30 мм 2608628470</name>
         <vendor>BOSCH</vendor>
@@ -14207,6 +14229,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3197</price>
+      </offer>
+      <offer sku="00000038457">
+        <name>Диск алмазный Bosch ECO Universal (125х22.2 мм) 2608615028</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140857055</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3520</price>
       </offer>
       <offer sku="00000038459">
         <name>Диск алмазный BOSCH 180х22.2 мм 2608615030</name>
@@ -14373,6 +14406,17 @@
         </pickup-options>
         <price>3020</price>
       </offer>
+      <offer sku="00000039034">
+        <name>10 HSS PointTeQ Сверл 6.0mm BOSCH</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140907378</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2996</price>
+      </offer>
       <offer sku="00000039074">
         <name>Набор сверл по металлу BOSCH 10 мм 10 шт. 2608577268</name>
         <vendor>BOSCH</vendor>
@@ -14526,6 +14570,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6109</price>
+      </offer>
+      <offer sku="00000039617">
+        <name>Набор бумажных мешков BOSCH для UniversalVac 15 5 шт. 2609256F32</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140912334</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5790</price>
       </offer>
       <offer sku="00000039618">
         <name>Набор бумажных мешков Bosch для AdvancedVac 20 5 шт. 2609256F33</name>
@@ -15092,6 +15147,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1890</price>
+      </offer>
+      <offer sku="00000042385">
+        <name>Набор пилок для сабельной пилы по дереву Bosch S1131L 2шт. 2609256702</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140390590</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3690</price>
       </offer>
       <offer sku="00000042407">
         <name>Автосигнализация SL A93 V2 2CAN+2LIN</name>
@@ -21537,6 +21603,17 @@
         </pickup-options>
         <price>151000</price>
       </offer>
+      <offer sku="УТ-00058679">
+        <name>Отрезной круг Standard for Metal 180x1,6мм ECO, прямой</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952631363</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>980</price>
+      </offer>
       <offer sku="УТ-00058697">
         <name>Прокладка STIHL 41403528100</name>
         <vendor>STIHL</vendor>
@@ -22087,6 +22164,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>88100</price>
+      </offer>
+      <offer sku="УТ-00059852">
+        <name>Диск отрезной по металлу BOSCH 125х22.2 мм 2608619768</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952631356</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>266</price>
       </offer>
       <offer sku="УТ-00059861">
         <name>Душевая система Frap F2491-3 Золотой Сатин</name>
@@ -23087,6 +23175,17 @@
         </pickup-options>
         <price>8800</price>
       </offer>
+      <offer sku="УТ-00063818">
+        <name>Уровень строительный магнитный Bosch 60 см 1600A01V3Y</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952523668</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13610</price>
+      </offer>
       <offer sku="УТ-00063819">
         <name>Сумка для инструмента с набором Bosch 1600A02H5B</name>
         <vendor>BOSCH</vendor>
@@ -23164,6 +23263,39 @@
         </pickup-options>
         <price>18760</price>
       </offer>
+      <offer sku="УТ-00063830">
+        <name>Клещи переставные (водяные) Bosch 1600A027PR</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952614205</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>10550</price>
+      </offer>
+      <offer sku="УТ-00063831">
+        <name>Ключ разводной Bosch 1600A02W7R</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423250534</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6450</price>
+      </offer>
+      <offer sku="УТ-00063832">
+        <name>Набор шестигранников BOSCH 9 шт 1600A02BX9</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952643298</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7030</price>
+      </offer>
       <offer sku="УТ-00063835">
         <name>Набор отверток BOSCH 8 шт. 1600A02BX8</name>
         <vendor>BOSCH</vendor>
@@ -23207,6 +23339,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7030</price>
+      </offer>
+      <offer sku="УТ-00063841">
+        <name>Рулетка измерительная BOSCH 3 м 19 мм 1600A027PJ</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952614144</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4110</price>
       </offer>
       <offer sku="УТ-00063882">
         <name>Видеорегистратор Neoline Flash 2K Wi-Fi</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 09:56">
+<fm_catalog date="2026-11-30 10:26">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12189,6 +12189,17 @@
         </pickup-options>
         <price>14888</price>
       </offer>
+      <offer sku="00000033229">
+        <name>X-LOCK Алмазный диск Standard for Universal 125 x 22,23 x 1,6 x 10мм</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140933834</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6032</price>
+      </offer>
       <offer sku="00000033316">
         <name>Зубило пиковое BOSCH SDS-max 250 мм 1618600005</name>
         <vendor>BOSCH</vendor>
@@ -12718,6 +12729,28 @@
         </pickup-options>
         <price>3165</price>
       </offer>
+      <offer sku="00000034625">
+        <name>Пилка для лобзика по дереву (74 мм; 5 шт.) Bosch HCS T 101 D 2608630032</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140006804</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2690</price>
+      </offer>
+      <offer sku="00000034630">
+        <name>5 ЛОБЗИКОВЫХ ПИЛОК T 119 ВО, HCS</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140006941</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2356</price>
+      </offer>
       <offer sku="00000034632">
         <name>Набор лобзиковых пилок BOSCH T101D 3 шт. 2608630558</name>
         <vendor>BOSCH</vendor>
@@ -12740,6 +12773,17 @@
         </pickup-options>
         <price>2465</price>
       </offer>
+      <offer sku="00000034644">
+        <name>Набор лобзиковых пилок BOSCH T118А 5 шт. 2608631013</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140007290</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2711</price>
+      </offer>
       <offer sku="00000034646">
         <name>Набор лобзиковых пилок Bosch T127D 5 шт. 2608631017</name>
         <vendor>BOSCH</vendor>
@@ -12750,6 +12794,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3134</price>
+      </offer>
+      <offer sku="00000034679">
+        <name>5 ЛОБЗИКОВЫХ ПИЛОК T 344 DP, HCS</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140264198</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4384</price>
       </offer>
       <offer sku="00000034687">
         <name>Набор лобзиковых пилок BOSCH T101BF 5 шт. 2608634234</name>
@@ -12828,6 +12883,17 @@
         </pickup-options>
         <price>19383</price>
       </offer>
+      <offer sku="00000034947">
+        <name>Бумажный мешок для сух.пыли д/GAS 35</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140713580</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14238</price>
+      </offer>
       <offer sku="00000034953">
         <name>Мешок-пылесборник для сух/влаж. пыли д/GAS 35+55</name>
         <vendor>BOSCH</vendor>
@@ -12838,6 +12904,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>29665</price>
+      </offer>
+      <offer sku="00000035089">
+        <name>Лента шурупов Bosch 38 мм G 3.9x30 мм 1000 шт. 2608000553</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140688338</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13500</price>
       </offer>
       <offer sku="00000035161">
         <name>Нож сегментированный BOSCH STARLOCK 2608661693</name>
@@ -12970,6 +13047,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2790</price>
+      </offer>
+      <offer sku="00000035405">
+        <name>Набор пилок для ножовочных пил Bosch S1531L 240 мм 5 шт. 2608650676</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140016056</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7350</price>
       </offer>
       <offer sku="00000035409">
         <name>Набор сабельных пилок Bosch S1542K 2 шт. 2608650681</name>
@@ -13135,6 +13223,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2778</price>
+      </offer>
+      <offer sku="00000035567">
+        <name>Бур по бетону BOSCH SDS+ 6х150/210 мм 2608833779</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>6949509223326</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2190</price>
       </offer>
       <offer sku="00000035568">
         <name>Сверло SDS plus-5X 6x200x260</name>
@@ -13477,6 +13576,17 @@
         </pickup-options>
         <price>987</price>
       </offer>
+      <offer sku="00000036272">
+        <name>Сверло по металлу BOSCH 4 мм 2608585846</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140520812</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1286</price>
+      </offer>
       <offer sku="00000036274">
         <name>Сверло по металлу BOSCH 4.2 мм 2608585848</name>
         <vendor>BOSCH</vendor>
@@ -13641,6 +13751,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24076</price>
+      </offer>
+      <offer sku="00000036337">
+        <name>Набор сверл по металлу BOSCH 3 мм 2 шт. 2608585911</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140521468</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1390</price>
       </offer>
       <offer sku="00000036344">
         <name>Сверло по металлу BOSCH 4.2 мм 2608585918</name>
@@ -13905,6 +14026,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4867</price>
+      </offer>
+      <offer sku="00000036891">
+        <name>ФРЕЗА ПАЗОВАЯ 5/13 MM</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140358392</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2921</price>
       </offer>
       <offer sku="00000036900">
         <name>Фреза пазовая прямая по дереву BOSCH 8х15х20 мм 2608628387</name>
@@ -25406,6 +25538,14 @@
         </pickup-options>
         <price>13590</price>
       </offer>
+      <offer sku="УТ-00091574">
+        <name>Трубный ключ S-образный BOSCH 420 мм, 45° 1600A02W3T</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>22750</price>
+      </offer>
       <offer sku="УТ-00091575">
         <name>Трубный ключ угловой BOSCH 420 мм, 90° 1600A02W3V</name>
         <vendor>BOSCH</vendor>
@@ -25590,6 +25730,14 @@
         </pickup-options>
         <price>12100</price>
       </offer>
+      <offer sku="УТ-00091612">
+        <name>Пила японская BOSCH Kataba 270 мм 1600A02ZB6</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>10740</price>
+      </offer>
       <offer sku="УТ-00091613">
         <name>Японская пила Dozuki BOSCH 270 мм 1600A02ZB7</name>
         <vendor>BOSCH</vendor>
@@ -25661,6 +25809,33 @@
         </pickup-options>
         <price>8890</price>
       </offer>
+      <offer sku="УТ-00091637">
+        <name>Трещотка 1/4" BOSCH 1600A032VA</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423302370</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5530</price>
+      </offer>
+      <offer sku="УТ-00091639">
+        <name>Плоскогубцы удлиненные BOSCH 180 мм 1600A032VC</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5640</price>
+      </offer>
+      <offer sku="УТ-00091641">
+        <name>Ключ сантехнический BOSCH 8", 0-32 мм 1600A032VF</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5710</price>
+      </offer>
       <offer sku="УТ-00091642">
         <name>Рулетка BOSCH 5 м 1600A03318</name>
         <vendor>BOSCH</vendor>
@@ -25668,6 +25843,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7800</price>
+      </offer>
+      <offer sku="УТ-00091643">
+        <name>Ножовка BOSCH 300 мм, с 3 дополнительными лезвиями 1600A033BK</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13400</price>
       </offer>
       <offer sku="УТ-00091738">
         <name>Bosch обратный клапан 1607000F50 1 шт</name>
@@ -25952,6 +26135,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24530</price>
+      </offer>
+      <offer sku="УТ-00095267">
+        <name>Мультитул BOSCH 16-в-1 1600A02Z98</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423254082</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12030</price>
       </offer>
       <offer sku="УТ-00095668">
         <name>Насос центробежный ALTECO CHF 1500-50 CB</name>

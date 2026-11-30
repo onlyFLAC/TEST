@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-11-30 22:11">
+<fm_catalog date="2026-11-30 22:40">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22262,14 +22262,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>103900</price>
-      </offer>
-      <offer sku="УТ-00059962">
-        <name>Смеситель GAPPO с гигиеническим душем G7217-9 оружейная сталь встраиваемый</name>
-        <vendor>GAPPO</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>54300</price>
       </offer>
       <offer sku="УТ-00059964">
         <name>Смеситель с гигиеническим душем GAPPO черный G7217-6</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 12:50">
+<fm_catalog date="2026-12-01 13:20">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23030,6 +23030,14 @@
         </pickup-options>
         <price>10860</price>
       </offer>
+      <offer sku="УТ-00058661">
+        <name>Диск алмазный 125 мм. Hard Tiles Плетенка с утолщенным центром "STONEBERG"</name>
+        <vendor>STONEBERG</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4990</price>
+      </offer>
       <offer sku="УТ-00058679">
         <name>Отрезной круг Standard for Metal 180x1,6мм ECO, прямой</name>
         <vendor>BOSCH</vendor>
@@ -25993,14 +26001,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24890</price>
-      </offer>
-      <offer sku="УТ-00075750">
-        <name>Ручка битодержатель с функцией трещотки Wera 05051493001</name>
-        <vendor>Wera</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>20790</price>
       </offer>
       <offer sku="УТ-00075771">
         <name>Коляска комбинированная Nika "НАШИ ДЕТКИ 3-1К" НДТ3-1К/2 с облачками голубой</name>

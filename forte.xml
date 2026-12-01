@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 08:55">
+<fm_catalog date="2026-12-01 09:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2169,6 +2169,17 @@
         </pickup-options>
         <price>94000</price>
       </offer>
+      <offer sku="УТ-00022131">
+        <name>Бензопила Husqvarna 120 Mark II 967 86 19-06</name>
+        <vendor>Husqvarna</vendor>
+        <barcodes>
+          <barcode>7391736617178</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>105000</price>
+      </offer>
       <offer sku="УТ-00022145">
         <name>Бензопила 555 15 ; 0.325 1.5 64DL S35G X-Cut HSM X-Force</name>
         <vendor>Husqvarna</vendor>
@@ -2393,6 +2404,17 @@
         </pickup-options>
         <price>57000</price>
       </offer>
+      <offer sku="УТ-00022464">
+        <name>Топор универсальный Husqvarna 65 см, 0.85 кг 576 92 62-01</name>
+        <vendor>Husqvarna</vendor>
+        <barcodes>
+          <barcode>7391883620687</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>53000</price>
+      </offer>
       <offer sku="УТ-00022468">
         <name>Топор-колун 80см 2,5кг</name>
         <vendor>Husqvarna</vendor>
@@ -2443,6 +2465,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37000</price>
+      </offer>
+      <offer sku="УТ-00022528">
+        <name>Очки защитные Husqvarna Yellow X</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11500</price>
       </offer>
       <offer sku="УТ-00022534">
         <name>ПЕРЧАТКИ HUSQVARNA FUNCTIONAL 16 CLASS 0 С ЗАЩИТОЙ ОТ ПОРЕЗОВ Р.9</name>
@@ -20124,6 +20154,17 @@
         </pickup-options>
         <price>7200</price>
       </offer>
+      <offer sku="УТ-00048211">
+        <name>Масло для цепных пил Husqvarna 2Т 0.1 л 587 80 85-01</name>
+        <vendor>Husqvarna</vendor>
+        <barcodes>
+          <barcode>7393089245848</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1400</price>
+      </offer>
       <offer sku="УТ-00048213">
         <name>Смазка редуктора 225г Husqvarna 502 51 27-01</name>
         <vendor>Husqvarna</vendor>
@@ -24629,6 +24670,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4400</price>
+      </offer>
+      <offer sku="УТ-00085493">
+        <name>Набор напильников Husqvarna 4.5 мм 3 шт. 597 35 55-01</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3300</price>
       </offer>
       <offer sku="УТ-00085497">
         <name>Напильник плоский Husqvarna 6" 505 69 81-60</name>

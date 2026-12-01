@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 17:46">
+<fm_catalog date="2026-12-01 18:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5756,17 +5756,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1780</price>
-      </offer>
-      <offer sku="00000006307">
-        <name>Станок заточной для пильных цепей ЗУБР СЦ-200</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373358104</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>25210</price>
       </offer>
       <offer sku="00000006312">
         <name>Домкрат подкатной гидравлический ЗУБР Т-30-К 2 т 43053-2-K</name>

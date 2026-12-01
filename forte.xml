@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 16:47">
+<fm_catalog date="2026-12-01 17:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10616,7 +10616,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>30520</price>
+        <price>29590</price>
       </offer>
       <offer sku="00000027594">
         <name>Аккумулятор DeWALT 18V 5.0Ah XR DCB184-XJ</name>
@@ -10627,7 +10627,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>59700</price>
+        <price>55790</price>
       </offer>
       <offer sku="00000027671">
         <name>Бур по бетону DeWALT XLR SDS-Plus 10х250х310 мм DT8931</name>
@@ -18270,7 +18270,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>110210</price>
+        <price>99090</price>
       </offer>
       <offer sku="00000074985">
         <name>Шлифмашина угловая (болгарка) DeWALT DWE4157</name>
@@ -20303,7 +20303,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>142360</price>
+        <price>126590</price>
       </offer>
       <offer sku="УТ-00045515">
         <name>Эмаль ПФ-115 вишнева 2,6кг Оптима_(8668)</name>
@@ -22644,7 +22644,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>257170</price>
+        <price>224990</price>
       </offer>
       <offer sku="УТ-00057354">
         <name>Бесщеточная аккумуляторная мини пила CMC 21-15 BL Solo ALTECO, шт</name>
@@ -22652,7 +22652,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>19900</price>
+        <price>19890</price>
       </offer>
       <offer sku="УТ-00057357">
         <name>Аккумуляторный триммер CT 21-25 Solo ALTECO, шт</name>

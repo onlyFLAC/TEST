@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 14:19">
+<fm_catalog date="2026-12-01 14:49">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5010,17 +5010,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2790</price>
-      </offer>
-      <offer sku="00000002618">
-        <name>Сверло по дереву STAYER 13 мм 2942-150-13_z02</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229124465</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>767</price>
       </offer>
       <offer sku="00000002740">
         <name>STAYER 6-20мм, 8 ступеней, сверло ступенчатое, сталь HSS</name>

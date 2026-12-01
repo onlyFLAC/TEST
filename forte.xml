@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 14:49">
+<fm_catalog date="2026-12-01 15:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2249,7 +2249,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>85790</price>
+        <price>85300</price>
       </offer>
       <offer sku="УТ-00021970">
         <name>Генератор бензиновый Husqvarna G3200P 967 66 51-02</name>
@@ -8047,7 +8047,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>78866</price>
+        <price>73866</price>
       </offer>
       <offer sku="00000014296">
         <name>Бетоносмеситель Denzel B-200 95424</name>
@@ -8344,7 +8344,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>390</price>
+        <price>135</price>
       </offer>
       <offer sku="00000016107">
         <name>Уголок оконный Сибртех 50х50 мм 46514</name>
@@ -8355,7 +8355,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>140</price>
+        <price>148</price>
       </offer>
       <offer sku="00000016193">
         <name>Набор пружин 5,5х17, 5,5х38, 6,5х10, 7х12,5, 7х19, 9х35, 9,5х16, 9,5х19 мм, 200 предм.// Сибртех</name>
@@ -8544,7 +8544,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4590</price>
+        <price>4500</price>
       </offer>
       <offer sku="00000016752">
         <name>Лопата снеговая без черенка Сибртех 420х425 мм 61430</name>
@@ -9639,7 +9639,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>790</price>
+        <price>400</price>
       </offer>
       <offer sku="00000022405">
         <name>Лента клейкая противоскользящая, c фотолюминисцентной полосой 50 мм. х 5м.// Matrix</name>
@@ -9705,7 +9705,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>590</price>
+        <price>500</price>
       </offer>
       <offer sku="00000022495">
         <name>Изоленте Сибртех белая 19 мм 20 м 88798</name>
@@ -9716,7 +9716,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>308</price>
+        <price>420</price>
       </offer>
       <offer sku="00000022510">
         <name>Фумлента Сибртех 25мм 10 м 88892</name>
@@ -9760,7 +9760,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4546</price>
+        <price>4995</price>
       </offer>
       <offer sku="00000022702">
         <name>Фонарь светодиодный Stern 18+1 LED SoS 3хААА 90522</name>

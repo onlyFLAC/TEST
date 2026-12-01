@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 08:26">
+<fm_catalog date="2026-12-01 08:55">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -24691,6 +24691,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3999</price>
+      </offer>
+      <offer sku="УТ-00085796">
+        <name>Краскораспылитель WAGNER Finish Contol 3500 Plus 2477391</name>
+        <vendor>WAGNER</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>223400</price>
       </offer>
       <offer sku="УТ-00087281">
         <name>Колесо для мотоблока правое TT 4.00-8 4870024326877</name>

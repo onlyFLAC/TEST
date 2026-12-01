@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 15:48">
+<fm_catalog date="2026-12-01 16:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2270,17 +2270,6 @@
         </pickup-options>
         <price>94000</price>
       </offer>
-      <offer sku="УТ-00022131">
-        <name>Бензопила Husqvarna 120 Mark II 967 86 19-06</name>
-        <vendor>Husqvarna</vendor>
-        <barcodes>
-          <barcode>7391736617178</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>105000</price>
-      </offer>
       <offer sku="УТ-00022145">
         <name>Бензопила 555 15 ; 0.325 1.5 64DL S35G X-Cut HSM X-Force</name>
         <vendor>Husqvarna</vendor>
@@ -2505,17 +2494,6 @@
         </pickup-options>
         <price>57000</price>
       </offer>
-      <offer sku="УТ-00022464">
-        <name>Топор универсальный Husqvarna 65 см, 0.85 кг 576 92 62-01</name>
-        <vendor>Husqvarna</vendor>
-        <barcodes>
-          <barcode>7391883620687</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>53000</price>
-      </offer>
       <offer sku="УТ-00022468">
         <name>Топор-колун 80см 2,5кг</name>
         <vendor>Husqvarna</vendor>
@@ -2566,14 +2544,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37000</price>
-      </offer>
-      <offer sku="УТ-00022528">
-        <name>Очки защитные Husqvarna Yellow X</name>
-        <vendor>Husqvarna</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11500</price>
       </offer>
       <offer sku="УТ-00022534">
         <name>ПЕРЧАТКИ HUSQVARNA FUNCTIONAL 16 CLASS 0 С ЗАЩИТОЙ ОТ ПОРЕЗОВ Р.9</name>
@@ -5764,17 +5734,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>33200</price>
-      </offer>
-      <offer sku="00000006248">
-        <name>ЗУБР ПТ-500 тачка с П-образной ручкой, строительная двухколесная, 260 кг</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373378713</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>47463</price>
       </offer>
       <offer sku="00000006259">
         <name>ЗУБР сверло алмазное по керамограниту, вакуумное спекание алмазов, d=6 мм, хвостовик HEX 1/4", Профессионал</name>
@@ -21733,6 +21692,14 @@
         </pickup-options>
         <price>7398</price>
       </offer>
+      <offer sku="УТ-00052936">
+        <name>Крюк зацеп для рулетки 505 69 72-10</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3000</price>
+      </offer>
       <offer sku="УТ-00052969">
         <name>Зубчатый упор Stihl 00006600800</name>
         <vendor>STIHL</vendor>
@@ -25515,17 +25482,6 @@
         </pickup-options>
         <price>27145</price>
       </offer>
-      <offer sku="УТ-00072566">
-        <name>Ножницы для резки кабелей KNIPEX 95 26 165</name>
-        <vendor>KNIPEX</vendor>
-        <barcodes>
-          <barcode>4003773069980</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>47865</price>
-      </offer>
       <offer sku="УТ-00072574">
         <name>Ножницы электрика KNIPEX 95 05 155 SB</name>
         <vendor>KNIPEX</vendor>
@@ -26499,14 +26455,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4400</price>
-      </offer>
-      <offer sku="УТ-00085493">
-        <name>Набор напильников Husqvarna 4.5 мм 3 шт. 597 35 55-01</name>
-        <vendor>Husqvarna</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3300</price>
       </offer>
       <offer sku="УТ-00085497">
         <name>Напильник плоский Husqvarna 6" 505 69 81-60</name>

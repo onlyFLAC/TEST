@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 16:18">
+<fm_catalog date="2026-12-01 16:47">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -14454,17 +14454,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1490</price>
-      </offer>
-      <offer sku="00000039004">
-        <name>Набор сверл по металлу BOSCH 3 мм 10 шт. 2608577198</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140907071</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2135</price>
       </offer>
       <offer sku="00000039009">
         <name>Набор сверл по металлу Bosch PointTeQ 3.5 мм 10 шт. 2608577203</name>

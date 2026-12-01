@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 20:42">
+<fm_catalog date="2026-12-01 21:11">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -25081,14 +25081,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2926</price>
-      </offer>
-      <offer sku="УТ-00065010">
-        <name>STAYER 30 м, 110 г, металлический, разметочный шнур-отвес (0637)</name>
-        <vendor>STAYER</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2846</price>
       </offer>
       <offer sku="УТ-00065069">
         <name>GRINDA Z-R, плавная регулировка, двухкомпонентный, поливочный наконечник, PROLine (429177)</name>

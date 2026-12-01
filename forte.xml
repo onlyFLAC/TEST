@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-01 15:18">
+<fm_catalog date="2026-12-01 15:48">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8891,7 +8891,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1390</price>
+        <price>1300</price>
       </offer>
       <offer sku="00000018017">
         <name>Тачка садово-строительная двухколесная Palisad 320 кг 100 л 68923</name>
@@ -9512,7 +9512,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3175</price>
+        <price>3995</price>
       </offer>
       <offer sku="00000021648">
         <name>Таз строительный прямоугольный Sparta 60 л 814525</name>

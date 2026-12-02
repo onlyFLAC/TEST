@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 20:13">
+<fm_catalog date="2026-12-02 20:43">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7225,17 +7225,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1990</price>
-      </offer>
-      <offer sku="00000010534">
-        <name>Тент-полотно универсальный STAYER 2x3 м 12560-02-03</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229135461</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2565</price>
       </offer>
       <offer sku="00000010653">
         <name>Торцовая головка KRAFTOOL "INDUSTRIE QUALITAT", Cr-V, FLANK, хромосатинированная, 1/2", 22 мм</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 03:03">
+<fm_catalog date="2026-12-03 03:33">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2758,17 +2758,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9990</price>
-      </offer>
-      <offer sku="УТ-00025329">
-        <name>Набор абразивных дисков Сибртех P500 125 мм 5 шт. 738157</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4044996206806</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>690</price>
       </offer>
       <offer sku="УТ-00025334">
         <name>Набор абразивных дисков Сибртех P150 125 мм 10 шт. 738607</name>

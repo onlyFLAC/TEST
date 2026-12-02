@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 12:21">
+<fm_catalog date="2026-12-02 12:50">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -773,6 +773,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21690</price>
+      </offer>
+      <offer sku="УТ-00006309">
+        <name>Стремянка односторонняя складная KRAUSE SAFETY 4 ступ. 128942</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>56800</price>
       </offer>
       <offer sku="УТ-00006312">
         <name>Стремянка односторонняя складная KRAUSE SAFETY 7 ступ. 128973</name>
@@ -8278,6 +8286,17 @@
         </pickup-options>
         <price>4979</price>
       </offer>
+      <offer sku="00000016494">
+        <name>Телескопическая щетка-сметка для снега со скребком и водосгоном, поворотная голова STELS 55299</name>
+        <vendor>STELS</vendor>
+        <barcodes>
+          <barcode>4044996114026</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7973</price>
+      </offer>
       <offer sku="00000016510">
         <name>Провода стартовые, 200 А, 2,3 м, сумка на молнии// Stels</name>
         <vendor>STELS</vendor>
@@ -10851,6 +10870,14 @@
         </pickup-options>
         <price>157700</price>
       </offer>
+      <offer sku="00000031904">
+        <name>Стремянка односторонняя KRAUSE SOLIDY 3 ступ. 126214</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>34400</price>
+      </offer>
       <offer sku="00000031905">
         <name>Стремянка односторонняя KRAUSE SOLIDY 4 ступ. 126221</name>
         <vendor>Krause</vendor>
@@ -10896,6 +10923,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>108300</price>
+      </offer>
+      <offer sku="00000031924">
+        <name>Стремянка односторонняя KRAUSE SEPURO 4 ступ. 127228</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>67400</price>
       </offer>
       <offer sku="00000031981">
         <name>Сейф VALBERG ASM-120 Т</name>
@@ -16454,6 +16489,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1740</price>
+      </offer>
+      <offer sku="00000063690">
+        <name>Уплотнитель резиновый, 6 м, профиль "D", коричневый// Сибртех</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4044996198453</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1828</price>
       </offer>
       <offer sku="00000063760">
         <name>Набор инструментов Gross 101 предметов 14151</name>

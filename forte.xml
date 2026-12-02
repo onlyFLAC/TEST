@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 18:16">
+<fm_catalog date="2026-12-02 18:45">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12836,17 +12836,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2356</price>
-      </offer>
-      <offer sku="00000034632">
-        <name>Набор лобзиковых пилок BOSCH T101D 3 шт. 2608630558</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140006965</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1522</price>
       </offer>
       <offer sku="00000034643">
         <name>Набор лобзиковых пилок BOSCH T118G 5 шт. 2608631012</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 08:55">
+<fm_catalog date="2026-12-02 09:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -845,13 +845,13 @@
         </pickup-options>
         <price>21690</price>
       </offer>
-      <offer sku="УТ-00006309">
-        <name>Стремянка односторонняя складная KRAUSE SAFETY 4 ступ. 128942</name>
+      <offer sku="УТ-00006312">
+        <name>Стремянка односторонняя складная KRAUSE SAFETY 7 ступ. 128973</name>
         <vendor>Krause</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>56800</price>
+        <price>92900</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -1369,6 +1369,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2999</price>
+      </offer>
+      <offer sku="УТ-00012182">
+        <name>Уровень строительный STABILA Pocket Electric 17775</name>
+        <vendor>STABILA</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6590</price>
       </offer>
       <offer sku="УТ-00012209">
         <name>Шлифмашина угловая (болгарка) ФИОЛЕНТ МШУ 2-9-125 ИДФР298135002-02К1</name>
@@ -2064,6 +2072,22 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>165320</price>
+      </offer>
+      <offer sku="УТ-00017026">
+        <name>Насадка для многофункционального инструмента DeWALT 44х30 мм DT20737-QZ</name>
+        <vendor>DeWALT</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4790</price>
+      </offer>
+      <offer sku="УТ-00017373">
+        <name>Ящик для инструментов DeWALT DWST83395-1</name>
+        <vendor>DeWALT</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>59700</price>
       </offer>
       <offer sku="УТ-00018550">
         <name>Диск отрезной по металлу Bosch 230х1.9 мм 2608619770</name>
@@ -8539,7 +8563,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>2727</price>
+        <price>3300</price>
       </offer>
       <offer sku="00000016826">
         <name>Лопата для уборки снега пластиковая LUXE, 540х375х1520 мм, стальной черенок// Palisad</name>
@@ -9095,6 +9119,18 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3890</price>
+      </offer>
+      <offer sku="00000019971">
+        <name>Диск шлифовальный LUGAABRASIV 25A F60 150х20х12.7 мм 73479</name>
+        <vendor>LUGAABRASIV</vendor>
+        <barcodes>
+          <barcode>4603347066850</barcode>
+          <barcode>4603347067062</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3360</price>
       </offer>
       <offer sku="00000020001">
         <name>Диск отрезной по металлу LUGAABRASIV 150х22.2 мм 73664</name>
@@ -9992,14 +10028,6 @@
         </pickup-options>
         <price>400500</price>
       </offer>
-      <offer sku="00000024037">
-        <name>Станция насосная автоматическая Mateus MS05101 (ATJET100A)</name>
-        <vendor>Mateus</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>76000</price>
-      </offer>
       <offer sku="00000024071">
         <name>Станция насосная автоматическая Mateus MS05404 (TGP125C)</name>
         <vendor>Mateus</vendor>
@@ -10863,6 +10891,25 @@
         </pickup-options>
         <price>27000</price>
       </offer>
+      <offer sku="00000031839">
+        <name>Стремянка односторонняя KRAUSE CORDA 8 ступ. 767</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>70500</price>
+      </offer>
+      <offer sku="00000031849">
+        <name>Лестница трехсекционная KRAUSE CORDA 3х8 ступ. 010384</name>
+        <vendor>Krause</vendor>
+        <barcodes>
+          <barcode>4009199010384</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>108900</price>
+      </offer>
       <offer sku="00000031867">
         <name>Стремянка двухсторонняя KRAUSE DOPPLO 2х6 ступ. 120359</name>
         <vendor>Krause</vendor>
@@ -10894,6 +10941,68 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>39200</price>
+      </offer>
+      <offer sku="00000031897">
+        <name>Стремянка односторонняя KRAUSE STABILO 6 ступ. 124531</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>141300</price>
+      </offer>
+      <offer sku="00000031898">
+        <name>Стремянка односторонняя KRAUSE STABILO 7 ступ. 124548</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>157700</price>
+      </offer>
+      <offer sku="00000031905">
+        <name>Стремянка односторонняя KRAUSE SOLIDY 4 ступ. 126221</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>40900</price>
+      </offer>
+      <offer sku="00000031907">
+        <name>Стремянка односторонняя KRAUSE SOLIDY 6 ступ. 126245</name>
+        <vendor>Krause</vendor>
+        <barcodes>
+          <barcode>4009199126245</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>56400</price>
+      </offer>
+      <offer sku="00000031908">
+        <name>Стремянка односторонняя KRAUSE SOLIDY 7 ступ. 126252</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>67100</price>
+      </offer>
+      <offer sku="00000031913">
+        <name>Стремянка односторонняя KRAUSE SECURO 6 ступ. 126443</name>
+        <vendor>Krause</vendor>
+        <barcodes>
+          <barcode>4009199126443</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>96300</price>
+      </offer>
+      <offer sku="00000031914">
+        <name>Стремянка односторонняя KRAUSE SECURO 7 ступ. 126450</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>108300</price>
       </offer>
       <offer sku="00000031981">
         <name>Сейф VALBERG ASM-120 Т</name>
@@ -18242,6 +18351,17 @@
         </pickup-options>
         <price>23300</price>
       </offer>
+      <offer sku="00000074962">
+        <name>Гайковерт импульсный DeWALT DCF899N</name>
+        <vendor>DeWALT</vendor>
+        <barcodes>
+          <barcode>5035048548066</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>146950</price>
+      </offer>
       <offer sku="00000074977">
         <name>Перфоратор электрический DeWALT SDS+ 800 Вт D25133K</name>
         <vendor>DeWALT</vendor>
@@ -19486,6 +19606,14 @@
         </pickup-options>
         <price>57310</price>
       </offer>
+      <offer sku="УТ-00002158">
+        <name>Большой ящик для инструмента DeWALT "TOUGHSYSTEM 2.0" DWST83342-1</name>
+        <vendor>DeWALT</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>58460</price>
+      </offer>
       <offer sku="УТ-00002254">
         <name>Ролик чистящий Palisad "HOME" моющийся для всех видов тканей 931065</name>
         <vendor>Palisad</vendor>
@@ -20282,6 +20410,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>126590</price>
+      </offer>
+      <offer sku="УТ-00045388">
+        <name>Средний ящик для инструмента DeWALT "TOUGHSYSTEM 2.0" DWST83294-1</name>
+        <vendor>DeWALT</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>52670</price>
       </offer>
       <offer sku="УТ-00045515">
         <name>Эмаль ПФ-115 вишнева 2,6кг Оптима_(8668)</name>
@@ -21555,6 +21691,14 @@
         </pickup-options>
         <price>29900</price>
       </offer>
+      <offer sku="УТ-00052838">
+        <name>Нож для газонокосилки Husqvarna LC356VP 598 56 27-01</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15400</price>
+      </offer>
       <offer sku="УТ-00052859">
         <name>Упор зубчатый Stihl 00006600801</name>
         <vendor>STIHL</vendor>
@@ -22402,6 +22546,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>53050</price>
+      </offer>
+      <offer sku="УТ-00056025">
+        <name>Табурет круглый Nika "ФАБРИК 2" ТФ02/СК слоновая кость</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4620032741687</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7120</price>
       </offer>
       <offer sku="УТ-00056027">
         <name>Сиденье в ванну раздвижное Nika СВ3</name>
@@ -26279,6 +26434,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>67980</price>
+      </offer>
+      <offer sku="УТ-00085039">
+        <name>Шлифмашина угловая (болгарка) ALTECO AG 1100-125 94242</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16900</price>
       </offer>
       <offer sku="УТ-00085040">
         <name>Корпус вентилятора с пусковым устройством</name>

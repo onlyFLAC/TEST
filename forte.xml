@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 15:17">
+<fm_catalog date="2026-12-02 15:48">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -24851,14 +24851,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7550</price>
-      </offer>
-      <offer sku="УТ-00085490">
-        <name>Масло синтетическое Husqvarna 2Т 0.1 л 547 92 98-01</name>
-        <vendor>Husqvarna</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2995</price>
       </offer>
       <offer sku="УТ-00085491">
         <name>Набор напильников Husqvarna 3.5 мм 3 шт. 597 35 48-03</name>

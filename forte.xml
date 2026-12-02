@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 15:48">
+<fm_catalog date="2026-12-02 16:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5783,17 +5783,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13630</price>
-      </offer>
-      <offer sku="00000006536">
-        <name>ЗУБР ЭКСПЕРТ-3D, 100 мм, многофункциональные слесарные тиски с поворотом в двух плоскостях на 360°</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373044434</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>61232</price>
       </offer>
       <offer sku="00000006569">
         <name>Измельчитель садовый ЗУБР ЗИЭ-40-2500</name>
@@ -15279,17 +15268,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>39700</price>
-      </offer>
-      <offer sku="00000048213">
-        <name>Пылесос Artel VCC 0120 серый</name>
-        <vendor>Artel</vendor>
-        <barcodes>
-          <barcode>4780067934444</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>42990</price>
       </offer>
       <offer sku="00000050075">
         <name>Электроды сварочные Monolith РЦ ТМ 4 мм 2.5 кг</name>

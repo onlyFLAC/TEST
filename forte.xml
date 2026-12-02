@@ -1,27 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 09:54">
+<fm_catalog date="2026-12-02 10:23">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
-      <offer sku="УТ-00002509">
-        <name>Вентиляционная система топливного бака</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2800</price>
-      </offer>
-      <offer sku="УТ-00002526">
-        <name>Кольцо уплотнительное вала Stihl DIN3760-AS15X25X5 9</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711591595</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1500</price>
-      </offer>
       <offer sku="УТ-00002566">
         <name>Компрессор масляный HYUNDAI HY-50LV</name>
         <vendor>HYUNDAI</vendor>
@@ -29,28 +10,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>105870</price>
-      </offer>
-      <offer sku="УТ-00002587">
-        <name>Корпус вентилятора с пусковым устройством</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661260935</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15400</price>
-      </offer>
-      <offer sku="УТ-00002588">
-        <name>Муфта 41281602001</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711545680</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19140</price>
       </offer>
       <offer sku="УТ-00002601">
         <name>Вешалка гардеробная с полкой ЗМИ "СКАНДИНАВИЯ 21" черная ВГССП21</name>
@@ -189,14 +148,6 @@
         </pickup-options>
         <price>19140</price>
       </offer>
-      <offer sku="УТ-00002970">
-        <name>Фартук 41807163200</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3350</price>
-      </offer>
       <offer sku="УТ-00002976">
         <name>Автосигнализация SL E96 V2 BT GSM ECO</name>
         <vendor>Starline</vendor>
@@ -223,28 +174,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>680600</price>
-      </offer>
-      <offer sku="УТ-00003228">
-        <name>Компрессионное поршневое кольцо, диам 38 х 1,2 мм 11300343002</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711508807</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3700</price>
-      </offer>
-      <offer sku="УТ-00003231">
-        <name>Нож Viking</name>
-        <vendor>Viking</vendor>
-        <barcodes>
-          <barcode>795711935511</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13860</price>
       </offer>
       <offer sku="УТ-00003234">
         <name>Велосипед детский Nika ВДН4/5 орхидея</name>
@@ -1520,17 +1449,6 @@
         </pickup-options>
         <price>34920</price>
       </offer>
-      <offer sku="УТ-00013469">
-        <name>Звездочка цепная Stihl 3/8"P 6 з 11236402003</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711323486</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9710</price>
-      </offer>
       <offer sku="УТ-00013512">
         <name>GRINDA TT-34E, 3/4", с внешней резьбой, для шланга, быстросъемный соединитель, PROLine (8-426502) 8-426502</name>
         <vendor>Grinda</vendor>
@@ -2190,17 +2108,6 @@
         </pickup-options>
         <price>16012</price>
       </offer>
-      <offer sku="УТ-00019993">
-        <name>Клапан 47387006200</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>5701715124436</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>24240</price>
-      </offer>
       <offer sku="УТ-00020334">
         <name>Насос аккумуляторный для дождевой воды Bosch 18V-2000 06008C4202</name>
         <vendor>BOSCH</vendor>
@@ -2222,14 +2129,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1864</price>
-      </offer>
-      <offer sku="УТ-00020390">
-        <name>Карбюратор 4244/11</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>42500</price>
       </offer>
       <offer sku="УТ-00020396">
         <name>Воздушный фильтр</name>
@@ -15018,36 +14917,6 @@
         </pickup-options>
         <price>41000</price>
       </offer>
-      <offer sku="00000041313">
-        <name>Комби-канистра STIHL оранжевая 00008810124</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711232634</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15940</price>
-      </offer>
-      <offer sku="00000041314">
-        <name>Комби-канистра оранжевая Профи</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>25700</price>
-      </offer>
-      <offer sku="00000041315">
-        <name>Комби-канистра оранжевая Стандарт</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711130008</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>20390</price>
-      </offer>
       <offer sku="00000041335">
         <name>Краскопульт электрический Wagner W100 2361507</name>
         <vendor>WAGNER</vendor>
@@ -15875,17 +15744,6 @@
         </pickup-options>
         <price>24475</price>
       </offer>
-      <offer sku="00000058704">
-        <name>Нож для густой поросли, 250-3 STIHL</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711043858</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14140</price>
-      </offer>
       <offer sku="00000058709">
         <name>Шина STIHL 14" 35 см 3/8" 1.1 мм 30050003909</name>
         <vendor>STIHL</vendor>
@@ -16244,17 +16102,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8208</price>
-      </offer>
-      <offer sku="00000059316">
-        <name>Шина R 35см/14"1,3мм/0.50" 3/8 P Stihl</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711039004</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14760</price>
       </offer>
       <offer sku="00000059328">
         <name>Вешалка гардеробная ЗМИ "РАДУГА 1" ВГАР1 коричневая</name>
@@ -17462,14 +17309,6 @@
         </pickup-options>
         <price>950</price>
       </offer>
-      <offer sku="00000070615">
-        <name>Цепь (64 зв.) 1/4P ( 1,1) PM3 Picco Micro Stihl</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9680</price>
-      </offer>
       <offer sku="00000070642">
         <name>Цепь STIHL 76 зв. 0.325 1.5 мм 25RM RAPIDMICRO COMFORT 36850000076</name>
         <vendor>STIHL</vendor>
@@ -17508,17 +17347,6 @@
         </pickup-options>
         <price>11300</price>
       </offer>
-      <offer sku="00000070756">
-        <name>Шина STIHL 12" 30 см 1.1 мм 30050083405</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711909765</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15940</price>
-      </offer>
       <offer sku="00000070758">
         <name>Шина Carving 30 см/12", 1/4, (1,3) Stihl</name>
         <vendor>STIHL</vendor>
@@ -17537,22 +17365,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12540</price>
-      </offer>
-      <offer sku="00000070760">
-        <name>Шина 30cm/12", 3/8P (1,3) Stihl</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14760</price>
-      </offer>
-      <offer sku="00000070765">
-        <name>Шина STIHL 16" 40 см 0.325 1.6 мм 30050004713</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19970</price>
       </offer>
       <offer sku="00000070766">
         <name>Шина STIHL 18" 45см 3/8" 1.6мм 30030086817</name>
@@ -17576,17 +17388,6 @@
         </pickup-options>
         <price>37300</price>
       </offer>
-      <offer sku="00000070809">
-        <name>Напильник круглый STIHL 4х200 мм 56057724006</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711105822</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1540</price>
-      </offer>
       <offer sku="00000070832">
         <name>Набор заточной STIHL 4 мм 56050071027</name>
         <vendor>STIHL</vendor>
@@ -17609,14 +17410,6 @@
         </pickup-options>
         <price>12870</price>
       </offer>
-      <offer sku="00000070857">
-        <name>Струбцина L 700 Stihl</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15810</price>
-      </offer>
       <offer sku="00000070866">
         <name>Косильная головка AutoCut 3-2, 2,0 мм. (Для FSA 57, FSE 52) Stihl</name>
         <vendor>STIHL</vendor>
@@ -17636,17 +17429,6 @@
         </pickup-options>
         <price>17820</price>
       </offer>
-      <offer sku="00000070873">
-        <name>Комплект пластиковых ножей. Для PolyCut 6-3. Stihl</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711043834</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3820</price>
-      </offer>
       <offer sku="00000070888">
         <name>Диск режущий для травы STIHL 230-4 Ø25.4 мм (для FS 55-FS 350) 40017133801</name>
         <vendor>STIHL</vendor>
@@ -17657,49 +17439,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7700</price>
-      </offer>
-      <offer sku="00000070892">
-        <name>Режущий диск для травы 250-40, Ø 20 мм (FS 350 - FS 560) Stihl</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>20590</price>
-      </offer>
-      <offer sku="00000071085">
-        <name>Перчатки рабочие STIHL FUNCTION Universal 00886111410</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661916054</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4070</price>
-      </offer>
-      <offer sku="00000071095">
-        <name>DYNAMIC ThermoVent. Размер M. Stihl</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>18750</price>
-      </offer>
-      <offer sku="00000071096">
-        <name>DYNAMIC ThermoVent. Размер L. Stihl</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>18750</price>
-      </offer>
-      <offer sku="00000071097">
-        <name>DYNAMIC ThermoVent. Размер XL. Stihl</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>18750</price>
       </offer>
       <offer sku="00000071179">
         <name>Насадка-миксер "снизу-вверх" для тяжелых растворов ЗУБР d 140 мм, М14, Профессионал</name>
@@ -18452,17 +18191,6 @@
         </pickup-options>
         <price>70400</price>
       </offer>
-      <offer sku="00000075251">
-        <name>Цилиндр с поршнем, диам. 38 мм (1,3-7) 4-7, 15</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711529420</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>41100</price>
-      </offer>
       <offer sku="00000075276">
         <name>Дрель-шуруповерт аккумуляторная DeWALT DCD796D2</name>
         <vendor>DeWALT</vendor>
@@ -18698,17 +18426,6 @@
         </pickup-options>
         <price>118270</price>
       </offer>
-      <offer sku="УТ-00000120">
-        <name>Радиальный шарикоподшипник 95030030312</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711444235</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4800</price>
-      </offer>
       <offer sku="УТ-00000134">
         <name>Корпус мотора Bosch 1607000CY2</name>
         <vendor>BOSCH</vendor>
@@ -18716,25 +18433,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12510</price>
-      </offer>
-      <offer sku="УТ-00000145">
-        <name>Круг профильный шлифовальный для торца зуба 0.325", 3/8" ZBR R 2,4</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711115883</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11000</price>
-      </offer>
-      <offer sku="УТ-00000146">
-        <name>Круг профильный шлифовальный для торца зуба 1/4", 3/8" P, острозубые цепи, KSB ZBR R 2,0</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11000</price>
       </offer>
       <offer sku="УТ-00000156">
         <name>Дрель-шуруповерт аккумуляторная GSR 18V-150 C + 2x PC 18V 8Ah Bosch 06019J5005</name>
@@ -19248,28 +18946,6 @@
         </pickup-options>
         <price>4990</price>
       </offer>
-      <offer sku="УТ-00001245">
-        <name>Цилиндр с поршнем диам. 34 мм 42410201203</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661060399</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22920</price>
-      </offer>
-      <offer sku="УТ-00001246">
-        <name>Сальник коленвала STIHL DIN3760-AS 12x22x7 мм 96390031230</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711681166</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1940</price>
-      </offer>
       <offer sku="УТ-00001249">
         <name>Крышка звездочки цепи (комплект быстрого натяжения цепи) для бензопилы STIHL 11230071008</name>
         <vendor>STIHL</vendor>
@@ -19277,14 +18953,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>19360</price>
-      </offer>
-      <offer sku="УТ-00001268">
-        <name>Отвертка Stihl 59108902415</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3800</price>
       </offer>
       <offer sku="УТ-00001270">
         <name>Цилиндр с поршнем STIHL Ø44.7 мм 11210201217</name>
@@ -19375,17 +19043,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>113888</price>
-      </offer>
-      <offer sku="УТ-00001392">
-        <name>Ножевая втулка 63647025000</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661368075</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9130</price>
       </offer>
       <offer sku="УТ-00001482">
         <name>ЗУБР ПРОФЕССИОНАЛ БУРАН SDS-Plus Набор зубил и буров, 13 шт</name>
@@ -20128,17 +19785,6 @@
         </pickup-options>
         <price>650</price>
       </offer>
-      <offer sku="УТ-00041210">
-        <name>Смазка трансмиссионная STIHL 225 g (Для мотокос) 07811201118</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711017842</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6900</price>
-      </offer>
       <offer sku="УТ-00041477">
         <name>Подставка для обуви ЗМИ "ЖЕНЕВА 34" белая ПДОЖ34</name>
         <vendor>ЗМИ</vendor>
@@ -20179,17 +19825,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4380</price>
-      </offer>
-      <offer sku="УТ-00041630">
-        <name>Электродвигатель 230V 63116000202</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661514601</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>41700</price>
       </offer>
       <offer sku="УТ-00041771">
         <name>Фреза пазовая прямая PROFSET 6х20х6 мм 000060200</name>
@@ -20495,47 +20130,6 @@
         </pickup-options>
         <price>104300</price>
       </offer>
-      <offer sku="УТ-00045676">
-        <name>Оснащение для защиты лица G500 PC 00008840256</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661928248</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>38800</price>
-      </offer>
-      <offer sku="УТ-00045677">
-        <name>Перчатки рабочие STIHL DYNAMIC SensoLight размер L 00886110810</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661915804</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10860</price>
-      </offer>
-      <offer sku="УТ-00045679">
-        <name>Нож для газонокосилок 63717020102</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661282982</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>17160</price>
-      </offer>
-      <offer sku="УТ-00045681">
-        <name>Карбюратор C1M-S228C 42411200606</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>34680</price>
-      </offer>
       <offer sku="УТ-00045682">
         <name>Цепная звёздочка 1/4" Picco 7 зубьев 12506421200</name>
         <vendor>STIHL</vendor>
@@ -20543,17 +20137,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8320</price>
-      </offer>
-      <offer sku="УТ-00045695">
-        <name>Многофункциональный нож 63647020100</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661230853</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21120</price>
       </offer>
       <offer sku="УТ-00045882">
         <name>ЗУБР НР-4 UniLock, OIS-хвост., 4 предм., набор насадок для реноватора, Профессионал (15572)</name>
@@ -20622,14 +20205,6 @@
         </pickup-options>
         <price>26675</price>
       </offer>
-      <offer sku="УТ-00047628">
-        <name>Цепная звёздочка 1/4 Ріссо 8 зубьев 00006402001</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9710</price>
-      </offer>
       <offer sku="УТ-00047817">
         <name>Пылесос хозяйственный Karcher WD 2 Plus V-12/4/18/C 1.628-009.0</name>
         <vendor>Karcher</vendor>
@@ -20675,33 +20250,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>15300</price>
-      </offer>
-      <offer sku="УТ-00048151">
-        <name>Муфта 11371602000</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711535407</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11000</price>
-      </offer>
-      <offer sku="УТ-00048154">
-        <name>Воздушный фильтр HD2 11411404400</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
-      </offer>
-      <offer sku="УТ-00048171">
-        <name>Модуль зажигания 41344001306</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>26400</price>
       </offer>
       <offer sku="УТ-00048206">
         <name>Краскораспылитель безвоздушный PROFSET 4000 Вт STB-980</name>
@@ -20763,17 +20311,6 @@
         </pickup-options>
         <price>9700</price>
       </offer>
-      <offer sku="УТ-00048224">
-        <name>Пусковое устройство Stihl 42831904023</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661875115</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>50200</price>
-      </offer>
       <offer sku="УТ-00048272">
         <name>Шток плунжерный в сборе PROFSET 915/925</name>
         <vendor>PROFSET</vendor>
@@ -20813,22 +20350,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>38456</price>
-      </offer>
-      <offer sku="УТ-00048303">
-        <name>Кольцо уплотнительное вала DIN3760-AS12x22×4.5 96390031205</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1940</price>
-      </offer>
-      <offer sku="УТ-00048417">
-        <name>Кабель зарядки LK 45 EU 45114005600</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14520</price>
       </offer>
       <offer sku="УТ-00048456">
         <name>Цепная звёздочка 3/8" Ріссо 6 зубьев 11376402005</name>
@@ -21053,156 +20574,6 @@
         </pickup-options>
         <price>19990</price>
       </offer>
-      <offer sku="УТ-00048796">
-        <name>Уплотнения в наборе (1) □ 5, 9, 18 41340071050</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711549374</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3930</price>
-      </offer>
-      <offer sku="УТ-00048799">
-        <name>Инструмент в наборе для регулировки клапанного зазора □ 14, 17, 18 41800071005</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711561673</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>730</price>
-      </offer>
-      <offer sku="УТ-00048800">
-        <name>Уплотнение в наборе 41800071006</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711558246</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
-      </offer>
-      <offer sku="УТ-00048803">
-        <name>Набор уплотнений 41800071037</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661388059</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
-      </offer>
-      <offer sku="УТ-00048805">
-        <name>Поршень, диам. 43 мм 41800302003</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711558451</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>39400</price>
-      </offer>
-      <offer sku="УТ-00048807">
-        <name>Рычаг буксирный 41800381900</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4280</price>
-      </offer>
-      <offer sku="УТ-00048809">
-        <name>Трос управления дроссельной заслонкой 41801801151</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711870300</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14630</price>
-      </offer>
-      <offer sku="УТ-00048834">
-        <name>Колесо в сборе 61057000491</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11000</price>
-      </offer>
-      <offer sku="УТ-00048836">
-        <name>Нож 63117020110</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15950</price>
-      </offer>
-      <offer sku="УТ-00048839">
-        <name>Нож для RM 655.0 V 63747020100</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661231089</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22560</price>
-      </offer>
-      <offer sku="УТ-00048840">
-        <name>Нож для газонокосилок STIHL RM 248.0 T, Viking MB 248.3T, MB 248.4, 63507020103</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661282999</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15400</price>
-      </offer>
-      <offer sku="УТ-00048842">
-        <name>Набор уплотнений - поршень 47690071000</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>37440</price>
-      </offer>
-      <offer sku="УТ-00048850">
-        <name>Колесо в сборе 00007000400</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9820</price>
-      </offer>
-      <offer sku="УТ-00048853">
-        <name>Трос устройства остановки двигателя 63507007521</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661143962</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10980</price>
-      </offer>
-      <offer sku="УТ-00048856">
-        <name>Колесо в сборе 63647000400</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661346233</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10630</price>
-      </offer>
       <offer sku="УТ-00048896">
         <name>K33 ver. A дизель - 3-х разрядный механический счетчик дизельного топлива, 20-120 л/мин</name>
         <vendor>PIUSI</vendor>
@@ -21230,17 +20601,6 @@
         </pickup-options>
         <price>376221</price>
       </offer>
-      <offer sku="УТ-00049304">
-        <name>Трос управления дроссельной заслонкой 42441801100</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711611095</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15070</price>
-      </offer>
       <offer sku="УТ-00049305">
         <name>Средство для удаления смолы Stihl Superclean 300 мл 07825168101</name>
         <vendor>STIHL</vendor>
@@ -21251,14 +20611,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4900</price>
-      </offer>
-      <offer sku="УТ-00049353">
-        <name>Вал коленчатый 11370300400</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>23160</price>
       </offer>
       <offer sku="УТ-00049374">
         <name>Дрель-шуруповерт аккумуляторная ALTECO CD 21-35 73508</name>
@@ -21281,28 +20633,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13890</price>
-      </offer>
-      <offer sku="УТ-00049389">
-        <name>Цепная звездочка 3/8" Picco 6 зубьев 11456402010</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711936815</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6800</price>
-      </offer>
-      <offer sku="УТ-00049390">
-        <name>Цепная звездочка 11456402050</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711911263</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7900</price>
       </offer>
       <offer sku="УТ-00049394">
         <name>31320-Li - "P.I.T." Аккумуляторный шуруповерт 24V</name>
@@ -21347,47 +20677,6 @@
         </pickup-options>
         <price>60600</price>
       </offer>
-      <offer sku="УТ-00049813">
-        <name>Шина Stihl R 40см/16" 1,6мм/0.063" 325" 30030086813</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>20280</price>
-      </offer>
-      <offer sku="УТ-00049816">
-        <name>Вал коленчатый 41400300401</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711577704</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14500</price>
-      </offer>
-      <offer sku="УТ-00049830">
-        <name>Зажимная оболочка 41287904800</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661197071</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4700</price>
-      </offer>
-      <offer sku="УТ-00049836">
-        <name>Нож для стрижки кустарника 45158203000</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661183821</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>23300</price>
-      </offer>
       <offer sku="УТ-00049871">
         <name>Конвектор электрический XCE-1000, 230 В, 1000 Вт, белый, сушилка, колеса, Х-элемент// Denzel</name>
         <vendor>Denzel</vendor>
@@ -21395,115 +20684,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>22758</price>
-      </offer>
-      <offer sku="УТ-00050191">
-        <name>Отвертка Q-SW 8x200 59108902420</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5800</price>
-      </offer>
-      <offer sku="УТ-00050192">
-        <name>Уплотнения в наборе 13 - 16 11220071053</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7700</price>
-      </offer>
-      <offer sku="УТ-00050198">
-        <name>АНТИВИБРАЦИОННЫЙ КОРПУС 41477900909</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661571338</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21600</price>
-      </offer>
-      <offer sku="УТ-00050415">
-        <name>Цилиндр с поршнем, диам. 43 мм 41800201206</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711580650</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>88200</price>
-      </offer>
-      <offer sku="УТ-00050421">
-        <name>Трос (остановка двигателя) 63507007523</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661533701</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8400</price>
-      </offer>
-      <offer sku="УТ-00050424">
-        <name>Тросиковая тяга 63587007511</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661143931</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8500</price>
-      </offer>
-      <offer sku="УТ-00050433">
-        <name>Воздушный фильтр HD2 11421404402</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4100</price>
-      </offer>
-      <offer sku="УТ-00050443">
-        <name>Фильтр воздушный Stihl 41801201800</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711556877</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1300</price>
-      </offer>
-      <offer sku="УТ-00050445">
-        <name>Комплект-поршень Stihl 49507607001</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661685585</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15800</price>
-      </offer>
-      <offer sku="УТ-00050633">
-        <name>Трубчатая рукоятка Stihl 11427901700</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661565290</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11200</price>
-      </offer>
-      <offer sku="УТ-00050636">
-        <name>Кожух Stihl 41800801600</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7600</price>
       </offer>
       <offer sku="УТ-00051211">
         <name>Отвертка аккумуляторная BOSCH GO Gen 3 06019H2201</name>
@@ -21523,44 +20703,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>257170</price>
-      </offer>
-      <offer sku="УТ-00051242">
-        <name>Звёздочка кольцевая комплект 11230071030</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15720</price>
-      </offer>
-      <offer sku="УТ-00051243">
-        <name>Звёздочка кольцевая цепная комплект 11230071032</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15720</price>
-      </offer>
-      <offer sku="УТ-00051246">
-        <name>Компрессионное поршневое кольцо, диам. 40 * 1,2 мм к MS 230, FS 400 11230343005</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711512521</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4280</price>
-      </offer>
-      <offer sku="УТ-00051286">
-        <name>Воздушный фильтр 42411404404</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661495191</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
       </offer>
       <offer sku="УТ-00051513">
         <name>Триммер бензиновый STIHL FS 55 (GSB 230-2 + AUTOCUT 27-2) 41402000582</name>
@@ -21604,33 +20746,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>267550</price>
-      </offer>
-      <offer sku="УТ-00051537">
-        <name>Карбюратор 4134/21 41341200621</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>25500</price>
-      </offer>
-      <offer sku="УТ-00051545">
-        <name>Клапан пистолета разбрызгивания Stihl 49155000603</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>27480</price>
-      </offer>
-      <offer sku="УТ-00051557">
-        <name>Монтажный инструмент, упорная планка, шт Stihl 00008935904</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711441579</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1820</price>
       </offer>
       <offer sku="УТ-00051636">
         <name>Сетка фильтрующая PROFSET 1095</name>
@@ -21715,28 +20830,6 @@
         </pickup-options>
         <price>15400</price>
       </offer>
-      <offer sku="УТ-00052859">
-        <name>Упор зубчатый Stihl 00006600801</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661858088</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4280</price>
-      </offer>
-      <offer sku="УТ-00052874">
-        <name>Корпус с пусковым устройством 11230802115</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711999322</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>27240</price>
-      </offer>
       <offer sku="УТ-00052885">
         <name>Сумка для переноски бензопилы STIHL 00008810508</name>
         <vendor>STIHL</vendor>
@@ -21747,47 +20840,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>30900</price>
-      </offer>
-      <offer sku="УТ-00052886">
-        <name>Шина пильная 40cm, 1.6, 3/8" Stihl 30030005213</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711038335</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21200</price>
-      </offer>
-      <offer sku="УТ-00052888">
-        <name>Приводной механизм Stihl 42830200200</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661827084</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>134800</price>
-      </offer>
-      <offer sku="УТ-00052897">
-        <name>Провод системы зажигания 10 м 00009302251</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15620</price>
-      </offer>
-      <offer sku="УТ-00052915">
-        <name>Нож 63507020105</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661571321</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15620</price>
       </offer>
       <offer sku="УТ-00052918">
         <name>Корпус вентилятора с пусковым устройством STIHL 11480802108</name>
@@ -21826,17 +20878,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3000</price>
-      </offer>
-      <offer sku="УТ-00052969">
-        <name>Зубчатый упор Stihl 00006600800</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661392773</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3700</price>
       </offer>
       <offer sku="УТ-00052972">
         <name>Лезвия,18мм,сталь SK5,10шт//Matrix</name>
@@ -21940,68 +20981,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>94245</price>
-      </offer>
-      <offer sku="УТ-00053975">
-        <name>Набор уплотнений 11280071050</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711503208</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7510</price>
-      </offer>
-      <offer sku="УТ-00053989">
-        <name>Отвертка 59108902305</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1090</price>
-      </offer>
-      <offer sku="УТ-00053990">
-        <name>Отвертка 59108902307</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
-      </offer>
-      <offer sku="УТ-00053995">
-        <name>Компрессионное поршневое кольцо 11450343001</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4280</price>
-      </offer>
-      <offer sku="УТ-00054027">
-        <name>Коленчатый вал 41480300402</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>77200</price>
-      </offer>
-      <offer sku="УТ-00054054">
-        <name>Сильфон 42037016200</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1460</price>
-      </offer>
-      <offer sku="УТ-00054061">
-        <name>Удлинительная труба для SR 430 42447700300</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711886219</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
       </offer>
       <offer sku="УТ-00054438">
         <name>Карандаш автоматический ЗУБР черный 149 мм АСК 06311-2</name>
@@ -22189,41 +21168,6 @@
         </pickup-options>
         <price>186300</price>
       </offer>
-      <offer sku="УТ-00055257">
-        <name>Головка косильная STIHL AutoCut 36-2 40027102170</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661166480</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>16500</price>
-      </offer>
-      <offer sku="УТ-00055274">
-        <name>Валочный/распорный клин 25 см. 00008812214</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15320</price>
-      </offer>
-      <offer sku="УТ-00055275">
-        <name>Клин валочный полимерный STIHL 19 см 00008812212</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8970</price>
-      </offer>
-      <offer sku="УТ-00055296">
-        <name>Валочный/распорный клин 23 см. 00008812213</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14560</price>
-      </offer>
       <offer sku="УТ-00055300">
         <name>Плоский напильник 150х16х2,7 08142523000</name>
         <vendor>STIHL</vendor>
@@ -22242,14 +21186,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>27800</price>
-      </offer>
-      <offer sku="УТ-00055328">
-        <name>ADVANCE Duro. Рабочие перчатки. Размер L 00886110610</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13830</price>
       </offer>
       <offer sku="УТ-00055342">
         <name>Масло моторное STIHL 1:50 красное 07813198468лб</name>
@@ -22384,14 +21320,6 @@
         </pickup-options>
         <price>7112</price>
       </offer>
-      <offer sku="УТ-00055757">
-        <name>Двухсторонний зубчатый ремень 61707640910</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>51100</price>
-      </offer>
       <offer sku="УТ-00055787">
         <name>Сушилка навесная Nika СБ6-65П/Б белый</name>
         <vendor>Nika</vendor>
@@ -22403,14 +21331,6 @@
         </pickup-options>
         <price>2400</price>
       </offer>
-      <offer sku="УТ-00055796">
-        <name>Шина 50см/20 1,6мм/0,063 30030005221</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22300</price>
-      </offer>
       <offer sku="УТ-00055803">
         <name>Кожух двигателя (система запуска) STIHL VIKING MB-248.4 00000800405</name>
         <vendor>STIHL</vendor>
@@ -22418,58 +21338,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>30000</price>
-      </offer>
-      <offer sku="УТ-00055821">
-        <name>Карбюратор C1Q-100338C 11231200632</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661203796</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28440</price>
-      </offer>
-      <offer sku="УТ-00055831">
-        <name>Трубчатая рукоятка 11277901700</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711502904</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15620</price>
-      </offer>
-      <offer sku="УТ-00055837">
-        <name>Кольцо компрессионное поршневое диаметр 37 х 1,2 мм 11300343003</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3470</price>
-      </offer>
-      <offer sku="УТ-00055838">
-        <name>Фильтр воздушный 11301240800</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711508265</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1090</price>
-      </offer>
-      <offer sku="УТ-00055857">
-        <name>Барабан соединительный 41281602900</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711545697</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12650</price>
       </offer>
       <offer sku="УТ-00055860">
         <name>Кольцо компрессионное поршневое STIHL диаметр 38x1.2 мм 41800343002</name>
@@ -22482,25 +21350,6 @@
         </pickup-options>
         <price>3700</price>
       </offer>
-      <offer sku="УТ-00055869">
-        <name>Карбюратор 4241/23 42411200623</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661885046</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>35640</price>
-      </offer>
-      <offer sku="УТ-00055872">
-        <name>Крышка пускового устройства с пусковым приспособлением 42441900304</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>16720</price>
-      </offer>
       <offer sku="УТ-00055875">
         <name>Крыльчатка вентилятора STIHL 42827003405</name>
         <vendor>STIHL</vendor>
@@ -22508,14 +21357,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12360</price>
-      </offer>
-      <offer sku="УТ-00055878">
-        <name>Уплотнительное кольцо вала 17х30х4,4 96390101743</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4860</price>
       </offer>
       <offer sku="УТ-00055881">
         <name>Звездочка цепная STIHL для MSA 220 C, 3/8"P 6 зубьев 12516421204</name>
@@ -22532,25 +21373,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4390</price>
-      </offer>
-      <offer sku="УТ-00055889">
-        <name>Цепная звёздочка 1/4" P 6 зубьев 12546421200</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661623396</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2430</price>
-      </offer>
-      <offer sku="УТ-00055893">
-        <name>Нож 63387020130</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19800</price>
       </offer>
       <offer sku="УТ-00055920">
         <name>Система гардеробная ЗМИ "ТОРОНТО 48Л" ГСТ48Л черная</name>
@@ -22811,25 +21633,6 @@
         </pickup-options>
         <price>16090</price>
       </offer>
-      <offer sku="УТ-00057795">
-        <name>Защитное приспособление Stihl 41477914300</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2500</price>
-      </offer>
-      <offer sku="УТ-00057800">
-        <name>Редуктор Stihl 41486400108</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661626427</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>78200</price>
-      </offer>
       <offer sku="УТ-00057812">
         <name>Фен строительный Bosch GHG 23-66 06012A6303</name>
         <vendor>BOSCH</vendor>
@@ -22876,39 +21679,6 @@
         </pickup-options>
         <price>326100</price>
       </offer>
-      <offer sku="УТ-00057924">
-        <name>Ремень для лесного хозйства Advance X-T 00007109001</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661476947</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>79800</price>
-      </offer>
-      <offer sku="УТ-00057939">
-        <name>Косильная головка AutoCut 56-2 (для FS 561 C-EM) 40057102107</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661168231</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19210</price>
-      </offer>
-      <offer sku="УТ-00058013">
-        <name>Пильный диск с твердосплавными напайками 225 мм, 20 мм, 36 Z (FS 400) 40007134211</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711114923</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22500</price>
-      </offer>
       <offer sku="УТ-00058028">
         <name>Набор держателей 4253022</name>
         <vendor>Einhell</vendor>
@@ -22949,17 +21719,6 @@
         </pickup-options>
         <price>3820</price>
       </offer>
-      <offer sku="УТ-00058203">
-        <name>Ленточная растяжка 00008932600</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711437824</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1340</price>
-      </offer>
       <offer sku="УТ-00058329">
         <name>Доска гладильная Nika "BELL CLASSY 1" БК1 серый</name>
         <vendor>Nika</vendor>
@@ -22987,28 +21746,6 @@
         </pickup-options>
         <price>71130</price>
       </offer>
-      <offer sku="УТ-00058392">
-        <name>Катушка с металлической пластиной на AutoCut 46-2 40037104310</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661602001</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12870</price>
-      </offer>
-      <offer sku="УТ-00058393">
-        <name>ВОЗДУШНЫЙ ФИЛЬТР 41471410300</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711554125</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4860</price>
-      </offer>
       <offer sku="УТ-00058479">
         <name>Газонокосилка бензиновая ALTECO GLM 45-46 MSQ, шт</name>
         <vendor>ALTECO</vendor>
@@ -23016,102 +21753,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>151000</price>
-      </offer>
-      <offer sku="УТ-00058516">
-        <name>Шланг 75 мм 11216409400</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>730</price>
-      </offer>
-      <offer sku="УТ-00058518">
-        <name>Комплект кольцевая звездочка 3/8" 7 зуб 11250071002</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711030094</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19910</price>
-      </offer>
-      <offer sku="УТ-00058529">
-        <name>Трос управления дроссельной заслонкой □ 18 41281801112</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711481056</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14300</price>
-      </offer>
-      <offer sku="УТ-00058532">
-        <name>Держатель трубчатой рукоятки 41347903200</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711549138</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19140</price>
-      </offer>
-      <offer sku="УТ-00058553">
-        <name>Кожух 41480801603</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661395064</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12650</price>
-      </offer>
-      <offer sku="УТ-00058555">
-        <name>Корпус муфты 41481600610</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661557837</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>26880</price>
-      </offer>
-      <offer sku="УТ-00058559">
-        <name>Набор шестерней 41486407303</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661391820</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28080</price>
-      </offer>
-      <offer sku="УТ-00058562">
-        <name>Защитное приспособление 41477108112</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661885626</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13860</price>
-      </offer>
-      <offer sku="УТ-00058563">
-        <name>Комплект Карбюраторные детали 42280071051</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711572402</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10860</price>
       </offer>
       <offer sku="УТ-00058661">
         <name>Диск алмазный 125 мм. Hard Tiles Плетенка с утолщенным центром "STONEBERG"</name>
@@ -23131,17 +21772,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>980</price>
-      </offer>
-      <offer sku="УТ-00058687">
-        <name>Цепная звездочка 3/8" 6 зуб.11436402000</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711522865</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9710</price>
       </offer>
       <offer sku="УТ-00058697">
         <name>Прокладка STIHL 41403528100</name>
@@ -23210,39 +21840,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4500</price>
-      </offer>
-      <offer sku="УТ-00059591">
-        <name>Цилиндр с поршнем, диам. 42 мм к FS 450 41280201211</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711544133</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>67300</price>
-      </offer>
-      <offer sku="УТ-00059603">
-        <name>Нож MB 448 T 63567020101</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711781019</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15620</price>
-      </offer>
-      <offer sku="УТ-00059610">
-        <name>Коленчатый вал к FS 400 41280300400</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711545277</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>66600</price>
       </offer>
       <offer sku="УТ-00059615">
         <name>Банкетка Nika НБ1/СН серо-синий</name>
@@ -24175,17 +22772,6 @@
         </pickup-options>
         <price>6626</price>
       </offer>
-      <offer sku="УТ-00060687">
-        <name>Двухсторонний зубчатый ремень</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661651191</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>55500</price>
-      </offer>
       <offer sku="УТ-00060804">
         <name>Компрессор безмасляный ECO AE-50-OF1</name>
         <vendor>ECO</vendor>
@@ -24277,58 +22863,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>44154</price>
-      </offer>
-      <offer sku="УТ-00061319">
-        <name>Импульсный шланг 41801418601</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>950</price>
-      </offer>
-      <offer sku="УТ-00061321">
-        <name>Комплект - Карбюраторные детали</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711601362</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7500</price>
-      </offer>
-      <offer sku="УТ-00061327">
-        <name>Нож 63757609991</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711892517</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14400</price>
-      </offer>
-      <offer sku="УТ-00061331">
-        <name>Упор Ø 225 mm</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661842261</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14080</price>
-      </offer>
-      <offer sku="УТ-00061332">
-        <name>Упор Ø 250 mm</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661112975</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14080</price>
       </offer>
       <offer sku="УТ-00061340">
         <name>Дозатор жидкого мыла встраиваемый Gappo сатин G406-5</name>
@@ -24576,14 +23110,6 @@
         </pickup-options>
         <price>54190</price>
       </offer>
-      <offer sku="УТ-00062582">
-        <name>Вал ведущий</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13630</price>
-      </offer>
       <offer sku="УТ-00062693">
         <name>Стойка с туалетной щеткой RedBlu "Jupiter" DA7733300</name>
         <vendor>RedBlu</vendor>
@@ -24594,36 +23120,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>23085</price>
-      </offer>
-      <offer sku="УТ-00062731">
-        <name>Вал коленчатый 12, 13</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711559977</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>55900</price>
-      </offer>
-      <offer sku="УТ-00062741">
-        <name>Нож</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>886661873586</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21720</price>
-      </offer>
-      <offer sku="УТ-00062742">
-        <name>Нож</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21480</price>
       </offer>
       <offer sku="УТ-00063240">
         <name>Доска гладильная Nika Н3 (в ассортименте)</name>
@@ -25024,28 +23520,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3100</price>
-      </offer>
-      <offer sku="УТ-00063901">
-        <name>Поршень насоса в комплекте</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711971526</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3900</price>
-      </offer>
-      <offer sku="УТ-00063947">
-        <name>Леска-струна косильная круглого сечения 3,3 мм х 228,0 м</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711194956</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>25800</price>
       </offer>
       <offer sku="УТ-00064098">
         <name>Электроды сварочные ARCUS AHO-21 СТАНДАРТ 3 мм 2.5 кг 00000000336</name>
@@ -26060,25 +24534,6 @@
         </pickup-options>
         <price>54888</price>
       </offer>
-      <offer sku="УТ-00075794">
-        <name>Пружина антивибрационная STIHL 11457908302</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4970</price>
-      </offer>
-      <offer sku="УТ-00075799">
-        <name>Вставка Т27х140</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711482558</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5200</price>
-      </offer>
       <offer sku="УТ-00075819">
         <name>Машина алмазного бурения ALTECO Professional DD 4025 E 85427</name>
         <vendor>ALTECO</vendor>
@@ -26189,14 +24644,6 @@
         </pickup-options>
         <price>7400</price>
       </offer>
-      <offer sku="УТ-00078773">
-        <name>Вставка Т27х125 (насадка ключ) Stihl 08125422104</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3240</price>
-      </offer>
       <offer sku="УТ-00079727">
         <name>Калибр контрольный Stihl 00008934105</name>
         <vendor>STIHL</vendor>
@@ -26205,136 +24652,8 @@
         </pickup-options>
         <price>1210</price>
       </offer>
-      <offer sku="УТ-00079773">
-        <name>Карбюратор RC2-S243E Stihl 41491200600</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21780</price>
-      </offer>
-      <offer sku="УТ-00080039">
-        <name>Коленчатый вал Stihl 11370300402</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>23160</price>
-      </offer>
-      <offer sku="УТ-00080210">
-        <name>Кольцо компрессионное поршневое 50 X 12 ММ Stihl 42830343002</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4970</price>
-      </offer>
-      <offer sku="УТ-00080477">
-        <name>Комплект - Карбюраторные детали Stihl 11270071062</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12760</price>
-      </offer>
-      <offer sku="УТ-00080485">
-        <name>Комплект - Карбюраторные детали Stihl 41800071060</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13860</price>
-      </offer>
-      <offer sku="УТ-00080510">
-        <name>Комплект - Кольцевая цепная звездочка 3/8" Picco 7 зубьев Stihl 11210071039</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>16610</price>
-      </offer>
-      <offer sku="УТ-00080600">
-        <name>Комплект коробки передач Stihl 63500071001</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>33960</price>
-      </offer>
-      <offer sku="УТ-00080782">
-        <name>Корпус вентилятора с пусковыму стройством Stihl 11300802114</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19800</price>
-      </offer>
-      <offer sku="УТ-00080851">
-        <name>Корпус рукоятки Stihl 11377901007</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>26520</price>
-      </offer>
-      <offer sku="УТ-00080852">
-        <name>Корпус рукоятки Stihl 11377901012</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>24480</price>
-      </offer>
-      <offer sku="УТ-00080853">
-        <name>Корпус рукоятки Stihl 11457901024</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>29160</price>
-      </offer>
-      <offer sku="УТ-00080967">
-        <name>Крыльчатка вентилятора Stihl 48117003401</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7170</price>
-      </offer>
-      <offer sku="УТ-00081334">
-        <name>Модуль зажигания Stihl 41344001312</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>17270</price>
-      </offer>
-      <offer sku="УТ-00081660">
-        <name>Нож слева Stihl 61607020110</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22320</price>
-      </offer>
       <offer sku="УТ-00081662">
         <name>Нож слева Stihl 61707020130</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>31200</price>
-      </offer>
-      <offer sku="УТ-00081665">
-        <name>Нож справа Stihl 61607020115</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22320</price>
-      </offer>
-      <offer sku="УТ-00081667">
-        <name>Нож справа Stihl 61707020135</name>
         <vendor>STIHL</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -26352,38 +24671,6 @@
         </pickup-options>
         <price>15720</price>
       </offer>
-      <offer sku="УТ-00082163">
-        <name>Поршень Stihl 41800302001</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>33120</price>
-      </offer>
-      <offer sku="УТ-00082244">
-        <name>Механизм приводной для триммера STIHL 40 мм FS 111</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>112500</price>
-      </offer>
-      <offer sku="УТ-00082633">
-        <name>Пружина антивибрационная Stihl 11377908300</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
-      </offer>
-      <offer sku="УТ-00083220">
-        <name>Набор свечей зажигания STIHL 40 шт. ZK C 10 00004007026</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>87400</price>
-      </offer>
       <offer sku="УТ-00083241">
         <name>Сегмент фиксирующий Stihl 63787086200</name>
         <vendor>STIHL</vendor>
@@ -26392,14 +24679,6 @@
         </pickup-options>
         <price>750</price>
       </offer>
-      <offer sku="УТ-00083951">
-        <name>Цилиндр с поршнем Stihl 41800201205</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>65900</price>
-      </offer>
       <offer sku="УТ-00084027">
         <name>Шайба для газонокосилки STIHL 92960211609</name>
         <vendor>STIHL</vendor>
@@ -26407,30 +24686,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>190</price>
-      </offer>
-      <offer sku="УТ-00084089">
-        <name>Шарикоподшипник STIHL 95030039011</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2890</price>
-      </offer>
-      <offer sku="УТ-00084217">
-        <name>Шланг Stihl 41343507600</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>730</price>
-      </offer>
-      <offer sku="УТ-00084519">
-        <name>Электродвигатель Stihl 64406000241</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>51800</price>
       </offer>
       <offer sku="УТ-00084690">
         <name>Битодержатель Wera с битами 6 шт. 05008875001</name>
@@ -26458,14 +24713,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>16900</price>
-      </offer>
-      <offer sku="УТ-00085040">
-        <name>Корпус вентилятора с пусковым устройством</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>36200</price>
       </offer>
       <offer sku="УТ-00085111">
         <name>Кровать раскладная с матрасом Nika РК4-М/ГП с графическими перьями</name>
@@ -26523,14 +24770,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>92060</price>
-      </offer>
-      <offer sku="УТ-00085432">
-        <name>Двухсторонний зубчатый ремень STIHL 61707640900</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>55500</price>
       </offer>
       <offer sku="УТ-00085483">
         <name>Кнопка триммерной головки Husqvarna T35X 544 45 53-01</name>
@@ -27017,14 +25256,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>207000</price>
-      </offer>
-      <offer sku="УТ-00090984">
-        <name>Комплект - Кольцевая цепная звёздочка Stihl 3/8" 7 зубьев 11280071000</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>17160</price>
       </offer>
       <offer sku="УТ-00090989">
         <name>Детский комплект (КНД1/Г голубой)</name>

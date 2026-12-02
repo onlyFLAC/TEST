@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 16:18">
+<fm_catalog date="2026-12-02 16:47">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10505,6 +10505,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>88580</price>
+      </offer>
+      <offer sku="00000027557">
+        <name>Виброшлифовальная машина DeWALT DWE6411-QS</name>
+        <vendor>DeWALT</vendor>
+        <barcodes>
+          <barcode>5035048553893</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>75310</price>
       </offer>
       <offer sku="00000027593">
         <name>Аккумулятор DeWALT 18V 2.0Ah XR DCB183-XJ</name>
@@ -23556,6 +23567,14 @@
         </pickup-options>
         <price>3100</price>
       </offer>
+      <offer sku="УТ-00063910">
+        <name>Модуль автозапуска Pandora BMW Bypass</name>
+        <vendor>Pandora</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>106100</price>
+      </offer>
       <offer sku="УТ-00064098">
         <name>Электроды сварочные ARCUS AHO-21 СТАНДАРТ 3 мм 2.5 кг 00000000336</name>
         <vendor>ARCUS</vendor>
@@ -25163,6 +25182,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>117140</price>
+      </offer>
+      <offer sku="УТ-00089491">
+        <name>Колесо для мотокультиватора ALTECO MK 7-950 88894</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5490</price>
       </offer>
       <offer sku="УТ-00089530">
         <name>Лестница трехсекционная PROFSET 3х7 ступеней DLE307</name>

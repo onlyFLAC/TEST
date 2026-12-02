@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 12:50">
+<fm_catalog date="2026-12-02 13:19">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -964,14 +964,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4643</price>
-      </offer>
-      <offer sku="УТ-00008210">
-        <name>ЗУБР 38.1x17мм, радиус 12.7мм, фреза кромочная калевочная №1</name>
-        <vendor>ЗУБР</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4741</price>
       </offer>
       <offer sku="УТ-00008693">
         <name>Колонки Microlab B55(13) черный 17322</name>
@@ -10651,7 +10643,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>33500</price>
+        <price>36900</price>
       </offer>
       <offer sku="00000031299">
         <name>Шнек 150 мм для земли TT 800мм</name>
@@ -10662,7 +10654,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>14000</price>
+        <price>8300</price>
       </offer>
       <offer sku="00000031300">
         <name>Шнек 200 мм для земли TT 800мм</name>
@@ -10673,7 +10665,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>9625</price>
+        <price>17990</price>
       </offer>
       <offer sku="00000031441">
         <name>Набор инструментов Total Tools 25 шт. ST036-25</name>
@@ -20056,6 +20048,17 @@
         </pickup-options>
         <price>19190</price>
       </offer>
+      <offer sku="УТ-00045165">
+        <name>Двигатель для аккумуляторной дрели-шуруповерта BOSCH 1607000C5K</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952057743</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8888</price>
+      </offer>
       <offer sku="УТ-00045173">
         <name>Комплект угольных щеток BOSCH 1617014126</name>
         <vendor>BOSCH</vendor>
@@ -21871,7 +21874,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>11990</price>
+        <price>11380</price>
       </offer>
       <offer sku="УТ-00059400">
         <name>Лобзик электрический TT ЛЭ-1050БПЛ</name>
@@ -22221,6 +22224,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8900</price>
+      </offer>
+      <offer sku="УТ-00059821">
+        <name>Сушилка напольная Nika СБТ18/РЗ розовое золото</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111514491</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13999</price>
       </offer>
       <offer sku="УТ-00059822">
         <name>Доска гладильная Nika Н4 (в ассортименте)</name>
@@ -24973,7 +24987,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>8990</price>
+        <price>8830</price>
       </offer>
       <offer sku="УТ-00087284">
         <name>Лезвие-нож TT 20" для ГБ-510ПМ ГБ-510ПМ-№3</name>
@@ -24989,7 +25003,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6990</price>
+        <price>6580</price>
       </offer>
       <offer sku="УТ-00087376">
         <name>Шланг морозостойкий TT "Эластик" ШВ-20/12</name>

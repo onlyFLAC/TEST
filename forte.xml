@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 14:19">
+<fm_catalog date="2026-12-02 14:48">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2787,7 +2787,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1980</price>
+        <price>1970</price>
       </offer>
       <offer sku="УТ-00025511">
         <name>Вакуумный пакет для упаковки и хранения вещей, 60х80 см, Home// Palisad</name>
@@ -2798,7 +2798,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>875</price>
+        <price>865</price>
       </offer>
       <offer sku="УТ-00025512">
         <name>Вакуумный пакет для упаковки и хранения вещей, 70х100 см, Home// Palisad</name>
@@ -7504,7 +7504,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6929</price>
+        <price>6918</price>
       </offer>
       <offer sku="00000011814">
         <name>Киянка резиновая, 680 г, черная резина, фибергласовая рукоятка// Matrix</name>
@@ -7515,7 +7515,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3326</price>
+        <price>3315</price>
       </offer>
       <offer sku="00000012094">
         <name>Отвертка ''Point'', SL5,0 х 150 мм, CrV, 2-х компонентная рукоятка// Sparta</name>
@@ -7669,7 +7669,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>2059</price>
+        <price>2049</price>
       </offer>
       <offer sku="00000012803">
         <name>Набор ключей трубчатых торцевых 9 пр// Matrix</name>
@@ -7724,7 +7724,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1603</price>
+        <price>1593</price>
       </offer>
       <offer sku="00000013167">
         <name>Набор ключей комбинированных, трещоточных, шарнирных Matrix 6 шт. 14897</name>
@@ -7768,7 +7768,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>2535</price>
+        <price>2524</price>
       </offer>
       <offer sku="00000013603">
         <name>Длинногубцы Matrix 160 мм 17494</name>
@@ -7779,7 +7779,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1638</price>
+        <price>1628</price>
       </offer>
       <offer sku="00000013771">
         <name>Тиски, 75 мм, крепление для стола// Sparta красный</name>
@@ -7989,7 +7989,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4696</price>
+        <price>4685</price>
       </offer>
       <offer sku="00000014864">
         <name>Ножовка по дереву, 600 мм, шаг зубьев 12 мм, пластиковая рукоятка (Ижевск)// Россия</name>
@@ -8011,7 +8011,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4115</price>
+        <price>4108</price>
       </offer>
       <offer sku="00000015033">
         <name>Набор резцов по дереву Sparta 6 шт. 246065</name>
@@ -8022,7 +8022,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1720</price>
+        <price>1709</price>
       </offer>
       <offer sku="00000015063">
         <name>Лом-гвоздодер, двутавровый профиль, 600х30х17 мм// Gross</name>
@@ -8154,7 +8154,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7400</price>
+        <price>7389</price>
       </offer>
       <offer sku="00000015921">
         <name>Набор металлических хомутов Сибртех 50-70 мм 50 шт. 47563</name>
@@ -8165,7 +8165,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4627</price>
+        <price>4616</price>
       </offer>
       <offer sku="00000015949">
         <name>Набор стальных хомутов Сибртех 120-140 мм 25 шт. 47591</name>
@@ -8231,7 +8231,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4147</price>
+        <price>4137</price>
       </offer>
       <offer sku="00000016383">
         <name>Домкрат гидравлический подкатной, поворотная рукоятка, 2т LOW PROFILE, 100-350 мм// Stels</name>
@@ -8287,7 +8287,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7973</price>
+        <price>7963</price>
       </offer>
       <offer sku="00000016510">
         <name>Провода стартовые, 200 А, 2,3 м, сумка на молнии// Stels</name>
@@ -8422,7 +8422,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>2184</price>
+        <price>2173</price>
       </offer>
       <offer sku="00000016779">
         <name>Лопата снеговая без черенка Сибртех 330х365 мм 61536</name>
@@ -8456,7 +8456,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>2296</price>
+        <price>2307</price>
       </offer>
       <offer sku="00000016794">
         <name>Лопата снеговая Сибртех 420х425х1550 мм 61580</name>
@@ -8467,7 +8467,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3300</price>
+        <price>3290</price>
       </offer>
       <offer sku="00000016826">
         <name>Лопата для уборки снега пластиковая LUXE, 540х375х1520 мм, стальной черенок// Palisad</name>
@@ -8478,7 +8478,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>13623</price>
+        <price>13010</price>
       </offer>
       <offer sku="00000016829">
         <name>Снеговая лопата PALISAD LUXE COLOR LINE 460 х 335 мм 615915</name>
@@ -8690,7 +8690,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6065</price>
+        <price>6050</price>
       </offer>
       <offer sku="00000017672">
         <name>Бак для воды оцинкованный с крышкой (крышка с ручкой) 32л, без крана// Россия</name>
@@ -8756,7 +8756,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1300</price>
+        <price>1390</price>
       </offer>
       <offer sku="00000018017">
         <name>Тачка садово-строительная двухколесная Palisad 320 кг 100 л 68923</name>
@@ -8899,7 +8899,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>470</price>
+        <price>460</price>
       </offer>
       <offer sku="00000019513">
         <name>Кондуктор для алмазных сверл Matrix 4-13 мм 72833</name>
@@ -9045,7 +9045,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>342</price>
+        <price>390</price>
       </offer>
       <offer sku="00000020101">
         <name>Набор абразивных дисков Matrix P400 125 мм 10 шт. 73874</name>
@@ -9056,7 +9056,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>980</price>
+        <price>965</price>
       </offer>
       <offer sku="00000020120">
         <name>Набор шлифовальных кругов Matrix Р60 115х22.2 мм 5 шт. 73903</name>
@@ -9134,7 +9134,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>959</price>
+        <price>948</price>
       </offer>
       <offer sku="00000020723">
         <name>Губка для шлифования, 100 х 70 х 25 мм, мягкая, P 120// Matrix</name>
@@ -9167,7 +9167,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1319</price>
+        <price>1384</price>
       </offer>
       <offer sku="00000020906">
         <name>Клупп трубный 1/2''// Сибртех</name>
@@ -9178,7 +9178,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4276</price>
+        <price>4266</price>
       </offer>
       <offer sku="00000020911">
         <name>Набор метчиков и плашек Sparta М3-М12 20 шт. 773105</name>
@@ -9189,7 +9189,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>9213</price>
+        <price>9202</price>
       </offer>
       <offer sku="00000020955">
         <name>Набор полотен для ножовки Сибртех 300 мм 12 шт. 77764</name>
@@ -9333,7 +9333,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3975</price>
+        <price>3790</price>
       </offer>
       <offer sku="00000021630">
         <name>Таз строительный Сибртех 90 л прямоугольный 81445</name>
@@ -9389,7 +9389,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3995</price>
+        <price>3190</price>
       </offer>
       <offer sku="00000021648">
         <name>Таз строительный прямоугольный Sparta 60 л 814525</name>
@@ -9467,7 +9467,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>760</price>
+        <price>750</price>
       </offer>
       <offer sku="00000022142">
         <name>Кельма печника, стальная, пластиковая ручка Россия// Сибртех</name>
@@ -9516,7 +9516,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>400</price>
+        <price>390</price>
       </offer>
       <offer sku="00000022405">
         <name>Лента клейкая противоскользящая, c фотолюминисцентной полосой 50 мм. х 5м.// Matrix</name>
@@ -9582,7 +9582,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>500</price>
+        <price>590</price>
       </offer>
       <offer sku="00000022495">
         <name>Изоленте Сибртех белая 19 мм 20 м 88798</name>
@@ -9593,7 +9593,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>420</price>
+        <price>330</price>
       </offer>
       <offer sku="00000022510">
         <name>Фумлента Сибртех 25мм 10 м 88892</name>
@@ -9604,7 +9604,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>396</price>
+        <price>385</price>
       </offer>
       <offer sku="00000022568">
         <name>Щиток защитный НБТ, 400х220 мм, поликарбонат Россия// Сибртех</name>
@@ -9626,7 +9626,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3940</price>
+        <price>3830</price>
       </offer>
       <offer sku="00000022664">
         <name>Раскладка для инструмента настенная Matrix 675х450 мм 90245</name>
@@ -9637,7 +9637,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4995</price>
+        <price>4990</price>
       </offer>
       <offer sku="00000022702">
         <name>Фонарь светодиодный Stern 18+1 LED SoS 3хААА 90522</name>
@@ -9659,7 +9659,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>8959</price>
+        <price>8948</price>
       </offer>
       <offer sku="00000022756">
         <name>Ящик для инструмента STELS 23" 90706</name>
@@ -9766,7 +9766,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3393</price>
+        <price>3383</price>
       </offer>
       <offer sku="00000023255">
         <name>Замок тросовый универсальный, 10 х 650 мм// Matrix</name>
@@ -9788,7 +9788,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1916</price>
+        <price>1905</price>
       </offer>
       <offer sku="00000023265">
         <name>Замок тросовый универсальный, 10 х 960 мм// Matrix</name>
@@ -16414,7 +16414,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>8370</price>
+        <price>8360</price>
       </offer>
       <offer sku="00000063556">
         <name>Бур по бетону, 7 x 110 мм, SDS PLUS// Сибртех</name>
@@ -19217,7 +19217,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6526</price>
+        <price>6511</price>
       </offer>
       <offer sku="УТ-00001819">
         <name>Перчатки универсальные, усиленные, размер 10// Denzel</name>
@@ -19247,7 +19247,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3480</price>
+        <price>3190</price>
       </offer>
       <offer sku="УТ-00001925">
         <name>Венец полиамидный СИБРТЕХ для БСЛ-120 95448005</name>
@@ -19258,7 +19258,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7755</price>
+        <price>7736</price>
       </offer>
       <offer sku="УТ-00002002">
         <name>Стойка для УШМ Einhell TS 230/1 (4431051)</name>
@@ -19323,7 +19323,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>950</price>
+        <price>940</price>
       </offer>
       <offer sku="УТ-00002258">
         <name>Машина шлифовальная экцентриковая аккумуляторная Bosch GEX 185-li 06013A5021</name>
@@ -20711,14 +20711,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>60600</price>
-      </offer>
-      <offer sku="УТ-00049871">
-        <name>Конвектор электрический XCE-1000, 230 В, 1000 Вт, белый, сушилка, колеса, Х-элемент// Denzel</name>
-        <vendor>Denzel</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22758</price>
       </offer>
       <offer sku="УТ-00051211">
         <name>Отвертка аккумуляторная BOSCH GO Gen 3 06019H2201</name>

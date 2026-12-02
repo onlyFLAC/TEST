@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 10:23">
+<fm_catalog date="2026-12-02 10:52">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12791,6 +12791,17 @@
         </pickup-options>
         <price>2787</price>
       </offer>
+      <offer sku="00000034629">
+        <name>Набор пилок для лобзика BOSCH T244D 5 шт. 2608630058</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140006859</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2690</price>
+      </offer>
       <offer sku="00000034630">
         <name>5 ЛОБЗИКОВЫХ ПИЛОК T 119 ВО, HCS</name>
         <vendor>BOSCH</vendor>
@@ -19675,6 +19686,14 @@
         </pickup-options>
         <price>27759</price>
       </offer>
+      <offer sku="УТ-00040481">
+        <name>Тарелка опорная для шлифмашины BOSCH GEX 125-1 AE 125 мм 1600A01CU1</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7920</price>
+      </offer>
       <offer sku="УТ-00040571">
         <name>Лобзик электрический BOSCH GST 750 06015B4121</name>
         <vendor>BOSCH</vendor>
@@ -23358,6 +23377,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11720</price>
+      </offer>
+      <offer sku="УТ-00063824">
+        <name>Набор инструмента расширенный BOSCH 52 предмета 1600A02BY7</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952643373</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>73280</price>
       </offer>
       <offer sku="УТ-00063825">
         <name>Набор торцевых головок 1/4" BOSCH 34 предмета 1600A02BY1</name>

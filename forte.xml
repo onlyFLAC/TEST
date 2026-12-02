@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-02 13:19">
+<fm_catalog date="2026-12-02 13:49">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11608,17 +11608,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>47400</price>
-      </offer>
-      <offer sku="00000032652">
-        <name>Отрезная машина по стали GCD 12 JL</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140721561</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>356900</price>
       </offer>
       <offer sku="00000032654">
         <name>Диск отрезной по металлу Bosch 125х2 мм 2608600094</name>

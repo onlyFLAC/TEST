@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 10:54">
+<fm_catalog date="2026-12-03 11:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -9884,7 +9884,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>29990</price>
+        <price>25700</price>
       </offer>
       <offer sku="00000023888">
         <name>Фен строительный CROWN CT19007BMC</name>
@@ -10859,22 +10859,6 @@
         </pickup-options>
         <price>157700</price>
       </offer>
-      <offer sku="00000031904">
-        <name>Стремянка односторонняя KRAUSE SOLIDY 3 ступ. 126214</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>34400</price>
-      </offer>
-      <offer sku="00000031905">
-        <name>Стремянка односторонняя KRAUSE SOLIDY 4 ступ. 126221</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>40900</price>
-      </offer>
       <offer sku="00000031907">
         <name>Стремянка односторонняя KRAUSE SOLIDY 6 ступ. 126245</name>
         <vendor>Krause</vendor>
@@ -11517,17 +11501,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14952</price>
-      </offer>
-      <offer sku="00000032601">
-        <name>Набор сверл PointTeQ 7pcs Mini X</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140917650</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3576</price>
       </offer>
       <offer sku="00000032616">
         <name>Пила дисковая настольная (распиловочный стол) Bosch GTS 10 XC Professional 0601B30400</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 15:51">
+<fm_catalog date="2026-12-03 16:20">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -26790,6 +26790,70 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>430497</price>
+      </offer>
+      <offer sku="УТ-00104307">
+        <name>Перефоратор сетевой MYTOL MT18238</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>23500</price>
+      </offer>
+      <offer sku="УТ-00104308">
+        <name>Дрель-шуруповерт аккумуляторная MYTOL MT21172-1.5C1</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17550</price>
+      </offer>
+      <offer sku="УТ-00104309">
+        <name>Дрель-шуруповерт аккумуляторная MYTOL MT21173-1.5C1</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>20000</price>
+      </offer>
+      <offer sku="УТ-00104310">
+        <name>Дрель-шуруповерт аккумуляторная MYTOL MT21159-1.5C1</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>37990</price>
+      </offer>
+      <offer sku="УТ-00104313">
+        <name>Шлифмашина угловая (болгарка) сетевая MYTOL 125 мм MT13747-125</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12990</price>
+      </offer>
+      <offer sku="УТ-00104317">
+        <name>Лобзик сетевой MYTOL MT15352-65</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17000</price>
+      </offer>
+      <offer sku="УТ-00104318">
+        <name>Пила циркулярная MYTOL MT15351-185</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>22990</price>
+      </offer>
+      <offer sku="УТ-00104321">
+        <name>Уровень лазерный MYTOL MT44186</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>24500</price>
       </offer>
     </offers>
   </shop>

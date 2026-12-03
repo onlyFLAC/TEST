@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 18:19">
+<fm_catalog date="2026-12-03 18:48">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5511,17 +5511,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9990</price>
-      </offer>
-      <offer sku="00000005697">
-        <name>ЗУБР Мастер 130х270 мм гладилка нержавеющая с пластиковой ручкой</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373372643</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2150</price>
       </offer>
       <offer sku="00000005738">
         <name>Сверло по металлу ЗУБР 5.5х93 мм 29605-5.5</name>
@@ -22495,17 +22484,6 @@
         </pickup-options>
         <price>8590</price>
       </offer>
-      <offer sku="УТ-00060233">
-        <name>Клапан донный Frap 32 мм хром F60</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477615801</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6310</price>
-      </offer>
       <offer sku="УТ-00060266">
         <name>Смеситель Frap под фильтр F4374-5 с гибким изливом хром, серый</name>
         <vendor>Frap</vendor>
@@ -24337,17 +24315,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6210</price>
-      </offer>
-      <offer sku="УТ-00075509">
-        <name>Санки игрушка Nika "ТИМКА 3К УНИВЕРСАЛ+" Т3КУ+/Г голубой</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111506083</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>25000</price>
       </offer>
       <offer sku="УТ-00075608">
         <name>Ключ динамометрический WERA Click-Torque C1 05075620001</name>

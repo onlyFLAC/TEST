@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 23:42">
+<fm_catalog date="2026-12-04 00:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23289,17 +23289,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12470</price>
-      </offer>
-      <offer sku="УТ-00063838">
-        <name>Набор отверток Bosch 6 шт. 1600A02BX7</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952643274</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11330</price>
       </offer>
       <offer sku="УТ-00063882">
         <name>Видеорегистратор Neoline Flash 2K Wi-Fi</name>

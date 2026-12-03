@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 11:24">
+<fm_catalog date="2026-12-03 11:54">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7476,17 +7476,6 @@
         </pickup-options>
         <price>3315</price>
       </offer>
-      <offer sku="00000012094">
-        <name>Отвертка ''Point'', SL5,0 х 150 мм, CrV, 2-х компонентная рукоятка// Sparta</name>
-        <vendor>Sparta</vendor>
-        <barcodes>
-          <barcode>4044996116303</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>383</price>
-      </offer>
       <offer sku="00000012165">
         <name>Отвертка "Era", PZ 2 x 100 мм, CrV, 3-х компонентная рукоятка// Matrix</name>
         <vendor>Matrix</vendor>
@@ -10695,7 +10684,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>22000</price>
+        <price>21800</price>
       </offer>
       <offer sku="00000031550">
         <name>Тачка строительная одноколесная TotalTools Т-1122</name>
@@ -22552,17 +22541,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6310</price>
-      </offer>
-      <offer sku="УТ-00060243">
-        <name>Смеситель для кухни Frap оружейная сталь F4497-9</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477629129</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>35990</price>
       </offer>
       <offer sku="УТ-00060266">
         <name>Смеситель Frap под фильтр F4374-5 с гибким изливом хром, серый</name>

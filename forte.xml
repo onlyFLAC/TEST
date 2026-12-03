@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 08:26">
+<fm_catalog date="2026-12-03 08:56">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21438,6 +21438,17 @@
         </pickup-options>
         <price>11240</price>
       </offer>
+      <offer sku="УТ-00056371">
+        <name>Ножницы технические KRAFTOOL "BULLDOG" 250 мм 23203</name>
+        <vendor>KRAFTOOL</vendor>
+        <barcodes>
+          <barcode>4034229244699</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11479</price>
+      </offer>
       <offer sku="УТ-00056387">
         <name>ЗУБР 12 в 1, облегченная рукоятка 105 мм, мультитул, многофункциональный инструмент (47752)</name>
         <vendor>ЗУБР</vendor>
@@ -22524,6 +22535,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>33100</price>
+      </offer>
+      <offer sku="УТ-00060209">
+        <name>Смеситель Frap с гигиеническим душем F7503-9 оружейная сталь</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477627484</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>25130</price>
       </offer>
       <offer sku="УТ-00060212">
         <name>Душ гигиенический Frap встраиваемый сатин F72801</name>
@@ -23988,6 +24010,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>18885</price>
+      </offer>
+      <offer sku="УТ-00072496">
+        <name>Кусачки KNIPEX 78 61 125 ESD</name>
+        <vendor>KNIPEX</vendor>
+        <barcodes>
+          <barcode>4003773025184</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>20890</price>
       </offer>
       <offer sku="УТ-00072506">
         <name>Кусачки диагональные KNIPEX 70 06 160</name>

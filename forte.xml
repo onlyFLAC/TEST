@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-03 20:17">
+<fm_catalog date="2026-12-03 20:46">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21266,17 +21266,6 @@
         </pickup-options>
         <price>53050</price>
       </offer>
-      <offer sku="УТ-00056025">
-        <name>Табурет круглый Nika "ФАБРИК 2" ТФ02/СК слоновая кость</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4620032741687</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7120</price>
-      </offer>
       <offer sku="УТ-00056027">
         <name>Сиденье в ванну раздвижное Nika СВ3</name>
         <vendor>Nika</vendor>
@@ -24064,17 +24053,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>312000</price>
-      </offer>
-      <offer sku="УТ-00072732">
-        <name>Санки детские Nika "NIKKI 3" N3/Г2 голубой</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111509046</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28878</price>
       </offer>
       <offer sku="УТ-00072735">
         <name>Сушилка напольная Nika СБ4/Б белый</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 16:50">
+<fm_catalog date="2026-12-04 17:20">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -590,6 +590,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13964</price>
+      </offer>
+      <offer sku="УТ-00005412">
+        <name>Лестница-стремянка двусторонняя Nika ННДС4</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111503631</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17396</price>
       </offer>
       <offer sku="УТ-00005413">
         <name>Корзина для белья на металлокаркасе Nika HSC3/1 бамбук</name>
@@ -4388,17 +4399,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>30661</price>
-      </offer>
-      <offer sku="УТ-00040254">
-        <name>Стол складной туристический Nika ТСТ/ЯС ясень черный</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111522991</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11471</price>
       </offer>
       <offer sku="УТ-00040256">
         <name>Стул складной туристический Nika TC/ЯC ясень черный</name>
@@ -22797,6 +22797,14 @@
         </pickup-options>
         <price>13951</price>
       </offer>
+      <offer sku="УТ-00061507">
+        <name>Штроборез ЗУБР ЗШ-П30-1600 ПСТК</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>92440</price>
+      </offer>
       <offer sku="УТ-00061577">
         <name>Сушилка для белья Essence Hausler</name>
         <vendor>Hausler</vendor>
@@ -26244,7 +26252,7 @@
         <price>108500</price>
       </offer>
       <offer sku="УТ-00097738">
-        <name>Рефрактометр 3в1(антифриз, электролит, омывающая жидкость), в пластиковом футляре F-9G0303 F-9G0303</name>
+        <name>Рефрактометр 3в1 Forsage F-9G0303</name>
         <vendor>Forsage</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>

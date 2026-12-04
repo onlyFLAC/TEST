@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-05 01:38">
+<fm_catalog date="2026-12-05 02:08">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11464,17 +11464,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>159100</price>
-      </offer>
-      <offer sku="00000032631">
-        <name>Нивелир оптический GOL26 D+BT160+GR500 0601068002 Bosch</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140744997</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>217700</price>
       </offer>
       <offer sku="00000032634">
         <name>Нож сменный для газонокосилки Bosch ROTAK 32/320 F016800340</name>

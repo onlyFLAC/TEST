@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 17:49">
+<fm_catalog date="2026-12-04 18:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -17743,17 +17743,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>59990</price>
-      </offer>
-      <offer sku="00000073682">
-        <name>ЗМИ Подставка для обуви "Альфа 13" с сиденьем и ящиком Белый</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610093788325</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14940</price>
       </offer>
       <offer sku="00000073683">
         <name>Подставка для обуви ЗМИ ''Альфа 13'' с сиденьем и ящиком Медный Антик</name>

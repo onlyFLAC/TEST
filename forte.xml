@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 09:58">
+<fm_catalog date="2026-12-04 10:28">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5754,6 +5754,17 @@
         </pickup-options>
         <price>13630</price>
       </offer>
+      <offer sku="00000006536">
+        <name>ЗУБР ЭКСПЕРТ-3D, 100 мм, многофункциональные слесарные тиски с поворотом в двух плоскостях на 360°</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373044434</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>61221</price>
+      </offer>
       <offer sku="00000006569">
         <name>Измельчитель садовый ЗУБР ЗИЭ-40-2500</name>
         <vendor>ЗУБР</vendor>
@@ -10718,6 +10729,17 @@
         </pickup-options>
         <price>27000</price>
       </offer>
+      <offer sku="00000031836">
+        <name>Стремянка односторонняя KRAUSE CORDA 5 ступ. 729</name>
+        <vendor>Krause</vendor>
+        <barcodes>
+          <barcode>4009199000729</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>44800</price>
+      </offer>
       <offer sku="00000031839">
         <name>Стремянка односторонняя KRAUSE CORDA 8 ступ. 767</name>
         <vendor>Krause</vendor>
@@ -11926,17 +11948,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>74600</price>
-      </offer>
-      <offer sku="00000032902">
-        <name>Фен технический Bosch GHG 20-63 06012A6201</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140889452</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>82600</price>
       </offer>
       <offer sku="00000032917">
         <name>Машина фрезерная вертикальная Bosch POF 1200 AE 060326A100</name>

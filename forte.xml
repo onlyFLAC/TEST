@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 15:22">
+<fm_catalog date="2026-12-04 15:52">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8992,17 +8992,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1490</price>
-      </offer>
-      <offer sku="00000020247">
-        <name>Круг лепестковый для дрели, 30 х 20 х 6 мм, P 120// Matrix</name>
-        <vendor>Matrix</vendor>
-        <barcodes>
-          <barcode>4044996137391</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>936</price>
       </offer>
       <offer sku="00000020249">
         <name>Диск лепестковый MATRIX Р40 40х20 мм 74165</name>
@@ -22829,14 +22818,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13951</price>
-      </offer>
-      <offer sku="УТ-00061507">
-        <name>Штроборез ЗУБР ЗШ-П30-1600 ПСТК</name>
-        <vendor>ЗУБР</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>92440</price>
       </offer>
       <offer sku="УТ-00061577">
         <name>Сушилка для белья Essence Hausler</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 08:59">
+<fm_catalog date="2026-12-04 09:29">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4230,6 +4230,17 @@
         </pickup-options>
         <price>405830</price>
       </offer>
+      <offer sku="УТ-00040107">
+        <name>Машина шлифовальная экцентриковая Bosch GEX 125 06013A8020</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423242270</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>44100</price>
+      </offer>
       <offer sku="УТ-00040230">
         <name>Велосипед детский Nika ВДН4/4 черный с лимонным</name>
         <vendor>Nika</vendor>
@@ -8351,6 +8362,17 @@
         </pickup-options>
         <price>3390</price>
       </offer>
+      <offer sku="00000016790">
+        <name>Лопата снеговая Сибртех 360х405х1550 мм 61574</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4606800043740</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2307</price>
+      </offer>
       <offer sku="00000016794">
         <name>Лопата снеговая Сибртех 420х425х1550 мм 61580</name>
         <vendor>Сибртех</vendor>
@@ -8584,17 +8606,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6050</price>
-      </offer>
-      <offer sku="00000017672">
-        <name>Бак для воды оцинкованный с крышкой (крышка с ручкой) 32л, без крана// Россия</name>
-        <vendor>Россия</vendor>
-        <barcodes>
-          <barcode>4606800033642</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8480</price>
       </offer>
       <offer sku="00000017681">
         <name>Лейка садовая Россия 2 л 67505</name>
@@ -15113,6 +15124,17 @@
         </pickup-options>
         <price>39700</price>
       </offer>
+      <offer sku="00000048213">
+        <name>Пылесос Artel VCC 0120 серый</name>
+        <vendor>Artel</vendor>
+        <barcodes>
+          <barcode>4780067934444</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>42990</price>
+      </offer>
       <offer sku="00000050075">
         <name>Электроды сварочные Monolith РЦ ТМ 4 мм 2.5 кг</name>
         <vendor>Monolith</vendor>
@@ -21213,6 +21235,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>53050</price>
+      </offer>
+      <offer sku="УТ-00056025">
+        <name>Табурет круглый Nika "ФАБРИК 2" ТФ02/СК слоновая кость</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4620032741687</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7120</price>
       </offer>
       <offer sku="УТ-00056027">
         <name>Сиденье в ванну раздвижное Nika СВ3</name>

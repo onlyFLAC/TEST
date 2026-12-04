@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 13:54">
+<fm_catalog date="2026-12-04 14:23">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1713,6 +1713,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2090</price>
+      </offer>
+      <offer sku="УТ-00015109">
+        <name>ЗУБР МУЛЬТИРЕЗ 200 мм, Универсальные технические ножницы (23215) 23215</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373444616</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3270</price>
       </offer>
       <offer sku="УТ-00015132">
         <name>НИЗ 200 мм, Комбинированные плоскогубцы (2212-1-20) 2212-1-20</name>
@@ -4712,6 +4723,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>43800</price>
+      </offer>
+      <offer sku="00000002139">
+        <name>KRAFTOOL KAYMAN тросорез профессиональный, 190 мм.</name>
+        <vendor>KRAFTOOL</vendor>
+        <barcodes>
+          <barcode>4034229108786</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8080</price>
       </offer>
       <offer sku="00000002153">
         <name>Уровень лазерный Kraftool LL-3D-2 34640-2</name>
@@ -14237,17 +14259,6 @@
         </pickup-options>
         <price>1790</price>
       </offer>
-      <offer sku="00000038981">
-        <name>Сверло спиральное по металлу BOSCH HSS PointTeQ 10 мм 2608577174</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140906838</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1155</price>
-      </offer>
       <offer sku="00000038983">
         <name>Сверло по металлу BOSCH PointTeQ 13 мм 2608577177</name>
         <vendor>BOSCH</vendor>
@@ -22377,6 +22388,17 @@
         </pickup-options>
         <price>8590</price>
       </offer>
+      <offer sku="УТ-00060245">
+        <name>Смеситель для кухни Frap оружейная сталь F4462-9</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477625770</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>24190</price>
+      </offer>
       <offer sku="УТ-00060266">
         <name>Смеситель Frap под фильтр F4374-5 с гибким изливом хром, серый</name>
         <vendor>Frap</vendor>
@@ -22384,6 +22406,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>48730</price>
+      </offer>
+      <offer sku="УТ-00060279">
+        <name>Смеситель Frap для кухни F40994-6 Черный из нержавеющий стали</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477623486</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>21760</price>
+      </offer>
+      <offer sku="УТ-00060284">
+        <name>Смеситель для кухни Frap нержавеющая сталь F40899</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477622816</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12140</price>
       </offer>
       <offer sku="УТ-00060328">
         <name>Полотенцедержатель Frap 302 черный F30201</name>
@@ -23486,6 +23530,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>88080</price>
+      </offer>
+      <offer sku="УТ-00065340">
+        <name>ЗУБР 125 мм, Мини бокорезы, Профессионал-Чисторез (22172)</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373540189</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1985</price>
       </offer>
       <offer sku="УТ-00065434">
         <name>ЗУБР 24 мм, витая стальная латунированная проволока 0.3 мм, набор кистевых щеток для дрели, Профессионал (35225-24-H2)</name>

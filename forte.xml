@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 19:47">
+<fm_catalog date="2026-12-04 20:16">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12736,17 +12736,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3134</price>
-      </offer>
-      <offer sku="00000034679">
-        <name>5 ЛОБЗИКОВЫХ ПИЛОК T 344 DP, HCS</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140264198</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4384</price>
       </offer>
       <offer sku="00000034687">
         <name>Набор лобзиковых пилок BOSCH T101BF 5 шт. 2608634234</name>

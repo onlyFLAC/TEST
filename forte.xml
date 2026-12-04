@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 17:20">
+<fm_catalog date="2026-12-04 17:49">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4185,6 +4185,29 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>39990</price>
+      </offer>
+      <offer sku="УТ-00028791">
+        <name>Вешалка настенная ЗМИ "ТОРОНТО 5" ВНТ5Б белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195633103</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4930</price>
+      </offer>
+      <offer sku="УТ-00028792">
+        <name>Вешалка настенная ЗМИ "ТОРОНТО 5" ВНТ5Ч черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195633097</barcode>
+          <barcode>4640047369768</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4910</price>
       </offer>
       <offer sku="УТ-00028794">
         <name>Вешалка настенная ЗМИ "ТОРОНТО 7" ВНТ7 графит</name>
@@ -15669,6 +15692,17 @@
         </pickup-options>
         <price>1765</price>
       </offer>
+      <offer sku="00000059141">
+        <name>Вешалка настенная ЗМИ "НОРМА 7" ВН66 белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093785812</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3500</price>
+      </offer>
       <offer sku="00000059150">
         <name>Подставка для обуви ЗМИ "АЛЬФА 22" ПДОА22 коричневая (ПДО12М)</name>
         <vendor>ЗМИ</vendor>
@@ -15691,6 +15725,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8200</price>
+      </offer>
+      <offer sku="00000059163">
+        <name>Подставка для обуви ЗМИ "АЛЬФА 33" ПДОА33 черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093788226</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9990</price>
       </offer>
       <offer sku="00000059166">
         <name>Подставка для обуви с сиденьем и ящиком ЗМИ "АЛЬФА 33" ПДОА33СЯ черная</name>
@@ -15814,6 +15859,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>5390</price>
+      </offer>
+      <offer sku="00000059210">
+        <name>Табурет круглый ЗМИ "ПЕНЕК ЛЕГКИЙ" 180 Т270 бежевый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011874465</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4200</price>
       </offer>
       <offer sku="00000059224">
         <name>Вешалка костюмная ЗМИ "СТИЛЬ 3" ВНП300 черная</name>
@@ -16527,6 +16583,17 @@
         </pickup-options>
         <price>20960</price>
       </offer>
+      <offer sku="00000064204">
+        <name>Подставка для обуви ЗМИ "АЛЬФА 15" ПДОА 15 коричневый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195634391</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17500</price>
+      </offer>
       <offer sku="00000064210">
         <name>Подставка для обуви ЗМИ ''ЖЕНЕВА 13'' Белый</name>
         <vendor>ЗМИ</vendor>
@@ -16537,6 +16604,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12530</price>
+      </offer>
+      <offer sku="00000064214">
+        <name>Подставка для обуви ЗМИ ''ЖЕНЕВА 33'' Белый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093787922</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>18800</price>
       </offer>
       <offer sku="00000064221">
         <name>Подставка для обуви ЗМИ "ЖЕНЕВА 35" ПДОЖ35 графит</name>
@@ -16589,6 +16667,18 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7010</price>
+      </offer>
+      <offer sku="00000064237">
+        <name>Подставка для цветов ЗМИ "АРКА 5" коричневая ПДЦ414</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195634469</barcode>
+          <barcode>4640011879088</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8630</price>
       </offer>
       <offer sku="00000064260">
         <name>Табурет-стремянка ЗМИ "КОНЕК" ТС277 белый</name>
@@ -16733,6 +16823,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>10690</price>
+      </offer>
+      <offer sku="00000064343">
+        <name>Вешалка напольная разборная ЗМИ "КОРОНА" ВНП366 белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093784969</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9400</price>
       </offer>
       <offer sku="00000064347">
         <name>Вешалка-стойка ЗМИ "ДЕРЕВО" ВНП211 белая</name>
@@ -17129,6 +17230,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>15500</price>
+      </offer>
+      <offer sku="00000070612">
+        <name>Вешалка костюмная ЗМИ "РИМИНИ 2М" ВКР2М черный</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093787144</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14065</price>
       </offer>
       <offer sku="00000070655">
         <name>Цепь STIHL 66 зв. 3/8" 1.6 мм 36RM RAPID MICRO 36520000066</name>
@@ -17632,6 +17744,17 @@
         </pickup-options>
         <price>59990</price>
       </offer>
+      <offer sku="00000073682">
+        <name>ЗМИ Подставка для обуви "Альфа 13" с сиденьем и ящиком Белый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093788325</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14940</price>
+      </offer>
       <offer sku="00000073683">
         <name>Подставка для обуви ЗМИ ''Альфа 13'' с сиденьем и ящиком Медный Антик</name>
         <vendor>ЗМИ</vendor>
@@ -17948,6 +18071,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>111900</price>
+      </offer>
+      <offer sku="00000075233">
+        <name>Система гардеробная ЗМИ "СКАНДИНАВИЯ 1" ГСС1 черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093788097</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>32210</price>
       </offer>
       <offer sku="00000075234">
         <name>Система гардеробная ЗМИ "СКАНДИНАВИЯ 1" ГСС1 белый</name>
@@ -21156,6 +21290,50 @@
         </pickup-options>
         <price>53050</price>
       </offer>
+      <offer sku="УТ-00055948">
+        <name>Обувница ЗМИ "ТОРОНТО 23Л" СКТ23Л черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195633554</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19479</price>
+      </offer>
+      <offer sku="УТ-00055949">
+        <name>Обувница ЗМИ "ТОРОНТО 23Л" СКТ23Л белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195633561</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>22000</price>
+      </offer>
+      <offer sku="УТ-00055965">
+        <name>Прихожая ЗМИ 34 НеШкаф (системы открытого хранения) Черный</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195634827</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>56730</price>
+      </offer>
+      <offer sku="УТ-00055972">
+        <name>Вешалка с полкой ЗМИ "ТОРОНТО 21Д" ВСПТ21Д белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195633066</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12720</price>
+      </offer>
       <offer sku="УТ-00056025">
         <name>Табурет круглый Nika "ФАБРИК 2" ТФ02/СК слоновая кость</name>
         <vendor>Nika</vendor>
@@ -22537,17 +22715,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6626</price>
-      </offer>
-      <offer sku="УТ-00060804">
-        <name>Компрессор безмасляный ECO AE-50-OF1</name>
-        <vendor>ECO</vendor>
-        <barcodes>
-          <barcode>8213112891554</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>127880</price>
       </offer>
       <offer sku="УТ-00060869">
         <name>Набор пневмоинструмента ECO SGK-5 (5 предметов,верх. бак)</name>
@@ -26250,14 +26417,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>108500</price>
-      </offer>
-      <offer sku="УТ-00097738">
-        <name>Рефрактометр 3в1 Forsage F-9G0303</name>
-        <vendor>Forsage</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11290</price>
       </offer>
       <offer sku="УТ-00098000">
         <name>Головка ударная глубокая 36мм 3/4" (6гр.) JCB-46510036 JCB-46510036</name>

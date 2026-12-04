@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 14:23">
+<fm_catalog date="2026-12-04 14:53">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10736,17 +10736,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>27000</price>
-      </offer>
-      <offer sku="00000031836">
-        <name>Стремянка односторонняя KRAUSE CORDA 5 ступ. 729</name>
-        <vendor>Krause</vendor>
-        <barcodes>
-          <barcode>4009199000729</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>44800</price>
       </offer>
       <offer sku="00000031839">
         <name>Стремянка односторонняя KRAUSE CORDA 8 ступ. 767</name>
@@ -24209,6 +24198,17 @@
         </pickup-options>
         <price>6210</price>
       </offer>
+      <offer sku="УТ-00075509">
+        <name>Санки игрушка Nika "ТИМКА 3К УНИВЕРСАЛ+" Т3КУ+/Г голубой</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111506083</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>25000</price>
+      </offer>
       <offer sku="УТ-00075608">
         <name>Ключ динамометрический WERA Click-Torque C1 05075620001</name>
         <vendor>Wera</vendor>
@@ -26570,6 +26570,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>62858</price>
+      </offer>
+      <offer sku="УТ-00103733">
+        <name>Бочковой рычажный насос для ДТ, масла, керосина, для бочек 50-205 л, 0,3 л/ход</name>
+        <vendor>Petropump</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19805</price>
       </offer>
       <offer sku="УТ-00103734">
         <name>FM150-0.5 - 4-х разрядный механический счетчик, 1" BSP</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-04 10:28">
+<fm_catalog date="2026-12-04 10:57">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -9957,17 +9957,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>26290</price>
-      </offer>
-      <offer sku="00000024769">
-        <name>Машина алмазного бурения DD 4025 MF ALTECO Professional</name>
-        <vendor>ALTECO</vendor>
-        <barcodes>
-          <barcode>4870216450229</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>209000</price>
       </offer>
       <offer sku="00000024777">
         <name>Фен строительный ALTECO HG 0606 27139</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-06 00:09">
+<fm_catalog date="2026-12-06 00:38">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -781,14 +781,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21690</price>
-      </offer>
-      <offer sku="УТ-00006309">
-        <name>Стремянка односторонняя складная KRAUSE SAFETY 4 ступ. 128942</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>56800</price>
       </offer>
       <offer sku="УТ-00006312">
         <name>Стремянка односторонняя складная KRAUSE SAFETY 7 ступ. 128973</name>

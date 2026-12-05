@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-05 21:12">
+<fm_catalog date="2026-12-05 21:41">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8237,17 +8237,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6440</price>
-      </offer>
-      <offer sku="00000016537">
-        <name>Трос буксировочный 7 тонн, 2 крюка, сумка на молнии, Россия // Stels</name>
-        <vendor>STELS</vendor>
-        <barcodes>
-          <barcode>4606800046390</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3094</price>
       </offer>
       <offer sku="00000016544">
         <name>Органайзер автомобильный на спинку сиденья // Stels</name>

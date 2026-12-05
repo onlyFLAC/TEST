@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-05 12:53">
+<fm_catalog date="2026-12-05 13:23">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8473,17 +8473,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2640</price>
-      </offer>
-      <offer sku="00000017327">
-        <name>Набор для подключения шланга 1/2" (распылитель, 3 адаптера к распылителю)// Palisad</name>
-        <vendor>Palisad</vendor>
-        <barcodes>
-          <barcode>4044996000558</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1255</price>
       </offer>
       <offer sku="00000017378">
         <name>Адаптер с внешней резьбой 3/4", LUXE// Palisad</name>
@@ -22447,14 +22436,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7480</price>
-      </offer>
-      <offer sku="УТ-00060341">
-        <name>Душевая система Frap F2491-9 Оружейная Сталь с изливом</name>
-        <vendor>Frap</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>119270</price>
       </offer>
       <offer sku="УТ-00060343">
         <name>Душевая система Frap F2491 Хром с изливом</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-05 19:14">
+<fm_catalog date="2026-12-05 19:43">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -16205,17 +16205,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2780</price>
-      </offer>
-      <offer sku="00000063684">
-        <name>Уплотнитель резиновый для окон и дверей Сибртех 12 м, профиль "D", коричневый 88910</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4044996198392</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1740</price>
       </offer>
       <offer sku="00000063690">
         <name>Уплотнитель резиновый, 6 м, профиль "D", коричневый// Сибртех</name>

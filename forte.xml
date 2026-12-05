@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-05 11:55">
+<fm_catalog date="2026-12-05 12:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -18285,17 +18285,6 @@
         </pickup-options>
         <price>27483</price>
       </offer>
-      <offer sku="УТ-00000189">
-        <name>Набор сабельных полотен BOSCH S922EF 2 шт. 2609256706</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140390637</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3327</price>
-      </offer>
       <offer sku="УТ-00000199">
         <name>Распылитель пены Bosch 450 мл F016800509</name>
         <vendor>BOSCH</vendor>
@@ -19765,14 +19754,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>26200</price>
-      </offer>
-      <offer sku="УТ-00042453">
-        <name>Пила настольная Einhell TC-TS 2025/2 U 4340490</name>
-        <vendor>Einhell</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>129900</price>
       </offer>
       <offer sku="УТ-00042469">
         <name>Сетев. Лобзик Einhell TC-JS 60/1 (4321135)</name>

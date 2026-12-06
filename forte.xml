@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-06 12:21">
+<fm_catalog date="2026-12-06 12:50">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -25435,17 +25435,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9550</price>
-      </offer>
-      <offer sku="УТ-00091562">
-        <name>Отвертка с трещоткой BOSCH 1600A027PP</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952614199</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8540</price>
       </offer>
       <offer sku="УТ-00091565">
         <name>Набор TORX-отверток BOSCH 5 предметов 1600A02BX6</name>

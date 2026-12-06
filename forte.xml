@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-06 14:48">
+<fm_catalog date="2026-12-06 15:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10300,17 +10300,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13490</price>
-      </offer>
-      <offer sku="00000027293">
-        <name>Пила торцовочная ЗУБР ЗПТК-210-1500</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373119477</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>81710</price>
       </offer>
       <offer sku="00000027298">
         <name>Лобзик электрический BOSCH PST 750 PE 06033A0520</name>

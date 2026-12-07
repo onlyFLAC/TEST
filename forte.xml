@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 19:20">
+<fm_catalog date="2026-12-07 19:49">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -19354,17 +19354,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>251960</price>
-      </offer>
-      <offer sku="УТ-00002266">
-        <name>Пила сабельная аккумуляторная Bosch GSA 185-LI Solo 06016C0020</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952641171</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>105530</price>
       </offer>
       <offer sku="УТ-00002269">
         <name>Пила дисковая аккумуляторная Bosch GKM 18V-50 06016B8000 (без АКБ)</name>

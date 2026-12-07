@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 14:27">
+<fm_catalog date="2026-12-07 14:57">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -789,14 +789,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>92900</price>
-      </offer>
-      <offer sku="УТ-00006412">
-        <name>Наконечник опоры траверсы KRAUSE MONTO 64х25 мм 211194</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2200</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -10716,14 +10708,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>67100</price>
-      </offer>
-      <offer sku="00000031914">
-        <name>Стремянка односторонняя KRAUSE SECURO 7 ступ. 126450</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>108300</price>
       </offer>
       <offer sku="00000031981">
         <name>Сейф VALBERG ASM-120 Т</name>

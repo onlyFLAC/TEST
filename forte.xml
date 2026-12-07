@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 16:53">
+<fm_catalog date="2026-12-07 17:23">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1771,17 +1771,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4154</price>
-      </offer>
-      <offer sku="УТ-00015266">
-        <name>ЗУБР ПОХОДНАЯ 9 205 мм, Ножовка для быстрого реза сырой древесины (15169-18) 15169-18</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373390890</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3083</price>
       </offer>
       <offer sku="УТ-00015301">
         <name>KRAFTOOL HYKRAFT XL(10), нитриловое покрытие, максимальная защита от нефтепродуктов, износостойкие, особопрочные перчатки (11288-XL) 11288-XL</name>

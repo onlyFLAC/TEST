@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 22:15">
+<fm_catalog date="2026-12-07 22:45">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -590,17 +590,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13964</price>
-      </offer>
-      <offer sku="УТ-00005412">
-        <name>Лестница-стремянка двусторонняя Nika ННДС4</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111503631</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>17396</price>
       </offer>
       <offer sku="УТ-00005413">
         <name>Корзина для белья на металлокаркасе Nika HSC3/1 бамбук</name>

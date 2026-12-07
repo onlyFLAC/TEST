@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 11:02">
+<fm_catalog date="2026-12-07 11:32">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -15210,7 +15210,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>284540</price>
+        <price>382272</price>
       </offer>
       <offer sku="00000053687">
         <name>Аппарат сварочный инверторный Fubag INTIG 200 AC/DC PULSE 31412.1 + горелка FB TIG 26 5P</name>
@@ -17083,7 +17083,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>421735</price>
+        <price>423167</price>
       </offer>
       <offer sku="00000069968">
         <name>Подвеска крюковая для талей электрических TOR CD1 0.5 т 119055</name>
@@ -18938,6 +18938,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>18990</price>
+      </offer>
+      <offer sku="УТ-00001523">
+        <name>Лопата снеговая ЗУБР 460 мм 39981</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373536960</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11894</price>
       </offer>
       <offer sku="УТ-00001524">
         <name>Шланг поливочный армированный Grinda PROLine FLEX 3 1/2" 15 м 429008-1/2-15</name>
@@ -24852,14 +24863,6 @@
         </pickup-options>
         <price>12410</price>
       </offer>
-      <offer sku="УТ-00085796">
-        <name>Краскораспылитель WAGNER Finish Contol 3500 Plus 2477391</name>
-        <vendor>WAGNER</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>223400</price>
-      </offer>
       <offer sku="УТ-00087281">
         <name>Колесо для мотоблока правое TT 4.00-8 4870024326877</name>
         <vendor>Total Tools</vendor>
@@ -26598,14 +26601,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>65990</price>
-      </offer>
-      <offer sku="УТ-00099543">
-        <name>23018HX Машина полировальная аккумуляторная 20V, 5Ач, 1200-3400 об/мин, 180мм, бесщеточная CROWN</name>
-        <vendor>CROWN</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>35990</price>
       </offer>
       <offer sku="УТ-00099560">
         <name>13577 Машина шлифовальная прямая CROWN "600 Вт 6 мм 220 ~ 230 В"</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 12:30">
+<fm_catalog date="2026-12-07 12:59">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -16094,17 +16094,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>233580</price>
-      </offer>
-      <offer sku="00000059422">
-        <name>Гайковерт аккумуляторный BOSCH GDS 18V-400 06019K0020</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952514628</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>219390</price>
       </offer>
       <offer sku="00000059426">
         <name>Машина шлифовальная угловая (болгарка) BOSCH GWS 2200-230 RSP 06018C1320</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 02:32">
+<fm_catalog date="2026-12-07 11:02">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -841,6 +841,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>244750</price>
+      </offer>
+      <offer sku="УТ-00006512">
+        <name>Пила торцовочная Bosch GCM 254 0601B52000</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952631752</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>172030</price>
       </offer>
       <offer sku="УТ-00006519">
         <name>Акк фрезер Bosch AdvancedTrimRouter 18V-8 solo</name>
@@ -2062,6 +2073,17 @@
         </pickup-options>
         <price>22355</price>
       </offer>
+      <offer sku="УТ-00019383">
+        <name>Передатчик видео сигнала MAXON опциональный беспроводной MT-WX02T</name>
+        <vendor>MAXON</vendor>
+        <barcodes>
+          <barcode>6931626409547</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>41990</price>
+      </offer>
       <offer sku="УТ-00019525">
         <name>Игла звукоснимателя ORTOFON STYLUS 5S EAN:5705796013856</name>
         <vendor>ORTOFON</vendor>
@@ -2323,6 +2345,14 @@
         <barcodes>
           <barcode>7393089265075</barcode>
         </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13200</price>
+      </offer>
+      <offer sku="УТ-00022326">
+        <name>НАПИЛЬНИК 5.5ММ INTENSIVE CUT (комплект из 12ШТ)</name>
+        <vendor>Husqvarna</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
@@ -7579,17 +7609,6 @@
         </pickup-options>
         <price>1090</price>
       </offer>
-      <offer sku="00000012775">
-        <name>Ключ трещотка Stels 1/2" 72 зуба 14043</name>
-        <vendor>STELS</vendor>
-        <barcodes>
-          <barcode>4044996168821</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8367</price>
-      </offer>
       <offer sku="00000012792">
         <name>Ключ-трещотка 1/4", CrV, с переключателем// Sparta</name>
         <vendor>Sparta</vendor>
@@ -10687,17 +10706,6 @@
         </pickup-options>
         <price>67100</price>
       </offer>
-      <offer sku="00000031913">
-        <name>Стремянка односторонняя KRAUSE SECURO 6 ступ. 126443</name>
-        <vendor>Krause</vendor>
-        <barcodes>
-          <barcode>4009199126443</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>96300</price>
-      </offer>
       <offer sku="00000031914">
         <name>Стремянка односторонняя KRAUSE SECURO 7 ступ. 126450</name>
         <vendor>Krause</vendor>
@@ -10864,6 +10872,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3620</price>
+      </offer>
+      <offer sku="00000032300">
+        <name>Бокс для аксессуаров средний для SystemBox (2/9)</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140951906</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4470</price>
       </offer>
       <offer sku="00000032301">
         <name>Кейс для инструментов BOSCH SystemBox S 1600A016CT</name>
@@ -11116,6 +11135,17 @@
         </pickup-options>
         <price>1390</price>
       </offer>
+      <offer sku="00000032486">
+        <name>Дальномер лазерный Bosch GLM 40 Professional 0601072900</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140790406</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>41200</price>
+      </offer>
       <offer sku="00000032505">
         <name>Уровень лазерный Bosch GLL 3Х 0601063CJ0</name>
         <vendor>BOSCH</vendor>
@@ -11225,6 +11255,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>164340</price>
+      </offer>
+      <offer sku="00000032554">
+        <name>Набор X-Line-43 Набор 6-гран. хвост. PROMOLINE (50304432) Bosch</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140452502</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14198</price>
       </offer>
       <offer sku="00000032558">
         <name>Набор бит Bosch 25 шт. 2607019503</name>
@@ -11358,6 +11399,17 @@
         </pickup-options>
         <price>47400</price>
       </offer>
+      <offer sku="00000032652">
+        <name>Пила отрезная по металлу BOSCH GCD 12 JL 0601B28000</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140721561</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>356900</price>
+      </offer>
       <offer sku="00000032654">
         <name>Диск отрезной по металлу Bosch 125х2 мм 2608600094</name>
         <vendor>BOSCH</vendor>
@@ -11412,6 +11464,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>327690</price>
+      </offer>
+      <offer sku="00000032679">
+        <name>Перфоратор Bosch GBH 2-26 DRE 0611253708</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140344012</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>114420</price>
       </offer>
       <offer sku="00000032685">
         <name>Перфоратор электрический Bosch GBH 240 Professional 0611272100</name>
@@ -11612,6 +11675,17 @@
         </pickup-options>
         <price>179330</price>
       </offer>
+      <offer sku="00000032776">
+        <name>Пылесос строительный BOSCH UniversalVac 15 06033D1100</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140873963</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>73670</price>
+      </offer>
       <offer sku="00000032777">
         <name>Пылесос строительный Bosch AdvancedVac 20 06033D1200</name>
         <vendor>BOSCH</vendor>
@@ -11755,6 +11829,17 @@
         </pickup-options>
         <price>32900</price>
       </offer>
+      <offer sku="00000032862">
+        <name>Машина шлифовальная угловая (болгарка) Bosch GWS 9-125 S 0601396102</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140861038</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>47830</price>
+      </offer>
       <offer sku="00000032865">
         <name>Машина шлифовальная угловая (болгарка) Bosch GWX 14-125 X-LOCK 06017B7000</name>
         <vendor>BOSCH</vendor>
@@ -11876,6 +11961,17 @@
         </pickup-options>
         <price>337530</price>
       </offer>
+      <offer sku="00000032955">
+        <name>Шуруповерт аккумуляторный GSR 12V-30 Без акк. и ЗУ</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140959100</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>55130</price>
+      </offer>
       <offer sku="00000032966">
         <name>Лобзик электрический BOSCH GST 8000 E 060158H000</name>
         <vendor>BOSCH</vendor>
@@ -11886,6 +11982,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>63230</price>
+      </offer>
+      <offer sku="00000032969">
+        <name>Дрель-шуруповерт ударная аккумуляторная Bosch GSB 12V-30 без АКБ 06019G9102</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140959117</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>64820</price>
       </offer>
       <offer sku="00000032984">
         <name>Пылесос аккумуляторный Bosch GAS 12V Без ЗУ И АКБ</name>
@@ -13128,17 +13235,6 @@
         </pickup-options>
         <price>2242</price>
       </offer>
-      <offer sku="00000035596">
-        <name>Бур по бетону BOSCH SDS+ 12х150/210 мм 2608833808</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>6949509223616</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2890</price>
-      </offer>
       <offer sku="00000035597">
         <name>Бур по бетону BOSCH SDS+ 12х200/260 мм 2608833809</name>
         <vendor>BOSCH</vendor>
@@ -13766,6 +13862,17 @@
         </pickup-options>
         <price>4867</price>
       </offer>
+      <offer sku="00000036887">
+        <name>ФРЕЗА ПАЗОВАЯ 12/32 ММ</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140358354</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3958</price>
+      </offer>
       <offer sku="00000036891">
         <name>ФРЕЗА ПАЗОВАЯ 5/13 MM</name>
         <vendor>BOSCH</vendor>
@@ -13864,6 +13971,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>32313</price>
+      </offer>
+      <offer sku="00000037285">
+        <name>Диск пильный BOSCH 216х30 мм 2608642497</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140648226</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>28888</price>
       </offer>
       <offer sku="00000037407">
         <name>Набор шлифлистов Bosch C450 Р120 125 мм 50 шт. 2608621743</name>
@@ -15008,7 +15126,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>19485</price>
+        <price>23590</price>
       </offer>
       <offer sku="00000051017">
         <name>Домкрат гидравлический TOR ДГ-CT ST0203 2 т 1003448</name>
@@ -15027,7 +15145,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>31910</price>
+        <price>29490</price>
       </offer>
       <offer sku="00000051450">
         <name>Таль ручная рычажная Tor ТРР-ТРШСР 1 т подъем 15 м 1005759</name>
@@ -15038,7 +15156,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>39890</price>
+        <price>35690</price>
       </offer>
       <offer sku="00000051471">
         <name>Таль ручная рычажная TOR ТРР-ТРШСР 3 т 6 м 10236</name>
@@ -15049,7 +15167,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>75350</price>
+        <price>64090</price>
       </offer>
       <offer sku="00000051476">
         <name>Таль ручная рычажная TOR ТРР-ТРШСР 6 т 3 м 10263</name>
@@ -15084,7 +15202,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>284050</price>
+        <price>278490</price>
       </offer>
       <offer sku="00000053183">
         <name>Виброплита TOR C-80T (Loncin) 1010056</name>
@@ -15825,6 +15943,18 @@
         </pickup-options>
         <price>61600</price>
       </offer>
+      <offer sku="00000059344">
+        <name>Дрель-шуруповерт аккумуляторная Bosch GSR 12V-35 HX 06019J9102</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952514024</barcode>
+          <barcode>4059952514031</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>91890</price>
+      </offer>
       <offer sku="00000059345">
         <name>Машина шлифовальная эксцентриковая аккумуляторная Bosch GEX 12V-125 Без ЗУ и АКБ 0601372101</name>
         <vendor>BOSCH</vendor>
@@ -15890,6 +16020,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>158000</price>
+      </offer>
+      <offer sku="00000059388">
+        <name>Детектор Bosch D-tect 200 C + L-boxx + Li-Ion 0601081601</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>451759</price>
       </offer>
       <offer sku="00000059392">
         <name>Уровень лазерный Bosch Atino 0603663A00</name>
@@ -16953,7 +17091,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>37880</price>
+        <price>37290</price>
       </offer>
       <offer sku="00000070234">
         <name>Стяжка цепная TOR R 6-8 мм 1179 кг (2600 lbs, талреп с храповиком), шт</name>
@@ -16961,7 +17099,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>11999</price>
+        <price>12690</price>
       </offer>
       <offer sku="00000070274">
         <name>Поверхность варочная газовая MSR 0227 NEW бежевый</name>
@@ -17401,6 +17539,17 @@
         </pickup-options>
         <price>56700</price>
       </offer>
+      <offer sku="00000071952">
+        <name>Дрель-шуруповерт аккумуляторная GSR 12V-35 FC 2 Акб, ЗУ, угловые адаптеры, кейс Bosch</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140936910</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>185760</price>
+      </offer>
       <offer sku="00000071961">
         <name>Насос EasyPump 0603947000 Bosch</name>
         <vendor>BOSCH</vendor>
@@ -17573,6 +17722,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>93869</price>
+      </offer>
+      <offer sku="00000073886">
+        <name>Аккумуляторная дрель-шуруповерт Bosch GSR 185-LI ЗУ + Акб, кейс 06019K3001</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423230123</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>77560</price>
       </offer>
       <offer sku="00000073887">
         <name>Дрель-шуруповерт аккумуляторная BOSCH GSR 185-LI 06019K3005</name>
@@ -17924,6 +18084,14 @@
         </pickup-options>
         <price>16550</price>
       </offer>
+      <offer sku="00000075611">
+        <name>Фиксаторный рычаг 1607000742 Bosch</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4999</price>
+      </offer>
       <offer sku="00000075845">
         <name>Ротор с вентилятором BOSCH 1607000V36</name>
         <vendor>BOSCH</vendor>
@@ -17939,6 +18107,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3740</price>
+      </offer>
+      <offer sku="00000075847">
+        <name>Узел редукторный BOSCH 1607000D4Z</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12510</price>
       </offer>
       <offer sku="00000075860">
         <name>Подставка для обуви ЗМИ "ЖЕНЕВА 25" ПДОЖ25 графит</name>
@@ -18133,6 +18309,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12510</price>
+      </offer>
+      <offer sku="УТ-00000135">
+        <name>Кнопка стопора Bosch</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2490</price>
       </offer>
       <offer sku="УТ-00000156">
         <name>Дрель-шуруповерт аккумуляторная GSR 18V-150 C + 2x PC 18V 8Ah Bosch 06019J5005</name>
@@ -18733,6 +18917,17 @@
         </pickup-options>
         <price>113888</price>
       </offer>
+      <offer sku="УТ-00001376">
+        <name>Выключатель 160720035A Bosch</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952063225</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4930</price>
+      </offer>
       <offer sku="УТ-00001482">
         <name>ЗУБР ПРОФЕССИОНАЛ БУРАН SDS-Plus Набор зубил и буров, 13 шт</name>
         <vendor>ЗУБР</vendor>
@@ -18922,6 +19117,14 @@
         </pickup-options>
         <price>205590</price>
       </offer>
+      <offer sku="УТ-00002065">
+        <name>Рукоятка выключателя BOSCH 1602026091</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>680</price>
+      </offer>
       <offer sku="УТ-00002067">
         <name>Ремкомплект BOSCH 1607000378</name>
         <vendor>BOSCH</vendor>
@@ -18997,6 +19200,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>251960</price>
+      </offer>
+      <offer sku="УТ-00002266">
+        <name>Пила сабельная аккумуляторная Bosch GSA 185-LI Solo 06016C0020</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952641171</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>105530</price>
       </offer>
       <offer sku="УТ-00002269">
         <name>Пила дисковая аккумуляторная Bosch GKM 18V-50 06016B8000 (без АКБ)</name>
@@ -19829,7 +20043,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>126625</price>
+        <price>106090</price>
       </offer>
       <offer sku="УТ-00047337">
         <name>2 Ведущее колесо для штабелёра WS/IWS (Drive wheel), шт</name>
@@ -19837,7 +20051,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>90350</price>
+        <price>86890</price>
       </offer>
       <offer sku="УТ-00047459">
         <name>Блок монтажный с крюком TOR HQG(L) K1 0.5 т 11505</name>
@@ -19845,7 +20059,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>9170</price>
+        <price>7490</price>
       </offer>
       <offer sku="УТ-00047531">
         <name>Строп текстильный TOR СТП 8 т 5 м 10054923</name>
@@ -19856,7 +20070,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>26675</price>
+        <price>47300</price>
       </offer>
       <offer sku="УТ-00047817">
         <name>Пылесос хозяйственный Karcher WD 2 Plus V-12/4/18/C 1.628-009.0</name>
@@ -19941,6 +20155,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1400</price>
+      </offer>
+      <offer sku="УТ-00048213">
+        <name>Смазка редуктора 225г Husqvarna 502 51 27-01</name>
+        <vendor>Husqvarna</vendor>
+        <barcodes>
+          <barcode>7391883037737</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6990</price>
       </offer>
       <offer sku="УТ-00048216">
         <name>Шнур кордовый Husqvarna 2.7x70 мм 597 66 90-10</name>
@@ -20171,6 +20396,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4488</price>
+      </offer>
+      <offer sku="УТ-00048663">
+        <name>Сушилка напольная Nika СБТ18/С серебряный</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4640076028773</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14666</price>
       </offer>
       <offer sku="УТ-00048664">
         <name>Сушилка напольная вертикальная Nika СБВ1/С серебряный</name>
@@ -20612,6 +20848,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3121</price>
+      </offer>
+      <offer sku="УТ-00054589">
+        <name>Сушилка настенно-потолочная Nika СНП1,6 белый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4620032748501</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7021</price>
       </offer>
       <offer sku="УТ-00054591">
         <name>Сушилка напольная Nika СБТ18/Ч черный</name>
@@ -21090,17 +21337,6 @@
         </pickup-options>
         <price>4896</price>
       </offer>
-      <offer sku="УТ-00056055">
-        <name>Нейлер-степлер пневматический ЗУБР 18GA 10-50 мм 31937</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373360046</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>23989</price>
-      </offer>
       <offer sku="УТ-00056077">
         <name>KRAFTOOL COBALT 3 шт., 4-32мм, азотирование, винтовая спираль, набор сверл ступенчатых(29691-4-32-H3)</name>
         <vendor>KRAFTOOL</vendor>
@@ -21473,7 +21709,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>135154</price>
+        <price>116890</price>
       </offer>
       <offer sku="УТ-00059138">
         <name>Компрессор безмасляный DGM AC-225F DG2720-4</name>
@@ -21853,6 +22089,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13342</price>
+      </offer>
+      <offer sku="УТ-00059829">
+        <name>Комплект детской мебели Nika КП2/ЗМ забавные медвежата</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111502672</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14580</price>
       </offer>
       <offer sku="УТ-00059834">
         <name>Дрель-шуруповерт аккумуляторная Bosch GSB 18V-65 06019N3100</name>
@@ -22263,6 +22510,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21760</price>
+      </offer>
+      <offer sku="УТ-00060281">
+        <name>Смеситель для кухни Frap оружейная сталь F40899-9</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477626876</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15740</price>
       </offer>
       <offer sku="УТ-00060284">
         <name>Смеситель для кухни Frap нержавеющая сталь F40899</name>
@@ -22886,6 +23144,17 @@
         </pickup-options>
         <price>18184</price>
       </offer>
+      <offer sku="УТ-00063810">
+        <name>Набор плоскогубцев: комбинированные, длинногубцы, бокорезы BOSCH 1600A016BG</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140951531</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>25810</price>
+      </offer>
       <offer sku="УТ-00063811">
         <name>Набор рожковых/комбинированных ключей, 10 шт.</name>
         <vendor>BOSCH</vendor>
@@ -22896,6 +23165,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>67420</price>
+      </offer>
+      <offer sku="УТ-00063813">
+        <name>Набор отверток BOSCH 6 шт. 1600A016BF</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140951524</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>21690</price>
       </offer>
       <offer sku="УТ-00063814">
         <name>Молоток слесарный BOSCH 500 г 1600A016BT</name>
@@ -22918,6 +23198,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24040</price>
+      </offer>
+      <offer sku="УТ-00063816">
+        <name>Рулетка измерительная BOSCH 5 м, 27 мм 1600A016BH</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140951548</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>10550</price>
       </offer>
       <offer sku="УТ-00063817">
         <name>Бокорезы BOSCH 160 мм 1600A01TH9</name>
@@ -23007,6 +23298,28 @@
         </pickup-options>
         <price>24620</price>
       </offer>
+      <offer sku="УТ-00063827">
+        <name>Набор торцевых головок BOSCH 1/4", 14 шт. 1600A02BY0</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952643304</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14650</price>
+      </offer>
+      <offer sku="УТ-00063828">
+        <name>Набор комбинированных ключей с трещоткой BOSCH 8 шт 1600A027PS</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952614212</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>34010</price>
+      </offer>
       <offer sku="УТ-00063829">
         <name>Набор плоскогубцев Bosch 3 шт. 1600A02C0S</name>
         <vendor>BOSCH</vendor>
@@ -23017,6 +23330,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>18760</price>
+      </offer>
+      <offer sku="УТ-00063830">
+        <name>Клещи переставные (водяные) Bosch 1600A027PR</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952614205</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>10550</price>
       </offer>
       <offer sku="УТ-00063831">
         <name>Ключ разводной Bosch 1600A02W7R</name>
@@ -23039,6 +23363,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7030</price>
+      </offer>
+      <offer sku="УТ-00063833">
+        <name>Набор инструмента расширенный, 132 предмета</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423255133</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>69760</price>
       </offer>
       <offer sku="УТ-00063834">
         <name>Молоток инженерный BOSCH 300 г 1600A027PH</name>
@@ -23083,6 +23418,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12470</price>
+      </offer>
+      <offer sku="УТ-00063839">
+        <name>Плоскогубцы комбинированные BOSCH 1600A02ZH0</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423252248</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6800</price>
+      </offer>
+      <offer sku="УТ-00063840">
+        <name>Нож складной BOSCH 1600A032V7</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423302301</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7030</price>
       </offer>
       <offer sku="УТ-00063882">
         <name>Видеорегистратор Neoline Flash 2K Wi-Fi</name>
@@ -24136,13 +24493,13 @@
         </pickup-options>
         <price>13790</price>
       </offer>
-      <offer sku="УТ-00076443">
-        <name>Лопата снеговая STARTUL 410х460 мм стальной черенок ST9056-2</name>
+      <offer sku="УТ-00076445">
+        <name>Лопата снеговая пластм. 465х340мм со стальн.черенком STARTUL MASTER (ST9056-8)</name>
         <vendor>Startul</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>5720</price>
+        <price>7990</price>
       </offer>
       <offer sku="УТ-00076689">
         <name>Нож для прополки Xact FISKARS</name>
@@ -24393,6 +24750,30 @@
         </pickup-options>
         <price>4400</price>
       </offer>
+      <offer sku="УТ-00085492">
+        <name>Набор напильников Husqvarna 4 мм 3 шт. 597 35 48-01</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3300</price>
+      </offer>
+      <offer sku="УТ-00085493">
+        <name>Набор напильников Husqvarna 4.5 мм 3 шт. 597 35 55-01</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3300</price>
+      </offer>
+      <offer sku="УТ-00085494">
+        <name>Набор напильников Husqvarna 4.8 мм 3 шт. 597 35 58-01</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3300</price>
+      </offer>
       <offer sku="УТ-00085497">
         <name>Напильник плоский Husqvarna 6" 505 69 81-60</name>
         <vendor>Husqvarna</vendor>
@@ -24573,6 +24954,17 @@
         </pickup-options>
         <price>42740</price>
       </offer>
+      <offer sku="УТ-00089267">
+        <name>Шлифмашина угловая (болгарка) аккумуляторная BOSCH GWS 18V-8 SOLO 06019N9000</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423323573</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>65000</price>
+      </offer>
       <offer sku="УТ-00089268">
         <name>Шлифмашина угловая (болгарка) аккумуляторная BOSCH GWS 18V-8 1х4 Ач +GAL 1840 06019N9021</name>
         <vendor>BOSCH</vendor>
@@ -24618,6 +25010,14 @@
       </offer>
       <offer sku="УТ-00089280">
         <name>Подгузники MARTI NB33 0-5 кг</name>
+        <vendor>MARTI</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2800</price>
+      </offer>
+      <offer sku="УТ-00089281">
+        <name>Подгузники MARTI S25 4-8 кг</name>
         <vendor>MARTI</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -25169,6 +25569,14 @@
         </pickup-options>
         <price>3150</price>
       </offer>
+      <offer sku="УТ-00091523">
+        <name>Отвертка шлицевая BOSCH SL3.5x75 1600A01TF8</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3130</price>
+      </offer>
       <offer sku="УТ-00091524">
         <name>Отвертка BOSCH SL4.5x100 мм 1600A01TF9</name>
         <vendor>BOSCH</vendor>
@@ -25440,6 +25848,14 @@
         </pickup-options>
         <price>8810</price>
       </offer>
+      <offer sku="УТ-00091579">
+        <name>Набор для маркировки BOSCH 1600A02W7S</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14990</price>
+      </offer>
       <offer sku="УТ-00091580">
         <name>Молоток-гвоздодер BOSCH 550 г 1600A02W7X</name>
         <vendor>BOSCH</vendor>
@@ -25469,6 +25885,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>5870</price>
+      </offer>
+      <offer sku="УТ-00091588">
+        <name>Набор TORX-ключей BOSCH 9 шт 1600A02Z9C</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6310</price>
       </offer>
       <offer sku="УТ-00091589">
         <name>Набор комбинированных ключей BOSCH 12 предметов 1600A02Z9D</name>
@@ -25627,6 +26051,22 @@
         </pickup-options>
         <price>11460</price>
       </offer>
+      <offer sku="УТ-00091614">
+        <name>Полотно пильное для японской пилы BOSCH Kataba/Dozuki 270 мм 1600A02ZB8</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7710</price>
+      </offer>
+      <offer sku="УТ-00091615">
+        <name>Полотно пильное для японской пилы BOSCH Ryoba 250 мм 1600A02ZB9</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6990</price>
+      </offer>
       <offer sku="УТ-00091616">
         <name>Трещотка стандартная с резиновой ручкой BOSCH 1/2" 1600A0317V</name>
         <vendor>BOSCH</vendor>
@@ -25645,6 +26085,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4630</price>
+      </offer>
+      <offer sku="УТ-00091624">
+        <name>Стержни цветные BOSCH HB 2.8 мм, 6 шт. 1600A032UV</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2190</price>
       </offer>
       <offer sku="УТ-00091625">
         <name>Молоток слесарный BOSCH 300 г 1600A032UW</name>
@@ -25668,6 +26116,22 @@
         </pickup-options>
         <price>6170</price>
       </offer>
+      <offer sku="УТ-00091631">
+        <name>Линейка складная измерительная BOSCH 1600A032V3</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4990</price>
+      </offer>
+      <offer sku="УТ-00091634">
+        <name>Открывалка для бутылок BOSCH 1600A032V6</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2180</price>
+      </offer>
       <offer sku="УТ-00091636">
         <name>Клещи переставные BOSCH 250 мм 1600A032V9</name>
         <vendor>BOSCH</vendor>
@@ -25679,6 +26143,17 @@
         </pickup-options>
         <price>8890</price>
       </offer>
+      <offer sku="УТ-00091637">
+        <name>Трещотка 1/4" BOSCH 1600A032VA</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423302370</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5530</price>
+      </offer>
       <offer sku="УТ-00091639">
         <name>Плоскогубцы удлиненные BOSCH 180 мм 1600A032VC</name>
         <vendor>BOSCH</vendor>
@@ -25686,6 +26161,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>5640</price>
+      </offer>
+      <offer sku="УТ-00091640">
+        <name>Бокорезы BOSCH 160 мм 1600A032VE</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423302349</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5280</price>
       </offer>
       <offer sku="УТ-00091641">
         <name>Ключ сантехнический BOSCH 8", 0-32 мм 1600A032VF</name>

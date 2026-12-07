@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 19:49">
+<fm_catalog date="2026-12-07 20:19">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -18149,17 +18149,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>111900</price>
-      </offer>
-      <offer sku="00000075233">
-        <name>Система гардеробная ЗМИ "СКАНДИНАВИЯ 1" ГСС1 черная</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610093788097</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>32210</price>
       </offer>
       <offer sku="00000075234">
         <name>Система гардеробная ЗМИ "СКАНДИНАВИЯ 1" ГСС1 белый</name>

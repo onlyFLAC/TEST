@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-07 12:59">
+<fm_catalog date="2026-12-07 13:29">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4211,17 +4211,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4910</price>
-      </offer>
-      <offer sku="УТ-00028794">
-        <name>Вешалка настенная ЗМИ "ТОРОНТО 7" ВНТ7 графит</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610195633134</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7360</price>
       </offer>
       <offer sku="УТ-00028800">
         <name>Вешалка настенная ЗМИ "ТОРОНТО 7" ВНТ7Б белая</name>
@@ -22243,17 +22232,6 @@
         </pickup-options>
         <price>73910</price>
       </offer>
-      <offer sku="УТ-00059842">
-        <name>Молоток отбойный BOSCH GSH 14 C 0611344020</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952545592</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>642250</price>
-      </offer>
       <offer sku="УТ-00059844">
         <name>Перфоратор аккумуляторный Bosch GBH 18V-18 0611927001</name>
         <vendor>BOSCH</vendor>
@@ -22559,6 +22537,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8590</price>
+      </offer>
+      <offer sku="УТ-00060233">
+        <name>Клапан донный Frap 32 мм хром F60</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477615801</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6310</price>
       </offer>
       <offer sku="УТ-00060245">
         <name>Смеситель для кухни Frap оружейная сталь F4462-9</name>

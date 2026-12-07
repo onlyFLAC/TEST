@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 00:42">
+<fm_catalog date="2026-12-08 01:11">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -15811,18 +15811,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8510</price>
-      </offer>
-      <offer sku="00000059189">
-        <name>Вешалка гардеробная ЗМИ "РАДУГА 1" ВГАР1 черная</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610195637606</barcode>
-          <barcode>4640011875592</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7910</price>
       </offer>
       <offer sku="00000059190">
         <name>Вешалка гардеробная колесная ЗМИ "РАДУГА 2" ВГАР2 черная</name>

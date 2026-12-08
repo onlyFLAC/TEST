@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 08:30">
+<fm_catalog date="2026-12-08 08:59">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10697,17 +10697,6 @@
         </pickup-options>
         <price>70500</price>
       </offer>
-      <offer sku="00000031849">
-        <name>Лестница трехсекционная KRAUSE CORDA 3х8 ступ. 010384</name>
-        <vendor>Krause</vendor>
-        <barcodes>
-          <barcode>4009199010384</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>108900</price>
-      </offer>
       <offer sku="00000031867">
         <name>Стремянка двухсторонняя KRAUSE DOPPLO 2х6 ступ. 120359</name>
         <vendor>Krause</vendor>
@@ -11151,6 +11140,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>36800</price>
+      </offer>
+      <offer sku="00000032455">
+        <name>Краскопульт электрический BOSCH PFS 2000 0603207300</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140801164</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>66200</price>
       </offer>
       <offer sku="00000032456">
         <name>Краскопульт электрический BOSCH PFS 3000-2 0603207100</name>

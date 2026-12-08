@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 12:55">
+<fm_catalog date="2026-12-08 13:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4484,7 +4484,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>35890</price>
+        <price>35190</price>
       </offer>
       <offer sku="00000000649">
         <name>Генератор бензиновый Ресанта БГ 6500 Э 64/1/46</name>
@@ -11480,6 +11480,17 @@
         </pickup-options>
         <price>569130</price>
       </offer>
+      <offer sku="00000032620">
+        <name>Нивелир лазерный GLL 3-80CG+BM1+12V+L-BOXX</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140888424</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>407864</price>
+      </offer>
       <offer sku="00000032628">
         <name>Нивелир оптический GOL 20 D 0601068400 Bosch</name>
         <vendor>BOSCH</vendor>
@@ -14574,6 +14585,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>5732</price>
+      </offer>
+      <offer sku="00000039378">
+        <name>Коронка Bosch BiM PROGRESSOR (70 мм) 2608594229</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140949989</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9294</price>
       </offer>
       <offer sku="00000039409">
         <name>Сверло центирующее BOSCH 7.15х85 мм 2608594255</name>

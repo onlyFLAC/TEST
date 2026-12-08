@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 21:43">
+<fm_catalog date="2026-12-08 22:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4930,17 +4930,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24580</price>
-      </offer>
-      <offer sku="00000002569">
-        <name>Сучкорез ручной Grinda RX-700 8-424105_z02</name>
-        <vendor>Grinda</vendor>
-        <barcodes>
-          <barcode>4893925602215</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11299</price>
       </offer>
       <offer sku="00000002588">
         <name>STAYER 225г Чёрная резиновая киянка с деревянной рукояткой</name>

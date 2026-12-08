@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 16:50">
+<fm_catalog date="2026-12-08 17:20">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1411,7 +1411,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7000</price>
+        <price>7500</price>
       </offer>
       <offer sku="УТ-00012980">
         <name>Доска гладильная Nika "ЛИНА ЭКОНОМ" ЭК1 (в ассортименте)</name>
@@ -1769,6 +1769,17 @@
         </pickup-options>
         <price>3270</price>
       </offer>
+      <offer sku="УТ-00015120">
+        <name>Стриппер многофункциональный ЗУБР "ПРОФЕССИОНАЛ" КТ-2 0.5-6 мм2 22672_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373112966</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7320</price>
+      </offer>
       <offer sku="УТ-00015132">
         <name>НИЗ 200 мм, Комбинированные плоскогубцы (2212-1-20) 2212-1-20</name>
         <vendor>НИЗ</vendor>
@@ -1950,6 +1961,25 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>39450</price>
+      </offer>
+      <offer sku="УТ-00015623">
+        <name>Домкрат бутылочный гидравлический ЗУБР 5 т 43060-5-K_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373044281</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15480</price>
+      </offer>
+      <offer sku="УТ-00015624">
+        <name>Домкрат бутылочный гидравлический ЗУБР 3 т 43060-3-K_z01</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12250</price>
       </offer>
       <offer sku="УТ-00015657">
         <name>Диск пильный по дереву ЗУБР "БЫСТРЫЙ РЕЗ" 24Т, 190х20/16 мм 36910-190-20-24</name>
@@ -4157,7 +4187,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7000</price>
+        <price>7500</price>
       </offer>
       <offer sku="УТ-00026626">
         <name>Машина снегоуборочная ALTECO SBG 318 59924</name>
@@ -4953,6 +4983,14 @@
         </pickup-options>
         <price>2790</price>
       </offer>
+      <offer sku="00000002625">
+        <name>STAYER "M-type" 8 шт., 3-4-5-6-7-8-9-10, набор спиральных сверл по дереву</name>
+        <vendor>STAYER</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2734</price>
+      </offer>
       <offer sku="00000002740">
         <name>STAYER 6-20мм, 8 ступеней, сверло ступенчатое, сталь HSS</name>
         <vendor>STAYER</vendor>
@@ -5424,6 +5462,14 @@
         </pickup-options>
         <price>22360</price>
       </offer>
+      <offer sku="00000004929">
+        <name>ЗУБР 20x90мм, сверло форстнера по дереву, фанере, ДСП</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1790</price>
+      </offer>
       <offer sku="00000004956">
         <name>ЗУБР 25х762 мм, P180, лента шлифовальная МАСТЕР, для станка ЗШС-330, 3 шт.</name>
         <vendor>ЗУБР</vendor>
@@ -5457,6 +5503,28 @@
         </pickup-options>
         <price>11490</price>
       </offer>
+      <offer sku="00000005060">
+        <name>Домкрат бутылочный гидравлический ЗУБР 4 т 43060-4-K_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373275517</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12300</price>
+      </offer>
+      <offer sku="00000005061">
+        <name>Домкрат бутылочный гидравлический ЗУБР "ПРОФЕССИОНАЛ" T50 4 т 43060-4_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373275418</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>10890</price>
+      </offer>
       <offer sku="00000005128">
         <name>Набор метчиков и плашек ЗУБР 65 шт. 28118-H65_z01</name>
         <vendor>ЗУБР</vendor>
@@ -5467,6 +5535,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>91290</price>
+      </offer>
+      <offer sku="00000005195">
+        <name>Домкрат бутылочный гидравлический ЗУБР "ПРОФЕССИОНАЛ" 8 т 43060-8_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373275432</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15990</price>
       </offer>
       <offer sku="00000005227">
         <name>ЗУБР d 3x60/30мм, спиральное сверло по дереву , М-образная заточка</name>
@@ -5718,6 +5797,25 @@
         </pickup-options>
         <price>1780</price>
       </offer>
+      <offer sku="00000006307">
+        <name>Станок заточной для пильных цепей ЗУБР СЦ-200</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373358104</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>25210</price>
+      </offer>
+      <offer sku="00000006313">
+        <name>Домкрат подкатной гидравлический ЗУБР Т-35-К 2 т 43056-2-K</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>30900</price>
+      </offer>
       <offer sku="00000006314">
         <name>Домкрат подкатной гидравлический ЗУБР Т-50 2 т 43052-2</name>
         <vendor>ЗУБР</vendor>
@@ -5739,6 +5837,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>34280</price>
+      </offer>
+      <offer sku="00000006316">
+        <name>Домкрат подкатной гидравлический ЗУБР "ПРОФЕССИОНАЛ" T55 2 т 43058-2</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373275579</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>32590</price>
       </offer>
       <offer sku="00000006317">
         <name>Домкрат гидравлический подкатной ЗУБР T65 2.5 т 43057-2.5</name>
@@ -6182,6 +6291,17 @@
         </pickup-options>
         <price>26600</price>
       </offer>
+      <offer sku="00000007874">
+        <name>Лопата ''БЕРКУТ'' штыковая, деревянный черенок, с рукояткой, ЗУБР Профессионал</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373094385</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8973</price>
+      </offer>
       <offer sku="00000007877">
         <name>Лопата "Мастер" совковая ЛСП, без черенка, ЗУБР</name>
         <vendor>ЗУБР</vendor>
@@ -6193,6 +6313,17 @@
         </pickup-options>
         <price>2890</price>
       </offer>
+      <offer sku="00000007881">
+        <name>Лопата штыковая без черенка ЗУБР 39412</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373304132</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3928</price>
+      </offer>
       <offer sku="00000007887">
         <name>Лопата ''Мастер-НС'' штыковая из нержавеющей стали, без черенка, ЗУБР</name>
         <vendor>ЗУБР</vendor>
@@ -6203,6 +6334,18 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8080</price>
+      </offer>
+      <offer sku="00000007907">
+        <name>Лопата Зубр ФАВОРИТ-А автомобильная деревянный черенок с рукояткой Проф 4-39504_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373094415</barcode>
+          <barcode>4606373304088</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4960</price>
       </offer>
       <offer sku="00000007965">
         <name>Макловица ЗУБР "ЭКСПЕРТ" БИТУМНАЯ, спец щетина из натур растительного волокна, круглая, пластмассовый корпус, d=110мм</name>
@@ -6884,6 +7027,39 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2990</price>
+      </offer>
+      <offer sku="00000009557">
+        <name>Пылесос строительный ЗУБР ПУ-20-1400 М3</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373239823</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>41710</price>
+      </offer>
+      <offer sku="00000009558">
+        <name>Пылесос строительный ЗУБР ПУ-30-1400 М3</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373239830</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>47040</price>
+      </offer>
+      <offer sku="00000009559">
+        <name>Пылесос хозяйственный, ЗУБР ПУ-15-1200 М1, модель М1-15, 15 л, 1200 Вт, сухая и влажная уборка</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373239816</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>27860</price>
       </offer>
       <offer sku="00000009578">
         <name>Разметочная клейкая лента, ЗУБР Профессионал 12243-50-25, цвет желтый, 50мм х 25м</name>
@@ -10297,7 +10473,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3814</price>
+        <price>6700</price>
       </offer>
       <offer sku="00000025441">
         <name>Табурет круглый Nika "ЭКОНОМ 2" ТЭ2/СК слоновая кость</name>
@@ -10342,7 +10518,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7143</price>
+        <price>7500</price>
       </offer>
       <offer sku="00000025488">
         <name>Набор инструментов AEROFORCE 42 шт. AE-S5642</name>
@@ -10400,6 +10576,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13490</price>
+      </offer>
+      <offer sku="00000027294">
+        <name>Гравер электрический ЗУБР КН41 ЗГ-160 КН41</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373365577</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>23720</price>
       </offer>
       <offer sku="00000027298">
         <name>Лобзик электрический BOSCH PST 750 PE 06033A0520</name>
@@ -10835,6 +11022,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>390000</price>
+      </offer>
+      <offer sku="00000032117">
+        <name>Пила торцовочная, ЗУБР "МАСТЕР" d=210*30 мм, 1300 Вт, 5500 об/мин, лазер</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373125621</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>57290</price>
       </offer>
       <offer sku="00000032145">
         <name>Диск алмазный BOSCH 230х22.2 мм 2608615039</name>
@@ -14850,6 +15048,17 @@
         </pickup-options>
         <price>170200</price>
       </offer>
+      <offer sku="00000040986">
+        <name>Пила торцовочная ЗУБР "МАСТЕР" ЗПТ-255-1800 ПЛ</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373217272</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>110650</price>
+      </offer>
       <offer sku="00000041005">
         <name>Уровень лазерный ЗУБР "Крест-3D" 34908</name>
         <vendor>ЗУБР</vendor>
@@ -15235,6 +15444,17 @@
         </pickup-options>
         <price>18475</price>
       </offer>
+      <offer sku="00000042340">
+        <name>Пушка тепловая электрическая ЗУБР ЗТП-М5-2000</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373293405</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13100</price>
+      </offer>
       <offer sku="00000042346">
         <name>Станок шлифовальный ЗУБР ЗШС-330</name>
         <vendor>ЗУБР</vendor>
@@ -15341,6 +15561,17 @@
         </pickup-options>
         <price>39700</price>
       </offer>
+      <offer sku="00000047602">
+        <name>Погружная пила с шиной ЗУБР 1200 Вт</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373309090</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>91340</price>
+      </offer>
       <offer sku="00000048213">
         <name>Пылесос Artel VCC 0120 серый</name>
         <vendor>Artel</vendor>
@@ -15403,7 +15634,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4446</price>
+        <price>4400</price>
       </offer>
       <offer sku="00000050324">
         <name>Этажерка Nika ЭТ2/Ч черный</name>
@@ -15415,6 +15646,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7521</price>
+      </offer>
+      <offer sku="00000050427">
+        <name>Краскопульт электрический ЗУБР КПЭ-500</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373210662</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>26910</price>
       </offer>
       <offer sku="00000050530">
         <name>Пылесос строительный STIHL SE 33 SE010124413</name>
@@ -17597,6 +17839,17 @@
         </pickup-options>
         <price>900</price>
       </offer>
+      <offer sku="00000071175">
+        <name>Пила дисковая, 90°-85 мм, диск 235 мм, 2200 Вт, ЗУБР</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373309076</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>71000</price>
+      </offer>
       <offer sku="00000071179">
         <name>Насадка-миксер "снизу-вверх" для тяжелых растворов ЗУБР d 140 мм, М14, Профессионал</name>
         <vendor>ЗУБР</vendor>
@@ -18736,6 +18989,17 @@
         </pickup-options>
         <price>4910</price>
       </offer>
+      <offer sku="УТ-00000286">
+        <name>Труборез по металлопластиковым и пластиковым трубам Kraftool EXPERT до 42 мм 23381-42_z02</name>
+        <vendor>KRAFTOOL</vendor>
+        <barcodes>
+          <barcode>4034229126223</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9890</price>
+      </offer>
       <offer sku="УТ-00000324">
         <name>ЗУБР 24x25мм, хвостовик 8мм, фреза пазовая прямая</name>
         <vendor>ЗУБР</vendor>
@@ -19312,6 +19576,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>18990</price>
+      </offer>
+      <offer sku="УТ-00001522">
+        <name>Лопата снеговая ЗУБР "АНГАРА" 52 см 39980</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373536953</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12251</price>
       </offer>
       <offer sku="УТ-00001523">
         <name>Лопата снеговая ЗУБР 460 мм 39981</name>
@@ -19999,7 +20274,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>20700</price>
+        <price>21500</price>
       </offer>
       <offer sku="УТ-00040685">
         <name>Стремянка Nika 8 ступ. СМ8 оранжевый</name>
@@ -21150,6 +21425,14 @@
         </pickup-options>
         <price>29900</price>
       </offer>
+      <offer sku="УТ-00052075">
+        <name>Подставка для торцовочной пилы Einhell MSS 1608 (4310614)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>39900</price>
+      </offer>
       <offer sku="УТ-00052838">
         <name>Нож для газонокосилки Husqvarna LC356VP 598 56 27-01</name>
         <vendor>Husqvarna</vendor>
@@ -21330,7 +21613,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7021</price>
+        <price>7500</price>
       </offer>
       <offer sku="УТ-00054591">
         <name>Сушилка напольная Nika СБТ18/Ч черный</name>
@@ -21785,7 +22068,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6586</price>
+        <price>7300</price>
       </offer>
       <offer sku="УТ-00056024">
         <name>Табурет круглый Nika "ФАБРИК 2" ТФ02/С серый</name>
@@ -21796,7 +22079,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6853</price>
+        <price>6800</price>
       </offer>
       <offer sku="УТ-00056025">
         <name>Табурет круглый Nika "ФАБРИК 2" ТФ02/СК слоновая кость</name>
@@ -21830,6 +22113,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4896</price>
+      </offer>
+      <offer sku="УТ-00056031">
+        <name>ЗУБР Т7, 20 В, 100 Н·м, 2 АКБ (4 А·ч), бесщеточная дрель-шуруповерт, кейс, Профессионал (DB-211-42)</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>134168</price>
       </offer>
       <offer sku="УТ-00056077">
         <name>KRAFTOOL COBALT 3 шт., 4-32мм, азотирование, винтовая спираль, набор сверл ступенчатых(29691-4-32-H3)</name>
@@ -22340,7 +22631,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>27992</price>
+        <price>27900</price>
       </offer>
       <offer sku="УТ-00059635">
         <name>Доска гладильная навесная Nika ДН1Т/1 с линиями на сером</name>
@@ -23377,7 +23668,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>30705</price>
+        <price>33000</price>
       </offer>
       <offer sku="УТ-00061459">
         <name>Доска гладильная Nika Н3МТ/П пудровый</name>
@@ -24285,6 +24576,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1985</price>
+      </offer>
+      <offer sku="УТ-00065425">
+        <name>Штроборез ЗУБР "МАСТЕР" ЗШ-30-1205 Т</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373558566</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>63140</price>
       </offer>
       <offer sku="УТ-00065434">
         <name>ЗУБР 24 мм, витая стальная латунированная проволока 0.3 мм, набор кистевых щеток для дрели, Профессионал (35225-24-H2)</name>
@@ -26948,6 +27250,14 @@
         </pickup-options>
         <price>19876</price>
       </offer>
+      <offer sku="УТ-00093360">
+        <name>ЗУБР РОС-1, 430x495x(680-1100) мм, роликовая опора с боковыми ограничителями, Профессионал (38787)</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19260</price>
+      </offer>
       <offer sku="УТ-00093438">
         <name>KRAFTOOL 25 мм, 5 шт, сегментированные лезвия (09602-25-S5)</name>
         <vendor>KRAFTOOL</vendor>
@@ -27496,6 +27806,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>430497</price>
+      </offer>
+      <offer sku="УТ-00104058">
+        <name>Доска гладильная Nika "SPORT" NST/2 с линиями на сером</name>
+        <vendor>Nika</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>29990</price>
       </offer>
       <offer sku="УТ-00104307">
         <name>Перефоратор сетевой MYTOL MT18238</name>

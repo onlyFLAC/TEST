@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 14:23">
+<fm_catalog date="2026-12-08 14:52">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11479,17 +11479,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>569130</price>
-      </offer>
-      <offer sku="00000032620">
-        <name>Нивелир лазерный GLL 3-80CG+BM1+12V+L-BOXX</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140888424</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>407864</price>
       </offer>
       <offer sku="00000032628">
         <name>Нивелир оптический GOL 20 D 0601068400 Bosch</name>

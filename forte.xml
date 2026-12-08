@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 09:58">
+<fm_catalog date="2026-12-08 10:28">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -3556,17 +3556,6 @@
         <vendor>Patriot</vendor>
         <barcodes>
           <barcode>4610032710882</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>715</price>
-      </offer>
-      <offer sku="УТ-00026086">
-        <name>Переходник PATRIOT 46C/5 (T-образный елочка 10 мм) 830900055</name>
-        <vendor>Patriot</vendor>
-        <barcodes>
-          <barcode>4610032710899</barcode>
         </barcodes>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -10958,6 +10947,17 @@
         </pickup-options>
         <price>20090</price>
       </offer>
+      <offer sku="00000032296">
+        <name>Аккумулятор для инструментов BOSCH PBA 18 V 2.5 Ач 1600A005B0</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140821629</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>28000</price>
+      </offer>
       <offer sku="00000032298">
         <name>Бокс для аксессуаров большой Bosch (3/9)</name>
         <vendor>BOSCH</vendor>
@@ -11407,6 +11407,17 @@
         </pickup-options>
         <price>4090</price>
       </offer>
+      <offer sku="00000032567">
+        <name>Набор шестигранных ключей Bosch 4 шт. 2609255904</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140389730</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2888</price>
+      </offer>
       <offer sku="00000032590">
         <name>Набор принадлежностей BOSCH x-line titanium 33 шт. 2607019325</name>
         <vendor>BOSCH</vendor>
@@ -11483,6 +11494,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>569130</price>
+      </offer>
+      <offer sku="00000032628">
+        <name>Нивелир оптический GOL 20 D 0601068400 Bosch</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140603287</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>125100</price>
       </offer>
       <offer sku="00000032629">
         <name>Нивелир оптический GOL 20+BT 160+GR500 Bosch</name>
@@ -12164,6 +12186,17 @@
         </pickup-options>
         <price>123990</price>
       </offer>
+      <offer sku="00000033165">
+        <name>X-LOCK Чашечная щетка пучки 75мм СТАЛЬ 0.35мм</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140954129</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6090</price>
+      </offer>
       <offer sku="00000033171">
         <name>X-LOCK Кольцевая щетка Витая 115мм СТАЛЬ 0.3мм</name>
         <vendor>BOSCH</vendor>
@@ -12824,6 +12857,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3134</price>
+      </offer>
+      <offer sku="00000034668">
+        <name>Набор лобзиковых пильных полотен Bosch T234X 5 шт. 2608633528</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140169509</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4725</price>
       </offer>
       <offer sku="00000034687">
         <name>Набор лобзиковых пилок BOSCH T101BF 5 шт. 2608634234</name>
@@ -13979,6 +14023,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2890</price>
+      </offer>
+      <offer sku="00000036781">
+        <name>Тарелка опорная с гайкой Bosch 125 мм 1608601033</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140016551</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4853</price>
       </offer>
       <offer sku="00000036860">
         <name>Фреза карнизная BOSCH 3х8х11 мм 2608628344</name>
@@ -17347,6 +17402,17 @@
         </pickup-options>
         <price>128750</price>
       </offer>
+      <offer sku="00000070557">
+        <name>Пила цепная электрическая Bosch universalchain 40 06008B8402</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952608174</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>100900</price>
+      </offer>
       <offer sku="00000070567">
         <name>Дрель-шуруповерт аккумуляторная 12V DF333DWYE Makita</name>
         <vendor>Makita</vendor>
@@ -17792,6 +17858,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>56700</price>
+      </offer>
+      <offer sku="00000071951">
+        <name>Пила цепная электрическая Bosch UniversalChain 35 06008B8303</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952608129</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>97300</price>
       </offer>
       <offer sku="00000071952">
         <name>Дрель-шуруповерт аккумуляторная GSR 12V-35 FC 2 Акб, ЗУ, угловые адаптеры, кейс Bosch</name>
@@ -18555,6 +18632,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>36460</price>
+      </offer>
+      <offer sku="УТ-00000100">
+        <name>Смазка для буров в тюбике 100ml</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952560465</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3090</price>
       </offer>
       <offer sku="УТ-00000119">
         <name>Машина шлифовальная угловая (болгарка) Bosch GWS 17-125 S</name>
@@ -26435,6 +26523,14 @@
         </pickup-options>
         <price>14420</price>
       </offer>
+      <offer sku="УТ-00091595">
+        <name>Отвертка с трещоткой BOSCH PH2х90 мм 1600A02Z9S</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5030</price>
+      </offer>
       <offer sku="УТ-00091596">
         <name>Набор отверток с трещоткой и T-образной рукояткой BOSCH 22 шт. 1600A02Z9T</name>
         <vendor>BOSCH</vendor>
@@ -26442,6 +26538,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>20730</price>
+      </offer>
+      <offer sku="УТ-00091597">
+        <name>Отвертка с Т-образной рукояткой BOSCH PH2х100 мм 1600A02Z9U</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423255065</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2470</price>
       </offer>
       <offer sku="УТ-00091598">
         <name>Клещи плотницкие BOSCH 200 мм 1600A02Z9W</name>
@@ -26610,6 +26717,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6240</price>
+      </offer>
+      <offer sku="УТ-00091628">
+        <name>Отвертка трещоточная короткая с 6 битами BOSCH 1600A032UZ</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5690</price>
       </offer>
       <offer sku="УТ-00091629">
         <name>Набор шестигранников BOSCH 9 предметов 1600A032V1</name>
@@ -27163,6 +27278,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4990</price>
+      </offer>
+      <offer sku="УТ-00100791">
+        <name>Гайковерт ударный BOSCH GDS 18V-780 06019P4021</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>195000</price>
       </offer>
       <offer sku="УТ-00100792">
         <name>БАТАРЕЙКА Bosch GBA18V-20 1600A03K19</name>

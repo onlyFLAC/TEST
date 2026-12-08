@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 05:05">
+<fm_catalog date="2026-12-08 05:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22428,17 +22428,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>78400</price>
-      </offer>
-      <offer sku="УТ-00059848">
-        <name>Дрель-миксер Bosch GRW 140 06011C4020</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4053423245127</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>74110</price>
       </offer>
       <offer sku="УТ-00059849">
         <name>Дрель-шуруповерт аккумуляторная Bosch GSB 183-LI 06019K9120</name>

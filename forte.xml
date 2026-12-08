@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 10:28">
+<fm_catalog date="2026-12-08 10:57">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5718,17 +5718,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1780</price>
-      </offer>
-      <offer sku="00000006312">
-        <name>Домкрат подкатной гидравлический ЗУБР Т-30-К 2 т 43053-2-K</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373264153</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>23850</price>
       </offer>
       <offer sku="00000006314">
         <name>Домкрат подкатной гидравлический ЗУБР Т-50 2 т 43052-2</name>
@@ -16343,17 +16332,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8050</price>
-      </offer>
-      <offer sku="00000059393">
-        <name>Дрель-шуруповерт аккумуляторная ЗУБР ДШЛ-185-22</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373395406</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>42086</price>
       </offer>
       <offer sku="00000059420">
         <name>Пила дисковая настольная Bosch GTS 254 0601B45000</name>

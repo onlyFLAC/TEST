@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 10:57">
+<fm_catalog date="2026-12-08 11:26">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -816,6 +816,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>92900</price>
+      </offer>
+      <offer sku="УТ-00006412">
+        <name>Наконечник опоры траверсы KRAUSE MONTO 64х25 мм 211194</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2200</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -4834,18 +4842,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6179</price>
-      </offer>
-      <offer sku="00000002403">
-        <name>Большой плоскостной сучкорез со стальными рукоятками Grinda R-740 8-424107_z02</name>
-        <vendor>Grinda</vendor>
-        <barcodes>
-          <barcode>4893925530426</barcode>
-          <barcode>4893925602222</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8615</price>
       </offer>
       <offer sku="00000002404">
         <name>Сучкорез ручной Grinda R-740A 40233_z02</name>
@@ -20474,6 +20470,14 @@
         </pickup-options>
         <price>47300</price>
       </offer>
+      <offer sku="УТ-00047603">
+        <name>Стяжка цепная TOR R 13-16 мм 5896 кг (13000 lbs, талреп с храповиком) (Q), шт</name>
+        <vendor>TOR</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15648</price>
+      </offer>
       <offer sku="УТ-00047817">
         <name>Пылесос хозяйственный Karcher WD 2 Plus V-12/4/18/C 1.628-009.0</name>
         <vendor>Karcher</vendor>
@@ -20994,6 +20998,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>257170</price>
+      </offer>
+      <offer sku="УТ-00051358">
+        <name>Конвектор ОК-2000СЧ (стич) Ресанта</name>
+        <vendor>Ресанта</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16890</price>
       </offer>
       <offer sku="УТ-00051513">
         <name>Триммер бензиновый STIHL FS 55 (GSB 230-2 + AUTOCUT 27-2) 41402000582</name>

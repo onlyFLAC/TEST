@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 15:21">
+<fm_catalog date="2026-12-08 15:51">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2583,6 +2583,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>28600</price>
+      </offer>
+      <offer sku="УТ-00023846">
+        <name>Гайковерт аккумуляторный Makita XGT BL 40В TW001GZ</name>
+        <vendor>Makita</vendor>
+        <barcodes>
+          <barcode>088381720106</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>299540</price>
       </offer>
       <offer sku="УТ-00023983">
         <name>Гайковерт аккумуляторный Makita DTW1002Z (без АКБ и ЗУ)</name>
@@ -9937,6 +9948,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>26290</price>
+      </offer>
+      <offer sku="00000024777">
+        <name>Фен строительный ALTECO HG 0606 27139</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870216453251</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7900</price>
       </offer>
       <offer sku="00000024779">
         <name>Фен строительный ALTECO HG 0608 27141</name>

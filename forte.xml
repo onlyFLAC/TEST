@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 17:20">
+<fm_catalog date="2026-12-08 17:49">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4176,7 +4176,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6849</price>
+        <price>6800</price>
       </offer>
       <offer sku="УТ-00026340">
         <name>Сушилка напольная Nika СБ1/Б белый</name>
@@ -21153,7 +21153,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6186</price>
+        <price>8400</price>
       </offer>
       <offer sku="УТ-00048669">
         <name>Доска гладильная Nika Н3+ серый</name>
@@ -22950,7 +22950,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6435</price>
+        <price>6500</price>
       </offer>
       <offer sku="УТ-00059834">
         <name>Дрель-шуруповерт аккумуляторная Bosch GSB 18V-65 06019N3100</name>
@@ -24908,17 +24908,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>18580</price>
-      </offer>
-      <offer sku="УТ-00072575">
-        <name>Ножницы электрика комбинированные KNIPEX 95 05 20 SB</name>
-        <vendor>KNIPEX</vendor>
-        <barcodes>
-          <barcode>4003773082699</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>30875</price>
       </offer>
       <offer sku="УТ-00072582">
         <name>Клещи сантехнические KNIPEX 88 01 250</name>

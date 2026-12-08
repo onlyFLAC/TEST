@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 18:18">
+<fm_catalog date="2026-12-08 18:48">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11153,7 +11153,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>28000</price>
+        <price>40000</price>
       </offer>
       <offer sku="00000032298">
         <name>Бокс для аксессуаров большой Bosch (3/9)</name>
@@ -22241,7 +22241,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>52990</price>
+        <price>51990</price>
       </offer>
       <offer sku="УТ-00056632">
         <name>Автосигнализация Pandora DX 6X Lora</name>
@@ -24312,7 +24312,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>41990</price>
+        <price>41690</price>
       </offer>
       <offer sku="УТ-00063884">
         <name>Видеорегистратор SilverStone F-1 CityScanner 4K WI FI</name>

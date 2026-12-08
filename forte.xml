@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 22:12">
+<fm_catalog date="2026-12-08 22:42">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23532,14 +23532,6 @@
         </pickup-options>
         <price>11670</price>
       </offer>
-      <offer sku="УТ-00061154">
-        <name>Шланг армированный ф 8/14 мм с быстросъемн. соед. ECO (длина 10 м)</name>
-        <vendor>ECO</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10430</price>
-      </offer>
       <offer sku="УТ-00061185">
         <name>Сушилка напольная двухсекционная Nika СБ8П/С серебряный</name>
         <vendor>Nika</vendor>
@@ -25592,14 +25584,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7550</price>
-      </offer>
-      <offer sku="УТ-00085490">
-        <name>Масло синтетическое Husqvarna 2Т 0.1 л 547 92 98-01</name>
-        <vendor>Husqvarna</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2995</price>
       </offer>
       <offer sku="УТ-00085491">
         <name>Набор напильников Husqvarna 3.5 мм 3 шт. 597 35 48-03</name>

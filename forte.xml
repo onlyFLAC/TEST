@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 19:17">
+<fm_catalog date="2026-12-08 19:46">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -15361,6 +15361,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>23800</price>
+      </offer>
+      <offer sku="00000041719">
+        <name>Сетев. Шлифмашина для стен и потолка Einhell TC-DW 225 (4259930)</name>
+        <vendor>Einhell</vendor>
+        <barcodes>
+          <barcode>4006825601671</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>72000</price>
       </offer>
       <offer sku="00000041722">
         <name>Штроборез Фиолент Б3-40 1600 Вт ИДФР298416003</name>

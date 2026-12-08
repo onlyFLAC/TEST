@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 19:46">
+<fm_catalog date="2026-12-08 20:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -3324,17 +3324,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1290</price>
-      </offer>
-      <offer sku="УТ-00026022">
-        <name>Напильник квадратный по металлу PATRIOT NPQ-200M 350007005</name>
-        <vendor>Patriot</vendor>
-        <barcodes>
-          <barcode>4610030812250</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1190</price>
       </offer>
       <offer sku="УТ-00026023">
         <name>Напильник круглый по металлу PATRIOT NPR-200M 350007003</name>

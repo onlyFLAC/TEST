@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 18:48">
+<fm_catalog date="2026-12-08 19:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21846,14 +21846,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>45200</price>
-      </offer>
-      <offer sku="УТ-00055398">
-        <name>Шлифовальная машина для стен и потолков TC-DW 225 4259930</name>
-        <vendor>Einhell</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>91900</price>
       </offer>
       <offer sku="УТ-00055405">
         <name>Краскопульт электрический WAGNER W690 Flexio KIT 2412558</name>

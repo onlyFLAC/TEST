@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 09:28">
+<fm_catalog date="2026-12-08 09:58">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -193,6 +193,44 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>55200</price>
+      </offer>
+      <offer sku="УТ-00003938">
+        <name>Гайковерт пневматический крутящий момент 900Hm, размер патрона 1/4</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>48700</price>
+      </offer>
+      <offer sku="УТ-00003961">
+        <name>Лобзик электрический CROWN CT15287</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640372697731</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>20990</price>
+      </offer>
+      <offer sku="УТ-00003970">
+        <name>Шлифмашина щеточная CROWN CT13551-110RSV</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>45990</price>
+      </offer>
+      <offer sku="УТ-00003988">
+        <name>Перфоратор Crown CT18182 SDS+ (кейс)</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640186249362</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>39990</price>
       </offer>
       <offer sku="УТ-00003991">
         <name>Перфоратор электрический Crown SDS+ CT18211 BMC без аксессуаров</name>
@@ -9739,6 +9777,17 @@
         </pickup-options>
         <price>29413</price>
       </offer>
+      <offer sku="00000023732">
+        <name>Дрель-шуруповерт аккумуляторная CROWN CT21052LH BMC</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640177420008</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>22080</price>
+      </offer>
       <offer sku="00000023735">
         <name>Дрель-шуруповерт аккумуляторный CROWN CT21055L BMC</name>
         <vendor>CROWN</vendor>
@@ -9790,6 +9839,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>25700</price>
+      </offer>
+      <offer sku="00000023908">
+        <name>Машина шлифовальная прямая CROWN CT13308</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19990</price>
       </offer>
       <offer sku="00000024011">
         <name>Компрессор масляный Mateus 3.0HP MS03204</name>
@@ -10824,6 +10881,17 @@
         </pickup-options>
         <price>4999</price>
       </offer>
+      <offer sku="00000032196">
+        <name>Диск отрезной по нержавеющей стали Bosch X-LOCK (125x1x22.2 мм; 10 шт.) 2608619267</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140947572</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6056</price>
+      </offer>
       <offer sku="00000032238">
         <name>Аккумулятор для электроинструментов Bosch GBA 12V 2 Ач 1600Z0002X</name>
         <vendor>BOSCH</vendor>
@@ -11382,6 +11450,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14952</price>
+      </offer>
+      <offer sku="00000032601">
+        <name>Набор сверл PointTeQ 7pcs Mini X</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140917650</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3576</price>
       </offer>
       <offer sku="00000032616">
         <name>Пила дисковая настольная (распиловочный стол) Bosch GTS 10 XC Professional 0601B30400</name>
@@ -12592,6 +12671,17 @@
         </pickup-options>
         <price>51117</price>
       </offer>
+      <offer sku="00000034564">
+        <name>SDS-MAX ПЛОСКОЕ ЗУБИЛО 25Х400ММ SHARP</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140460385</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9390</price>
+      </offer>
       <offer sku="00000034577">
         <name>Зубило полукруглое BOSCH SDS-max 22х250 мм 1618601004</name>
         <vendor>BOSCH</vendor>
@@ -12669,6 +12759,17 @@
         </pickup-options>
         <price>2787</price>
       </offer>
+      <offer sku="00000034625">
+        <name>Пилка для лобзика по дереву (74 мм; 5 шт.) Bosch HCS T 101 D 2608630032</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140006804</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2690</price>
+      </offer>
       <offer sku="00000034629">
         <name>Набор пилок для лобзика BOSCH T244D 5 шт. 2608630058</name>
         <vendor>BOSCH</vendor>
@@ -12734,6 +12835,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6041</price>
+      </offer>
+      <offer sku="00000034719">
+        <name>Набор лобзиковых пилок BOSCH T301CD 5 шт. 2608637590</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140016308</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3648</price>
       </offer>
       <offer sku="00000034722">
         <name>100 ЛОБЗИКОВЫХ ПИЛОК T 101 B, HCS</name>
@@ -12822,6 +12934,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13500</price>
+      </offer>
+      <offer sku="00000035121">
+        <name>Набор ножей для рубанка BOSCH 82 мм 2 шт. 2607000096</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140010450</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6206</price>
       </offer>
       <offer sku="00000035161">
         <name>Нож сегментированный BOSCH STARLOCK 2608661693</name>
@@ -12955,6 +13078,17 @@
         </pickup-options>
         <price>2790</price>
       </offer>
+      <offer sku="00000035405">
+        <name>Набор пилок для ножовочных пил Bosch S1531L 240 мм 5 шт. 2608650676</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140016056</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7350</price>
+      </offer>
       <offer sku="00000035409">
         <name>Набор сабельных пилок Bosch S1542K 2 шт. 2608650681</name>
         <vendor>BOSCH</vendor>
@@ -12999,16 +13133,16 @@
         </pickup-options>
         <price>9130</price>
       </offer>
-      <offer sku="00000035477">
-        <name>Набор сабельных пилок Bosch S1111DF 2 шт. 2608656273</name>
+      <offer sku="00000035457">
+        <name>2 САБЕЛЬНЫЕ ПИЛКИ S 1122 EF</name>
         <vendor>BOSCH</vendor>
         <barcodes>
-          <barcode>3165140235884</barcode>
+          <barcode>3165140093446</barcode>
         </barcodes>
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4094</price>
+        <price>3837</price>
       </offer>
       <offer sku="00000035487">
         <name>5 САБЕЛЬНЫХ ПИЛОК S 1225 VF</name>
@@ -13879,6 +14013,17 @@
         </pickup-options>
         <price>3958</price>
       </offer>
+      <offer sku="00000036889">
+        <name>ФРЕЗА ПАЗОВАЯ 3/8 MM</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140358378</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2578</price>
+      </offer>
       <offer sku="00000036891">
         <name>ФРЕЗА ПАЗОВАЯ 5/13 MM</name>
         <vendor>BOSCH</vendor>
@@ -13890,6 +14035,17 @@
         </pickup-options>
         <price>2921</price>
       </offer>
+      <offer sku="00000036898">
+        <name>Фреза пазовая Bosch 12/20 мм 2608628385</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140358460</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3561</price>
+      </offer>
       <offer sku="00000036900">
         <name>Фреза пазовая прямая по дереву BOSCH 8х15х20 мм 2608628387</name>
         <vendor>BOSCH</vendor>
@@ -13900,6 +14056,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3790</price>
+      </offer>
+      <offer sku="00000036901">
+        <name>Фреза пазовая (16х20 мм; 8 мм; 2 лезвия) по дереву Bosch 2608628388</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140358491</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3790</price>
+      </offer>
+      <offer sku="00000036903">
+        <name>ФРЕЗА ПАЗОВАЯ 20/8 MM</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140358514</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4308</price>
       </offer>
       <offer sku="00000036904">
         <name>Фреза пазовая (22х25 мм; 8 мм; 2 лезвия) BOSCH 2608628391</name>
@@ -14148,6 +14326,17 @@
         </pickup-options>
         <price>6090</price>
       </offer>
+      <offer sku="00000038767">
+        <name>Пильный диск ECO ALU/Multi 160x20/16-42T BOSCH</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140891097</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8340</price>
+      </offer>
       <offer sku="00000038770">
         <name>Диск пильный BOSCH Т24 230х30 мм 2608644381</name>
         <vendor>BOSCH</vendor>
@@ -14225,6 +14414,17 @@
         </pickup-options>
         <price>1490</price>
       </offer>
+      <offer sku="00000039006">
+        <name>Набор сверл по металлу BOSCH 3.2 мм 10 шт. 2608577200</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140907095</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3020</price>
+      </offer>
       <offer sku="00000039009">
         <name>Набор сверл по металлу Bosch PointTeQ 3.5 мм 10 шт. 2608577203</name>
         <vendor>BOSCH</vendor>
@@ -14235,6 +14435,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3020</price>
+      </offer>
+      <offer sku="00000039019">
+        <name>10 HSS PointTeQ Сверл 4.5mm</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140907224</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2107</price>
       </offer>
       <offer sku="00000039034">
         <name>10 HSS PointTeQ Сверл 6.0mm BOSCH</name>
@@ -18958,6 +19169,17 @@
         </pickup-options>
         <price>15900</price>
       </offer>
+      <offer sku="УТ-00001331">
+        <name>Комплект угольных щеток BOSCH 1607000CZ1</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952058702</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4999</price>
+      </offer>
       <offer sku="УТ-00001335">
         <name>Коробка редуктора BOSCH 1600A00P8Z</name>
         <vendor>BOSCH</vendor>
@@ -19208,6 +19430,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3460</price>
+      </offer>
+      <offer sku="УТ-00002068">
+        <name>Выключатель 1607200199 Bosch</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4930</price>
       </offer>
       <offer sku="УТ-00002070">
         <name>Регулятор числа оборотов Bosch 1607233452</name>
@@ -24964,6 +25194,14 @@
         </pickup-options>
         <price>33375</price>
       </offer>
+      <offer sku="УТ-00085210">
+        <name>Угловая шлифовальная машина Crown CT13677-125RSV</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>41990</price>
+      </offer>
       <offer sku="УТ-00085222">
         <name>Пила дисковая аккумуляторная Makita RS001GZ(R) (в подарок набор DC40RA+BL4040)</name>
         <vendor>Makita</vendor>
@@ -26254,6 +26492,14 @@
         </pickup-options>
         <price>5300</price>
       </offer>
+      <offer sku="УТ-00091605">
+        <name>Зубило каменное плоское BOSCH 22 мм 1600A02ZA5</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7050</price>
+      </offer>
       <offer sku="УТ-00091606">
         <name>Ножовка по металлу BOSCH 150 мм 1600A02ZA7</name>
         <vendor>BOSCH</vendor>
@@ -26832,6 +27078,14 @@
         </pickup-options>
         <price>3190</price>
       </offer>
+      <offer sku="УТ-00099520">
+        <name>31015 Краскопульт CROWN</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>44990</price>
+      </offer>
       <offer sku="УТ-00099536">
         <name>15293 Пила торцовочная циркулярная мощность 2000Вт, О диска 255мм, макс.CROWN</name>
         <vendor>CROWN</vendor>
@@ -26851,6 +27105,14 @@
         </pickup-options>
         <price>65990</price>
       </offer>
+      <offer sku="УТ-00099548">
+        <name>42112 Пылесос промышленный CROWN</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>42990</price>
+      </offer>
       <offer sku="УТ-00099560">
         <name>13577 Машина шлифовальная прямая CROWN "600 Вт 6 мм 220 ~ 230 В"</name>
         <vendor>CROWN</vendor>
@@ -26858,6 +27120,22 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>26990</price>
+      </offer>
+      <offer sku="УТ-00099566">
+        <name>19049K Фен технический строительный 220-240 В, 50-60 Гц, 2000 Вт, 3 скорости, 402U Серый CROWN</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16990</price>
+      </offer>
+      <offer sku="УТ-00099567">
+        <name>21076HMX-2 BMC Дрель-шуруповерт аккумуляторный 20В, 2Ач, 0-400/0-1500об/мин, БЗП, патрон 13 CROWN</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>55200</price>
       </offer>
       <offer sku="УТ-00099807">
         <name>Цепь для бензопилы STIHL 74 зв.; 325"; 1.6 мм 36390000074</name>

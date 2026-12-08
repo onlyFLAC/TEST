@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-08 08:00">
+<fm_catalog date="2026-12-08 08:30">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10823,17 +10823,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>16777</price>
-      </offer>
-      <offer sku="00000032158">
-        <name>Набор оснастки по дереву DREMEL 20 шт. 2615C681JA</name>
-        <vendor>DREMEL</vendor>
-        <barcodes>
-          <barcode>8710364080731</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12560</price>
       </offer>
       <offer sku="00000032185">
         <name>Шпулька для триммеров EasyGrassCut 4m Bosch</name>

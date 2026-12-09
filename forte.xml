@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-09 15:18">
+<fm_catalog date="2026-12-09 15:47">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -13266,17 +13266,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2790</price>
-      </offer>
-      <offer sku="00000035405">
-        <name>Набор пилок для ножовочных пил Bosch S1531L 240 мм 5 шт. 2608650676</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140016056</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7350</price>
       </offer>
       <offer sku="00000035409">
         <name>Набор сабельных пилок Bosch S1542K 2 шт. 2608650681</name>

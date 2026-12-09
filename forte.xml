@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-09 13:21">
+<fm_catalog date="2026-12-09 13:50">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12025,17 +12025,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14010</price>
-      </offer>
-      <offer sku="00000032809">
-        <name>Набор бит и сверл Bosch X-Line 34 шт. 2607010608</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140563147</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8690</price>
       </offer>
       <offer sku="00000032811">
         <name>Сумка Bosch Professional большая 1600A003BK</name>

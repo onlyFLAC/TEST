@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-09 08:57">
+<fm_catalog date="2026-12-09 09:26">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -9915,6 +9915,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>16990</price>
+      </offer>
+      <offer sku="00000023781">
+        <name>Краскопульт электрический CROWN CT31010</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640346539609</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>34990</price>
       </offer>
       <offer sku="00000023802">
         <name>Перфоратор Crown CT18116 SDS+(кейс)</name>
@@ -21384,6 +21395,25 @@
         </pickup-options>
         <price>39900</price>
       </offer>
+      <offer sku="УТ-00052078">
+        <name>Сетев. Настольная пила Einhell TC-TS 8 I (4340412)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>79900</price>
+      </offer>
+      <offer sku="УТ-00052702">
+        <name>Станок для заточки цепей Einhell GC-CS 85 E Set 4499924</name>
+        <vendor>Einhell</vendor>
+        <barcodes>
+          <barcode>4006825664331</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>29900</price>
+      </offer>
       <offer sku="УТ-00052838">
         <name>Нож для газонокосилки Husqvarna LC356VP 598 56 27-01</name>
         <vendor>Husqvarna</vendor>
@@ -22449,6 +22479,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>116890</price>
+      </offer>
+      <offer sku="УТ-00058894">
+        <name>Лестница-стремянка двухсторонняя деревянная KRAUSE STABILO 2х5 ступ. 170255</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>63700</price>
       </offer>
       <offer sku="УТ-00059138">
         <name>Компрессор безмасляный DGM AC-225F DG2720-4</name>
@@ -25026,6 +25064,14 @@
         </pickup-options>
         <price>128125</price>
       </offer>
+      <offer sku="УТ-00072893">
+        <name>Масло синтетическое всесезонное Husqvarna 4T 5W-30 1 л 597 68 68-01</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7150</price>
+      </offer>
       <offer sku="УТ-00072904">
         <name>Бензопила Husqvarna 353 15"; 0.325 1.5 64DL H25 HSM 970 65 04-15</name>
         <vendor>Husqvarna</vendor>
@@ -25651,14 +25697,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8100</price>
-      </offer>
-      <offer sku="УТ-00087283">
-        <name>Коронка алмазная TT 150 мм 4870024326662</name>
-        <vendor>Total Tools</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8830</price>
       </offer>
       <offer sku="УТ-00087284">
         <name>Лезвие-нож TT 20" для ГБ-510ПМ ГБ-510ПМ-№3</name>
@@ -27086,6 +27124,14 @@
         </pickup-options>
         <price>8900</price>
       </offer>
+      <offer sku="УТ-00092571">
+        <name>Комбо: Аккум. Винтоверт TP-CI 18/220 Li BL + Зарядное устройство + 1 аккум. 18V 4,0Ah PXC Einhell (451008542)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>79900</price>
+      </offer>
       <offer sku="УТ-00092572">
         <name>Комбо: Аккум. Воздуходувка Einhell GP-LB 36/270 Li E + Зарядное устройство + 2 аккум. 18V 4,0Ah Einhell (343357012)</name>
         <vendor>Einhell</vendor>
@@ -27102,6 +27148,65 @@
         </pickup-options>
         <price>79900</price>
       </offer>
+      <offer sku="УТ-00092585">
+        <name>Комбо: Аккум. Лобзик TP-JS 18/135 Li BL + Зарядное устройство + 1 аккум. 18V 2,5Ah PXC Einhell (432126097)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>79900</price>
+      </offer>
+      <offer sku="УТ-00092590">
+        <name>Комбо: Аккум. Перфоратор SDS-Plus HEROCCO 18/20 + Зарядное устройство + 1 аккум. 18V 4,0Ah PXC Einhell (451390042)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>69900</price>
+      </offer>
+      <offer sku="УТ-00092598">
+        <name>Комбо: Аккум. Реноватор TP-MG 18 Li BL + Зарядное устройство + 1 аккум. 18V 2,5Ah PXC Einhell (446519097)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>89900</price>
+      </offer>
+      <offer sku="УТ-00092603">
+        <name>Комбо: Аккум. Трещоточный ключ TE-RW 18/60 Li + Зарядное устройство + 1 аккум. 18V 4,0Ah PXC Einhell (451432042)</name>
+        <vendor>Einhell</vendor>
+        <barcodes>
+          <barcode>4139153663070</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>59900</price>
+      </offer>
+      <offer sku="УТ-00092607">
+        <name>Комбо: Аккум. Углошлифмашина AXXIO 18/125 + Зарядное устройство + 1 аккум. 18V 4,0Ah PXC Einhell (443114042)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>44900</price>
+      </offer>
+      <offer sku="УТ-00092614">
+        <name>Комбо: Аккум. Шуруповерт TE-CD 18/40 Li BL + Зарядное устройство + 1 аккум. 18V 2,5Ah PXC Einhell (451399797)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>27900</price>
+      </offer>
+      <offer sku="УТ-00092617">
+        <name>Комбо: Аккум. Шуруповерт TP-CD 18/80 Li BL + Зарядное устройство + 1 аккум. 18V 2,5Ah PXC Einhell (451430097)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>69900</price>
+      </offer>
       <offer sku="УТ-00092619">
         <name>Комбо: Аккум. Шуруповерт Ударный TP-CD 18/120 Li-i BL + Зарядное устройство + 1 аккум. 18V 4,0Ah PXC Einhell (451431042)</name>
         <vendor>Einhell</vendor>
@@ -27109,6 +27214,22 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>99900</price>
+      </offer>
+      <offer sku="УТ-00092622">
+        <name>Комбо: Аккум. Шуруповерт Ударный TP-CD 18/70 Li-i BL + Зарядное устройство + 1 аккум. 18V 2,5Ah PXC Einhell (451431597)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>69900</price>
+      </offer>
+      <offer sku="УТ-00092624">
+        <name>Комбо: Аккум. Эксцентриковая шлифмашина TP-RS 18/32 Li BL + Зарядное устройство + 1 аккум. 18V 2,5Ah PXC Einhell (446202097)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>66900</price>
       </offer>
       <offer sku="УТ-00092979">
         <name>Пила цепная аккумуляторная ЗУБР ПЦБ-4030 (без АКБ и ЗУ)</name>
@@ -27363,6 +27484,22 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37300</price>
+      </offer>
+      <offer sku="УТ-00099384">
+        <name>Комбо: Аккум. Пылесос TE-HV 18/06 Li + ЗУ + 1 аккум. 18V 2,5Ah 234719097</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>49900</price>
+      </offer>
+      <offer sku="УТ-00099398">
+        <name>Комбо: Аккум. Шуруповерт TP-CD 18/50-C Li BL + ЗУ + 1 аккум. 18V 2,5Ah 451440597</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>64900</price>
       </offer>
       <offer sku="УТ-00099442">
         <name>Набор бит DeWALT FLEXTORQ PH2 25 мм (7 шт.), DT70807-QZ</name>
@@ -27698,6 +27835,38 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>29990</price>
+      </offer>
+      <offer sku="УТ-00104217">
+        <name>Винтоверт аккумуляторный Einhell TE-CI 18/1 Li + ЗУ и АКБ 451003497</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>44900</price>
+      </offer>
+      <offer sku="УТ-00104218">
+        <name>Винтоверт аккумуляторный Einhell TP-CI 18/250-C Li BL + биты, ЗУ и АКБ 977390299</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>79900</price>
+      </offer>
+      <offer sku="УТ-00104219">
+        <name>Гайковерт аккумуляторный Einhell TP-CW 18/750-C Li BL + ЗУ и АКБ 451006542</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>129900</price>
+      </offer>
+      <offer sku="УТ-00104220">
+        <name>Пила сабельная аккумуляторный Einhell TE-AP 18/13 Li + ЗУ и АКБ 432631542</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>54900</price>
       </offer>
       <offer sku="УТ-00104307">
         <name>Перефоратор сетевой MYTOL MT18238</name>

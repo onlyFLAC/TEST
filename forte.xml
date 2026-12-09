@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-09 09:26">
+<fm_catalog date="2026-12-09 09:55">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -17605,6 +17605,14 @@
         </pickup-options>
         <price>12690</price>
       </offer>
+      <offer sku="00000070238">
+        <name>Цепь круглозвенная Tor G80 некалиброванная 10716481</name>
+        <vendor>TOR</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8616</price>
+      </offer>
       <offer sku="00000070274">
         <name>Поверхность варочная газовая MSR 0227 NEW бежевый</name>
         <vendor>MSR</vendor>
@@ -18648,22 +18656,6 @@
         </pickup-options>
         <price>16550</price>
       </offer>
-      <offer sku="00000075611">
-        <name>Фиксаторный рычаг 1607000742 Bosch</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4999</price>
-      </offer>
-      <offer sku="00000075845">
-        <name>Ротор с вентилятором BOSCH 1607000V36</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28850</price>
-      </offer>
       <offer sku="00000075846">
         <name>Шпиндель Bosch 1607000D6A</name>
         <vendor>BOSCH</vendor>
@@ -18671,14 +18663,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3740</price>
-      </offer>
-      <offer sku="00000075847">
-        <name>Узел редукторный BOSCH 1607000D4Z</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12510</price>
       </offer>
       <offer sku="00000075860">
         <name>Подставка для обуви ЗМИ "ЖЕНЕВА 25" ПДОЖ25 графит</name>
@@ -18887,22 +18871,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>969500</price>
-      </offer>
-      <offer sku="УТ-00000134">
-        <name>Корпус мотора Bosch 1607000CY2</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12510</price>
-      </offer>
-      <offer sku="УТ-00000135">
-        <name>Кнопка стопора Bosch</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2490</price>
       </offer>
       <offer sku="УТ-00000156">
         <name>Дрель-шуруповерт аккумуляторная GSR 18V-150 C + 2x PC 18V 8Ah Bosch 06019J5005</name>
@@ -19517,17 +19485,6 @@
         </pickup-options>
         <price>113888</price>
       </offer>
-      <offer sku="УТ-00001376">
-        <name>Выключатель 160720035A Bosch</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952063225</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4930</price>
-      </offer>
       <offer sku="УТ-00001482">
         <name>ЗУБР ПРОФЕССИОНАЛ БУРАН SDS-Plus Набор зубил и буров, 13 шт</name>
         <vendor>ЗУБР</vendor>
@@ -19739,14 +19696,6 @@
         </pickup-options>
         <price>205590</price>
       </offer>
-      <offer sku="УТ-00002065">
-        <name>Рукоятка выключателя BOSCH 1602026091</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>680</price>
-      </offer>
       <offer sku="УТ-00002067">
         <name>Ремкомплект BOSCH 1607000378</name>
         <vendor>BOSCH</vendor>
@@ -19762,14 +19711,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4930</price>
-      </offer>
-      <offer sku="УТ-00002070">
-        <name>Регулятор числа оборотов Bosch 1607233452</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21420</price>
       </offer>
       <offer sku="УТ-00002073">
         <name>Ротор Bosch 3607030476</name>
@@ -20680,6 +20621,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21270</price>
+      </offer>
+      <offer sku="УТ-00045931">
+        <name>ЗУБР Универсальный рез, 230 x 32/30 мм, 60Т, пильный диск по алюминию (36916-230-32-60)</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373462665</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7730</price>
       </offer>
       <offer sku="УТ-00045992">
         <name>ЗУБР 10 м, 6 х 8 мм, 15 бар, воздушный спиральный шланг с фитингами рапид, Профессионал (6473-10)</name>
@@ -24300,6 +24252,14 @@
       </offer>
       <offer sku="УТ-00063887">
         <name>Интерфейсный модуль StarLine GPS/ГЛОНАСС Мастер</name>
+        <vendor>Starline</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>28300</price>
+      </offer>
+      <offer sku="УТ-00063888">
+        <name>Интерфейсный модуль StarLine GPS/ГЛОНАСС Мастер 6</name>
         <vendor>Starline</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>

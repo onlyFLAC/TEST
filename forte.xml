@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-09 15:47">
+<fm_catalog date="2026-12-09 16:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8516,6 +8516,17 @@
         </pickup-options>
         <price>3390</price>
       </offer>
+      <offer sku="00000016790">
+        <name>Лопата снеговая Сибртех 360х405х1550 мм 61574</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4606800043740</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2307</price>
+      </offer>
       <offer sku="00000016826">
         <name>Лопата для уборки снега пластиковая LUXE, 540х375х1520 мм, стальной черенок// Palisad</name>
         <vendor>Palisad</vendor>
@@ -8537,6 +8548,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7780</price>
+      </offer>
+      <offer sku="00000016939">
+        <name>Совок посадочный широкий, 80х280 мм, пластиковый, NYLON// Palisad</name>
+        <vendor>Palisad</vendor>
+        <barcodes>
+          <barcode>4044996121109</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1790</price>
       </offer>
       <offer sku="00000016945">
         <name>Совок глубокий, 120х330 мм, пластиковый, NYLON// Palisad</name>
@@ -8571,6 +8593,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2190</price>
+      </offer>
+      <offer sku="00000017201">
+        <name>Кустодержатель Россия 64411</name>
+        <vendor>Россия</vendor>
+        <barcodes>
+          <barcode>4606800032904</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3969</price>
       </offer>
       <offer sku="00000017266">
         <name>Чехол на молнии для парника 500 х 110 см, СУФ42// Palisad</name>
@@ -9059,6 +9092,18 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3890</price>
+      </offer>
+      <offer sku="00000019967">
+        <name>Круг шлифовальный, 125 х 16 х 12,7 мм, 63С, F60, K (Луга)// Россия</name>
+        <vendor>Россия</vendor>
+        <barcodes>
+          <barcode>4603347370940</barcode>
+          <barcode>4603347506479</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2570</price>
       </offer>
       <offer sku="00000019971">
         <name>Диск шлифовальный LUGAABRASIV 25A F60 150х20х12.7 мм 73479</name>
@@ -9730,6 +9775,17 @@
         </pickup-options>
         <price>4350</price>
       </offer>
+      <offer sku="00000022795">
+        <name>Ящик для инструментов 18 , с органайзерами СИБРТЕХ 90808</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4606800064080</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7775</price>
+      </offer>
       <offer sku="00000022868">
         <name>Пакеты для мусора 120л х 10шт пвд, короткий ролик, тип дна "Звезда",Россия// Сибртех</name>
         <vendor>Сибртех</vendor>
@@ -9759,6 +9815,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2242</price>
+      </offer>
+      <offer sku="00000023076">
+        <name>Паяльник импульсный с петлеобразным жалом, 100 Вт, 220 В// Sparta</name>
+        <vendor>Sparta</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6890</price>
       </offer>
       <offer sku="00000023100">
         <name>Паста полировальная Сибртех ГОИ №3 20 гр. 913346</name>
@@ -16741,6 +16805,17 @@
         </pickup-options>
         <price>2780</price>
       </offer>
+      <offer sku="00000063684">
+        <name>Уплотнитель резиновый для окон и дверей Сибртех 12 м, профиль "D", коричневый 88910</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4044996198392</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1740</price>
+      </offer>
       <offer sku="00000063760">
         <name>Набор инструментов Gross 101 предметов 14151</name>
         <vendor>Gross</vendor>
@@ -19595,6 +19670,17 @@
         </pickup-options>
         <price>8572</price>
       </offer>
+      <offer sku="УТ-00001783">
+        <name>Лопата для уборки снега пластиковая, 400х405х1380 мм, стальной черенок, усиленная// Сибртех</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4606800093561</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6125</price>
+      </offer>
       <offer sku="УТ-00001785">
         <name>Движок для уборки снега СИБРТЕХ 795х435х1280 мм 61669</name>
         <vendor>Сибртех</vendor>
@@ -21155,6 +21241,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>25200</price>
+      </offer>
+      <offer sku="УТ-00049622">
+        <name>22808-PRO - "P.I.T." Перфоратор с антивибрационной функцией 28ᶲ 3,2 J 1200 W</name>
+        <vendor>P.I.T.</vendor>
+        <barcodes>
+          <barcode>4870240741805</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>40400</price>
       </offer>
       <offer sku="УТ-00049695">
         <name>Шлифмашина ленточная P.I.T. 97505</name>
@@ -24499,6 +24596,14 @@
         </pickup-options>
         <price>2790</price>
       </offer>
+      <offer sku="УТ-00065888">
+        <name>Тепловая электрическая пушка ТЭПК-EU-5000K1 (керам.нагревательный элемент) Eurolux</name>
+        <vendor>Eurolux</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>26490</price>
+      </offer>
       <offer sku="УТ-00067322">
         <name>Станок шлифовальный дисковый WORTEX DG 1214 1334607</name>
         <vendor>Wortex</vendor>
@@ -27596,6 +27701,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>250000</price>
+      </offer>
+      <offer sku="УТ-00100848">
+        <name>Клещи переставные, кнопочный механизм, обливные рукоятки, 250 мм// Denzel</name>
+        <vendor>Denzel</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>22390</price>
       </offer>
       <offer sku="УТ-00101537">
         <name>Гайковерт аккумуляторный ударный Makita DTL300Z</name>

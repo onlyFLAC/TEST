@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-09 09:55">
+<fm_catalog date="2026-12-09 10:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21213,14 +21213,6 @@
         </pickup-options>
         <price>257170</price>
       </offer>
-      <offer sku="УТ-00051358">
-        <name>Конвектор ОК-2000СЧ (стич) Ресанта</name>
-        <vendor>Ресанта</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>16890</price>
-      </offer>
       <offer sku="УТ-00051513">
         <name>Триммер бензиновый STIHL FS 55 (GSB 230-2 + AUTOCUT 27-2) 41402000582</name>
         <vendor>STIHL</vendor>
@@ -24194,17 +24186,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14160</price>
-      </offer>
-      <offer sku="УТ-00063836">
-        <name>Набор инструмента расширенный BOSCH 64 предмета 1600A02ZB3</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4053423255478</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>69760</price>
       </offer>
       <offer sku="УТ-00063837">
         <name>Набор плоскогубцев BOSCH 2 шт 1600A0275H</name>

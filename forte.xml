@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-09 10:24">
+<fm_catalog date="2026-12-09 10:54">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -24877,6 +24877,17 @@
         </pickup-options>
         <price>32790</price>
       </offer>
+      <offer sku="УТ-00072607">
+        <name>Плоскогубцы с передним и боковым захватом KNIPEX 82 01 150</name>
+        <vendor>KNIPEX</vendor>
+        <barcodes>
+          <barcode>4003773089353</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>21990</price>
+      </offer>
       <offer sku="УТ-00072608">
         <name>Плоскогубцы электрика KNIPEX 13 01 160</name>
         <vendor>KNIPEX</vendor>
@@ -25130,6 +25141,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>70965</price>
+      </offer>
+      <offer sku="УТ-00074598">
+        <name>Клещи для загибания металла Bessey D331-22</name>
+        <vendor>Bessey</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>32905</price>
       </offer>
       <offer sku="УТ-00074824">
         <name>Дрель-шуруповерт аккумуляторная IVT в кейсе (1 акб*2 Ач) ICSD 20/2-65 BMC</name>

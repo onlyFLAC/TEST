@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 14:47">
+<fm_catalog date="2026-12-10 15:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -874,14 +874,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>84540</price>
-      </offer>
-      <offer sku="УТ-00006788">
-        <name>Аккумулятор для электроинструментов Bosch GBA 12V 2 Ач 0602494020</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13880</price>
       </offer>
       <offer sku="УТ-00006801">
         <name>Экран подпружиненный PROscreen EWS3120</name>

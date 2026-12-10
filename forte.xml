@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 16:16">
+<fm_catalog date="2026-12-10 16:45">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11218,17 +11218,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12800</price>
-      </offer>
-      <offer sku="00000032316">
-        <name>Воздуходувка аккумуляторная Bosch GBL 18V-120 БЕЗ ЗУ И АКБ 06019F5100</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140821049</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>59480</price>
       </offer>
       <offer sku="00000032347">
         <name>Детектор аккумуляторный BOSCH D-tect 120 0601081301</name>

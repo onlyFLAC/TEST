@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 09:23">
+<fm_catalog date="2026-12-10 09:52">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -808,6 +808,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>92900</price>
+      </offer>
+      <offer sku="УТ-00006423">
+        <name>Опорные насадки боковины (пара) KRAUSE MONTO 2К, 40х20 мм 214614</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7000</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -10389,6 +10397,18 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6999</price>
+      </offer>
+      <offer sku="00000025390">
+        <name>Доска гладильная Nika "ВАЛЕНСИЯ 1" НВ1/1 доброе утро</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075830592</barcode>
+          <barcode>4607075837393</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>29990</price>
       </offer>
       <offer sku="00000025436">
         <name>Сушилка напольная Nika СБ3/С серебристый</name>
@@ -25216,6 +25236,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24890</price>
+      </offer>
+      <offer sku="УТ-00075756">
+        <name>Трещотка Wera 05073260001</name>
+        <vendor>Wera</vendor>
+        <barcodes>
+          <barcode>4013288128034</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>49685</price>
       </offer>
       <offer sku="УТ-00075771">
         <name>Коляска комбинированная Nika "НАШИ ДЕТКИ 3-1К" НДТ3-1К/2 с облачками голубой</name>

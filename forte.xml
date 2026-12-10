@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 13:48">
+<fm_catalog date="2026-12-10 14:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10702,7 +10702,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>66690</price>
+        <price>67060</price>
       </offer>
       <offer sku="00000028973">
         <name>Удлинитель Magnetta 50 м PEC50-3X1.5-AG</name>
@@ -22948,17 +22948,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>405110</price>
-      </offer>
-      <offer sku="УТ-00059846">
-        <name>Гайковерт аккумуляторный BOSCH GDR 18V-215 06019N2020</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4053423304961</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>54340</price>
       </offer>
       <offer sku="УТ-00059847">
         <name>Перфоратор аккумуляторный BOSCH GBH 18V-18 0611927000 (без АКБ и ЗУ)</name>

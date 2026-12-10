@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 12:19">
+<fm_catalog date="2026-12-10 12:49">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -808,14 +808,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>92900</price>
-      </offer>
-      <offer sku="УТ-00006423">
-        <name>Опорные насадки боковины (пара) KRAUSE MONTO 2К, 40х20 мм 214614</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7000</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -12615,6 +12607,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>143983</price>
+      </offer>
+      <offer sku="00000033684">
+        <name>Алмазная чашка Expert for Concrete 125mm Aquarius Long Life</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140993470</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16923</price>
       </offer>
       <offer sku="00000033766">
         <name>Сверло центирующее BOSCH 8х120 мм 2608550079</name>
@@ -25877,6 +25880,17 @@
         <vendor>MARTI</vendor>
         <barcodes>
           <barcode>4580664610112</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6800</price>
+      </offer>
+      <offer sku="УТ-00089292">
+        <name>Подгузники MARTI XXL29 16-27 кг</name>
+        <vendor>MARTI</vendor>
+        <barcodes>
+          <barcode>4580664610419</barcode>
         </barcodes>
         <pickup-options>
           <pickup-option id="PP1"/>

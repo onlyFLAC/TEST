@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 15:47">
+<fm_catalog date="2026-12-10 16:16">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -220,6 +220,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>45990</price>
+      </offer>
+      <offer sku="УТ-00003985">
+        <name>Перфоратор Crown CT18114 BMC sds-plus,мощность 850w,энергия удара 4,2j</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>48990</price>
       </offer>
       <offer sku="УТ-00003988">
         <name>Перфоратор Crown CT18182 SDS+ (кейс)</name>
@@ -620,6 +628,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13964</price>
+      </offer>
+      <offer sku="УТ-00005412">
+        <name>Лестница-стремянка двусторонняя Nika ННДС4</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111503631</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17396</price>
       </offer>
       <offer sku="УТ-00005413">
         <name>Корзина для белья на металлокаркасе Nika HSC3/1 бамбук</name>
@@ -9897,6 +9916,17 @@
         </pickup-options>
         <price>16990</price>
       </offer>
+      <offer sku="00000023767">
+        <name>Дрель ударная электрическая CROWN CT10068</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640372692033</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>29990</price>
+      </offer>
       <offer sku="00000023781">
         <name>Краскопульт электрический CROWN CT31010</name>
         <vendor>CROWN</vendor>
@@ -9907,6 +9937,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>34990</price>
+      </offer>
+      <offer sku="00000023795">
+        <name>Перфоратор Crown CT18026 SDS+ (кейс)</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640372691944</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>50990</price>
       </offer>
       <offer sku="00000023802">
         <name>Перфоратор Crown CT18116 SDS+(кейс)</name>
@@ -9919,6 +9960,25 @@
         </pickup-options>
         <price>48990</price>
       </offer>
+      <offer sku="00000023809">
+        <name>Пила дисковая CROWN CT15074</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640186245227</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>32990</price>
+      </offer>
+      <offer sku="00000023818">
+        <name>Пила дисковая CROWN CT15188-190</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>40990</price>
+      </offer>
       <offer sku="00000023824">
         <name>Лобзик CROWN CT15080</name>
         <vendor>CROWN</vendor>
@@ -9929,6 +9989,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21990</price>
+      </offer>
+      <offer sku="00000023825">
+        <name>Лобзик электрический CROWN CT15189</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640177420688</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>36990</price>
       </offer>
       <offer sku="00000023859">
         <name>Шлифмашина угловая (болгарка) CROWN CT13034</name>
@@ -27873,6 +27944,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24400</price>
+      </offer>
+      <offer sku="УТ-00104791">
+        <name>Автосигнализация Pandora VX-4G 3FD GPS Light</name>
+        <vendor>Pandora</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>146300</price>
       </offer>
     </offers>
   </shop>

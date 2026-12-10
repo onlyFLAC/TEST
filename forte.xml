@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 22:07">
+<fm_catalog date="2026-12-10 22:37">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -19715,17 +19715,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>158290</price>
-      </offer>
-      <offer sku="УТ-00002263">
-        <name>Перфоратор аккумуляторный Bosch GBH 187-LI + 2 АКБ</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952607290</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>251960</price>
       </offer>
       <offer sku="УТ-00002269">
         <name>Пила дисковая аккумуляторная Bosch GKM 18V-50 06016B8000 (без АКБ)</name>

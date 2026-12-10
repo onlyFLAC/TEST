@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 14:18">
+<fm_catalog date="2026-12-10 14:47">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1296,17 +1296,6 @@
         </pickup-options>
         <price>10183</price>
       </offer>
-      <offer sku="УТ-00012121">
-        <name>Удлинитель У04К 2Р+РЕ/3 16А/250 IEK wyp10-16-04-03-zk-n</name>
-        <vendor>IEK</vendor>
-        <barcodes>
-          <barcode>4606056358537</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3090</price>
-      </offer>
       <offer sku="УТ-00012181">
         <name>Прокладка уплотнительная BOSCH 2609006628</name>
         <vendor>BOSCH</vendor>
@@ -1768,6 +1757,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2999</price>
+      </offer>
+      <offer sku="УТ-00015134">
+        <name>STAYER Hercules 160 мм, Изогнутые тонкогубцы (2203-4-16) 2203-4-16_z03</name>
+        <vendor>STAYER</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3213</price>
       </offer>
       <offer sku="УТ-00015166">
         <name>STAYER 35 мм, 285 г, Молоток-киянка (2040-35) 2040-35_z01</name>
@@ -5398,6 +5395,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>142810</price>
+      </offer>
+      <offer sku="00000004679">
+        <name>Лампа паяльная ЗУБР "ВУЛКАН" 1.5 л 40652-1.5_z02</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373121937</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15730</price>
       </offer>
       <offer sku="00000004802">
         <name>Кувалда ЗУБР 1.5 кг 2010-15_z01</name>
@@ -9531,17 +9539,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>390</price>
-      </offer>
-      <offer sku="00000022405">
-        <name>Лента клейкая противоскользящая, c фотолюминисцентной полосой 50 мм. х 5м.// Matrix</name>
-        <vendor>Matrix</vendor>
-        <barcodes>
-          <barcode>4044996163840</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3980</price>
       </offer>
       <offer sku="00000022444">
         <name>Лента армированная, влагостойкая, 48мм х 25м, серебристая// Matrix</name>

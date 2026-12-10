@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 19:40">
+<fm_catalog date="2026-12-10 20:10">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1209,14 +1209,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3500</price>
-      </offer>
-      <offer sku="УТ-00010523">
-        <name>Подставка для обуви с сиденьем ЗМИ "АЛЬФА 23" ПДОА23СЯ черная</name>
-        <vendor>ЗМИ</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14252</price>
       </offer>
       <offer sku="УТ-00010792">
         <name>Процессор (CPU) INTEL Core i3 10105 1200 38458</name>
@@ -22337,14 +22329,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9990</price>
-      </offer>
-      <offer sku="УТ-00058661">
-        <name>Диск алмазный 125 мм. Hard Tiles Плетенка с утолщенным центром "STONEBERG"</name>
-        <vendor>STONEBERG</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
       </offer>
       <offer sku="УТ-00058676">
         <name>Нож 110/125 см 61707020110</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-10 11:50">
+<fm_catalog date="2026-12-10 12:19">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -19051,6 +19051,14 @@
         </pickup-options>
         <price>300</price>
       </offer>
+      <offer sku="УТ-00000806">
+        <name>Заглушка никелированная Emirplast НР 1/2" 35330007001210</name>
+        <vendor>Emirplast</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>230</price>
+      </offer>
       <offer sku="УТ-00000847">
         <name>Барабан стартера для бензореза STIHL TS 700, TS 800, TS 460 42241901001</name>
         <vendor>STIHL</vendor>
@@ -23132,6 +23140,17 @@
         </pickup-options>
         <price>94160</price>
       </offer>
+      <offer sku="УТ-00060075">
+        <name>Душевая стойка Gappo G2491-3 с термостатом Золотой Сатин</name>
+        <vendor>GAPPO</vendor>
+        <barcodes>
+          <barcode>6959477659942</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>133990</price>
+      </offer>
       <offer sku="УТ-00060076">
         <name>Стойка душевая Gappo хром G2491</name>
         <vendor>GAPPO</vendor>
@@ -23246,6 +23265,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6310</price>
+      </offer>
+      <offer sku="УТ-00060245">
+        <name>Смеситель для кухни Frap оружейная сталь F4462-9</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477625770</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>24190</price>
       </offer>
       <offer sku="УТ-00060266">
         <name>Смеситель Frap под фильтр F4374-5 с гибким изливом хром, серый</name>

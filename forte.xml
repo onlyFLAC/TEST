@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 08:22">
+<fm_catalog date="2026-12-11 08:52">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -9235,17 +9235,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1195</price>
-      </offer>
-      <offer sku="00000021323">
-        <name>Валик "Поролон", в сборе, 100 мм, D – 48 мм, D ручки – 6 мм, крепление шплинтом// Сибртех</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4606800058102</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>880</price>
       </offer>
       <offer sku="00000021340">
         <name>Валик "Натуральный мех", в сборе, 150 мм, D – 48 мм, D ручки – 6 мм, крепление шплинтом// Сибртех</name>

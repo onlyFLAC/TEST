@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 13:46">
+<fm_catalog date="2026-12-11 14:16">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10395,18 +10395,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6999</price>
-      </offer>
-      <offer sku="00000025390">
-        <name>Доска гладильная Nika "ВАЛЕНСИЯ 1" НВ1/1 доброе утро</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075830592</barcode>
-          <barcode>4607075837393</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>29990</price>
       </offer>
       <offer sku="00000025436">
         <name>Сушилка напольная Nika СБ3/С серебристый</name>
@@ -21656,6 +21644,14 @@
         </pickup-options>
         <price>2860</price>
       </offer>
+      <offer sku="УТ-00055302">
+        <name>Струна триммерная круглого сечения STIHL 3 мм, 10 м 9302543M10</name>
+        <vendor>STIHL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2200</price>
+      </offer>
       <offer sku="УТ-00055311">
         <name>Масло моторное STIHL 1:50 5 л красное 07813198468лб5</name>
         <vendor>STIHL</vendor>
@@ -21894,6 +21890,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>56730</price>
+      </offer>
+      <offer sku="УТ-00055997">
+        <name>Соединительное звено 1,4* 1,1 (цена за 1 шт. не за комплект)</name>
+        <vendor>STIHL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>180</price>
       </offer>
       <offer sku="УТ-00056009">
         <name>Сушилка настенно-потолочная Nika СНП1,8 белый</name>

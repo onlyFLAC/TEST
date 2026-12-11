@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 13:17">
+<fm_catalog date="2026-12-11 13:46">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -15295,6 +15295,14 @@
         </pickup-options>
         <price>34200</price>
       </offer>
+      <offer sku="00000041656">
+        <name>Фрезер Фиолент МФ3-1100Э</name>
+        <vendor>Фиолент</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>44500</price>
+      </offer>
       <offer sku="00000041674">
         <name>Шуруповерт Фиолент ШВ3-6-РЭ ИДФР298313002</name>
         <vendor>Фиолент</vendor>
@@ -24111,6 +24119,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>28300</price>
+      </offer>
+      <offer sku="УТ-00063896">
+        <name>Запусковый комплект StarLine</name>
+        <vendor>Starline</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>21500</price>
       </offer>
       <offer sku="УТ-00063898">
         <name>Смазка для редукторов и гибкого вала STIHL 80 г 07811201117</name>

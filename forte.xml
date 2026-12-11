@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 06:56">
+<fm_catalog date="2026-12-11 07:53">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -18444,14 +18444,6 @@
         </pickup-options>
         <price>56005</price>
       </offer>
-      <offer sku="00000074432">
-        <name>Ключ динамометрический щелчкового типа 28-210Нм 1/2''(Тайвань),в пластиковом футляре</name>
-        <vendor>Rock FORCE</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19400</price>
-      </offer>
       <offer sku="00000074599">
         <name>Набор инструментов 96 пр</name>
         <vendor>WMC TOOLS</vendor>
@@ -26684,17 +26676,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2470</price>
-      </offer>
-      <offer sku="УТ-00091598">
-        <name>Клещи плотницкие BOSCH 200 мм 1600A02Z9W</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4053423255027</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5640</price>
       </offer>
       <offer sku="УТ-00091599">
         <name>Кусачки для арматуры BOSCH 225 мм 1600A02Z9X</name>

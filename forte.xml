@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 21:37">
+<fm_catalog date="2026-12-11 22:06">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21400,17 +21400,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>94245</price>
-      </offer>
-      <offer sku="УТ-00054438">
-        <name>Карандаш автоматический ЗУБР черный 149 мм АСК 06311-2</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373550386</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3121</price>
       </offer>
       <offer sku="УТ-00054589">
         <name>Сушилка настенно-потолочная Nika СНП1,6 белый</name>

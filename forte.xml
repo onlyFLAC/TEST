@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 20:39">
+<fm_catalog date="2026-12-11 21:08">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4680,17 +4680,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8380</price>
-      </offer>
-      <offer sku="00000002002">
-        <name>Прямые удлинённые ножницы по металлу KRAFTOOL Alligator 290 мм 2328-SL</name>
-        <vendor>KRAFTOOL</vendor>
-        <barcodes>
-          <barcode>4034229210526</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12590</price>
       </offer>
       <offer sku="00000002006">
         <name>Ножницы по металлу Kraftool правый рез 260 мм 2325-R</name>

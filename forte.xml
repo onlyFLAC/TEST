@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 09:21">
+<fm_catalog date="2026-12-11 09:51">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22780,17 +22780,6 @@
         </pickup-options>
         <price>13342</price>
       </offer>
-      <offer sku="УТ-00059824">
-        <name>Доска гладильная Nika "HAUSHALT SOPHY" SF/O orchid</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111508568</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>31200</price>
-      </offer>
       <offer sku="УТ-00059828">
         <name>Сушилка напольная Nika СБ3/Б белый</name>
         <vendor>Nika</vendor>
@@ -24543,17 +24532,6 @@
         </pickup-options>
         <price>21015</price>
       </offer>
-      <offer sku="УТ-00072375">
-        <name>Инструмент для обжима контактных гильз KNIPEX 97 72 180</name>
-        <vendor>KNIPEX</vendor>
-        <barcodes>
-          <barcode>4003773060185</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>32505</price>
-      </offer>
       <offer sku="УТ-00072393">
         <name>Инструмент для удаления изоляции KNIPEX 16 60 06 SB</name>
         <vendor>KNIPEX</vendor>
@@ -25218,14 +25196,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13790</price>
-      </offer>
-      <offer sku="УТ-00076443">
-        <name>Лопата снеговая STARTUL 410х460 мм стальной черенок ST9056-2</name>
-        <vendor>Startul</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5720</price>
       </offer>
       <offer sku="УТ-00076445">
         <name>Лопата снеговая пластм. 465х340мм со стальн.черенком STARTUL MASTER (ST9056-8)</name>

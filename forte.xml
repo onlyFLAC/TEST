@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 17:42">
+<fm_catalog date="2026-12-11 18:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10872,14 +10872,6 @@
         </pickup-options>
         <price>70500</price>
       </offer>
-      <offer sku="00000031867">
-        <name>Стремянка двухсторонняя KRAUSE DOPPLO 2х6 ступ. 120359</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>83800</price>
-      </offer>
       <offer sku="00000031878">
         <name>Лестница трехсекционная KRAUSE TRIBILO 3x12 ступ. 120953</name>
         <vendor>Krause</vendor>
@@ -18386,17 +18378,6 @@
         </pickup-options>
         <price>9136</price>
       </offer>
-      <offer sku="00000074195">
-        <name>Комплект детской мебели Nika КП2/БГ большие гонки</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4640076029138</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14900</price>
-      </offer>
       <offer sku="00000074239">
         <name>Подставка складная KRAUSE ROLLY 2х2 ступ. зеленая 130143</name>
         <vendor>Krause</vendor>
@@ -23945,17 +23926,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11720</price>
-      </offer>
-      <offer sku="УТ-00063824">
-        <name>Набор инструмента расширенный BOSCH 52 предмета 1600A02BY7</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952643373</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>73280</price>
       </offer>
       <offer sku="УТ-00063825">
         <name>Набор торцевых головок 1/4" BOSCH 34 предмета 1600A02BY1</name>

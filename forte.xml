@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-11 15:44">
+<fm_catalog date="2026-12-11 16:14">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11723,6 +11723,17 @@
         </pickup-options>
         <price>1590</price>
       </offer>
+      <offer sku="00000032661">
+        <name>Диск отрезной по металлу Bosch 355х2.8х25.4 мм 2608601238</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140777230</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2610</price>
+      </offer>
       <offer sku="00000032668">
         <name>Мойка высокого давления электрическая BOSCH GHP 5-65 W/EEU 0600910500</name>
         <vendor>BOSCH</vendor>
@@ -12987,6 +12998,17 @@
         </pickup-options>
         <price>4725</price>
       </offer>
+      <offer sku="00000034679">
+        <name>5 ЛОБЗИКОВЫХ ПИЛОК T 344 DP, HCS</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140264198</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4384</price>
+      </offer>
       <offer sku="00000034687">
         <name>Набор лобзиковых пилок BOSCH T101BF 5 шт. 2608634234</name>
         <vendor>BOSCH</vendor>
@@ -13273,6 +13295,17 @@
         </pickup-options>
         <price>12358</price>
       </offer>
+      <offer sku="00000035432">
+        <name>Набор пилок для сабельной пилы Bosch 300 мм 2 шт. S1411DF 2608654834</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140036139</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6390</price>
+      </offer>
       <offer sku="00000035442">
         <name>Набор сабельных пилок BOSCH S1122AF 5 шт. 2608656018</name>
         <vendor>BOSCH</vendor>
@@ -13525,6 +13558,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2242</price>
+      </offer>
+      <offer sku="00000035596">
+        <name>Бур по бетону BOSCH SDS+ 12х150/210 мм 2608833808</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>6949509223616</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2643</price>
       </offer>
       <offer sku="00000035597">
         <name>Бур по бетону BOSCH SDS+ 12х200/260 мм 2608833809</name>
@@ -23910,6 +23954,17 @@
         </pickup-options>
         <price>11720</price>
       </offer>
+      <offer sku="УТ-00063823">
+        <name>Рулетка измерительная BOSCH 8 м 27 мм 1600A01V3S</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952523606</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14070</price>
+      </offer>
       <offer sku="УТ-00063824">
         <name>Набор инструмента расширенный BOSCH 52 предмета 1600A02BY7</name>
         <vendor>BOSCH</vendor>
@@ -24063,6 +24118,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7030</price>
+      </offer>
+      <offer sku="УТ-00063841">
+        <name>Рулетка измерительная BOSCH 3 м 19 мм 1600A027PJ</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952614144</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4110</price>
       </offer>
       <offer sku="УТ-00063882">
         <name>Видеорегистратор Neoline Flash 2K Wi-Fi</name>
@@ -24682,14 +24748,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>18580</price>
-      </offer>
-      <offer sku="УТ-00072582">
-        <name>Клещи сантехнические KNIPEX 88 01 250</name>
-        <vendor>KNIPEX</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19400</price>
       </offer>
       <offer sku="УТ-00072585">
         <name>Пинцет для прецизионных работ KNIPEX 92 28 71 ESD</name>
@@ -26225,14 +26283,6 @@
         </pickup-options>
         <price>4510</price>
       </offer>
-      <offer sku="УТ-00091525">
-        <name>Отвертка BOSCH SL5.5 x 100 мм 1600A01TG0</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4730</price>
-      </offer>
       <offer sku="УТ-00091526">
         <name>Отвертка BOSCH SL6.5 1600A01TG1</name>
         <vendor>BOSCH</vendor>
@@ -26248,14 +26298,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4580</price>
-      </offer>
-      <offer sku="УТ-00091528">
-        <name>Отвертка крестовая BOSCH PH2x125 1600A01TG3</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5130</price>
       </offer>
       <offer sku="УТ-00091529">
         <name>Набор шестигранников BOSCH 9 шт 1600A01TH5</name>
@@ -26280,14 +26322,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8800</price>
-      </offer>
-      <offer sku="УТ-00091534">
-        <name>Отвертка PZ2x124 BOSCH PZ2x124 1600A01V08</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4330</price>
       </offer>
       <offer sku="УТ-00091535">
         <name>Набор отверток BOSCH 6 шт. 1600A01V09</name>

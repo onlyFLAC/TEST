@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 22:35">
+<fm_catalog date="2026-12-12 23:04">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22852,17 +22852,6 @@
         </pickup-options>
         <price>33100</price>
       </offer>
-      <offer sku="УТ-00060212">
-        <name>Душ гигиенический Frap встраиваемый сатин F72801</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477625817</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>29970</price>
-      </offer>
       <offer sku="УТ-00060227">
         <name>Клапан донный Frap 32 мм черный F62-7</name>
         <vendor>Frap</vendor>
@@ -23839,14 +23828,6 @@
       </offer>
       <offer sku="УТ-00063887">
         <name>Интерфейсный модуль StarLine GPS/ГЛОНАСС Мастер</name>
-        <vendor>Starline</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28300</price>
-      </offer>
-      <offer sku="УТ-00063888">
-        <name>Интерфейсный модуль StarLine GPS/ГЛОНАСС Мастер 6</name>
         <vendor>Starline</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -27232,14 +27213,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8000</price>
-      </offer>
-      <offer sku="УТ-00103728">
-        <name>ACFD60 - Комплект для ДТ на пластине, 220В (электронасос, мех. счетчик, авт. пист.), 60 л/мин</name>
-        <vendor>Petropump</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>129034</price>
       </offer>
       <offer sku="УТ-00103729">
         <name>Мобильный комплект для смазки 50:1 с тележкой, для бочек 15–20 кг</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 13:46">
+<fm_catalog date="2026-12-12 14:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7496,17 +7496,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4860</price>
-      </offer>
-      <offer sku="00000011619">
-        <name>Ящик для инструмента ЗУБР НЕВА-17 38323-17</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373294594</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6098</price>
       </offer>
       <offer sku="00000011690">
         <name>Молоток слесарный Matrix 1 кг 10360</name>

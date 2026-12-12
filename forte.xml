@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 12:18">
+<fm_catalog date="2026-12-12 12:47">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -6272,17 +6272,6 @@
         </pickup-options>
         <price>2080</price>
       </offer>
-      <offer sku="00000008027">
-        <name>Мешок-пылесборник тканевый для пылесоса ЗУБР многоразовый 30 л МТ-30-М3</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373251559</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2890</price>
-      </offer>
       <offer sku="00000008084">
         <name>Миксер ЗУБР МР-1600-2 строительный, 2-скоростной, 1600 Вт, 26.7 Нм, 0-390 / 0-550 об/мин, М14 патрон, перемешивание "вверх/вниз"</name>
         <vendor>ЗУБР</vendor>
@@ -10103,17 +10092,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>28900</price>
-      </offer>
-      <offer sku="00000024831">
-        <name>Шлифмашина эксцентриковая ALTECO EX 0910 (EX 480-125 E) 27462</name>
-        <vendor>ALTECO</vendor>
-        <barcodes>
-          <barcode>4870216453442</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19580</price>
       </offer>
       <offer sku="00000024889">
         <name>Перфоратор электрический ALTECO RH 0215 Promo 27501</name>

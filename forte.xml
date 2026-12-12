@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 18:11">
+<fm_catalog date="2026-12-12 18:40">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -18847,17 +18847,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4990</price>
-      </offer>
-      <offer sku="УТ-00000907">
-        <name>Аккумулятор пусковой многофункциональный PATRIOT MAGNUM 8 650201608</name>
-        <vendor>Patriot</vendor>
-        <barcodes>
-          <barcode>4610032711919</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>26490</price>
       </offer>
       <offer sku="УТ-00000922">
         <name>Дрель-шуруповерт аккумуляторная PATRIOT BR 140Li 180301520 (2 АКБ)</name>

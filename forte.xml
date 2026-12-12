@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 16:42">
+<fm_catalog date="2026-12-12 17:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -25366,17 +25366,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>214990</price>
-      </offer>
-      <offer sku="УТ-00087699">
-        <name>Смеситель под фильтр с гибким изливом Frap оружейная сталь F4374-59</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477626623</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>42740</price>
       </offer>
       <offer sku="УТ-00087775">
         <name>Лента для рулетки Husqvarna 15 м 505 69 73-01</name>

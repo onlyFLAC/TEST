@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 17:12">
+<fm_catalog date="2026-12-12 17:42">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7164,17 +7164,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2660</price>
-      </offer>
-      <offer sku="00000010170">
-        <name>Сетка армировочная стеклотканевая, малярная, яч. 2х2 мм, 25см х 10м, ЗУБР</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373048951</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1190</price>
       </offer>
       <offer sku="00000010215">
         <name>СИБИН 6 кг кувалда с деревянной удлинённой рукояткой</name>

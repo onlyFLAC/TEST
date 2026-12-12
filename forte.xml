@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 11:49">
+<fm_catalog date="2026-12-12 12:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1287,17 +1287,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>10183</price>
-      </offer>
-      <offer sku="УТ-00012121">
-        <name>Удлинитель У04К 2Р+РЕ/3 16А/250 IEK wyp10-16-04-03-zk-n</name>
-        <vendor>IEK</vendor>
-        <barcodes>
-          <barcode>4606056358537</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3090</price>
       </offer>
       <offer sku="УТ-00012181">
         <name>Прокладка уплотнительная BOSCH 2609006628</name>
@@ -19986,7 +19975,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>17950</price>
+        <price>21000</price>
       </offer>
       <offer sku="УТ-00040684">
         <name>Стремянка Nika 7 ступ. СМ7 оранжевый</name>

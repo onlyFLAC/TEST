@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 09:51">
+<fm_catalog date="2026-12-12 10:20">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23973,17 +23973,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7030</price>
-      </offer>
-      <offer sku="УТ-00063841">
-        <name>Рулетка измерительная BOSCH 3 м 19 мм 1600A027PJ</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952614144</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4110</price>
       </offer>
       <offer sku="УТ-00063882">
         <name>Видеорегистратор Neoline Flash 2K Wi-Fi</name>

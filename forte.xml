@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 07:24">
+<fm_catalog date="2026-12-12 07:54">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21302,17 +21302,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>32900</price>
-      </offer>
-      <offer sku="УТ-00053255">
-        <name>Дрель-шуруповерт аккумуляторная ALTECO CD 12-23 X2 78072</name>
-        <vendor>ALTECO</vendor>
-        <barcodes>
-          <barcode>4870244616154</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15290</price>
       </offer>
       <offer sku="УТ-00053261">
         <name>Шлифмашина угловая (болгарка) ALTECO AG 800-125 80138</name>

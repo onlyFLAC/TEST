@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-12 15:14">
+<fm_catalog date="2026-12-12 15:44">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1968,14 +1968,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2150</price>
-      </offer>
-      <offer sku="УТ-00015961">
-        <name>STAYER 60 мм, 5 доп. лезвий, Компактный скребок (0851-H6)</name>
-        <vendor>STAYER</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1280</price>
       </offer>
       <offer sku="УТ-00015967">
         <name>STAYER STRONG 60 л, Прямоугольный строительный таз, MASTER (06099-60)</name>

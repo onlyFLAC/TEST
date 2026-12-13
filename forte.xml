@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-13 09:50">
+<fm_catalog date="2026-12-13 10:20">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -3984,17 +3984,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>722</price>
-      </offer>
-      <offer sku="УТ-00026173">
-        <name>Набор клеевых стержней EDGE by PATRIOT 7х100 мм желтые 10 шт. 816001005</name>
-        <vendor>Patriot</vendor>
-        <barcodes>
-          <barcode>4610030812694</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>590</price>
       </offer>
       <offer sku="УТ-00026185">
         <name>Щетка тарельчатая EDGE by PATRIOT М14 115 мм 813010009</name>

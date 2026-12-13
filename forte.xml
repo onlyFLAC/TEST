@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-13 13:16">
+<fm_catalog date="2026-12-13 13:45">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -26730,14 +26730,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9540</price>
-      </offer>
-      <offer sku="УТ-00093731">
-        <name>KRAFTOOL Grand 200, d 11 - 12 мм, 25 г/мин, электрический термоклеевой пистолет (06839)</name>
-        <vendor>KRAFTOOL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14900</price>
       </offer>
       <offer sku="УТ-00094058">
         <name>Коврик для ванной комнаты ЕВРОГАРАНТ 70x45 см, синий</name>

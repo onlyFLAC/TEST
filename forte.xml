@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-13 15:13">
+<fm_catalog date="2026-12-13 15:42">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -15850,17 +15850,6 @@
         </pickup-options>
         <price>13600</price>
       </offer>
-      <offer sku="00000058908">
-        <name>Пила сабельная аккумуляторная ЗУБР СПЛ-125 без АКБ</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373395512</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>17190</price>
-      </offer>
       <offer sku="00000058925">
         <name>Набор тряпочных фильтр-мешков для пылесоса STIHL SE122/122E 5 шт. 49015009007</name>
         <vendor>STIHL</vendor>
@@ -25432,14 +25421,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>52632</price>
-      </offer>
-      <offer sku="УТ-00089536">
-        <name>Лестница двухсекционная PROFSET 2х11 ступеней DLE211</name>
-        <vendor>PROFSET</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>55170</price>
       </offer>
       <offer sku="УТ-00089537">
         <name>Стремянка односторонняя усиленная PROFSET 1х3 ступеней DLH303</name>

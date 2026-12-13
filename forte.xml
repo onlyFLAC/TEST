@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-13 13:45">
+<fm_catalog date="2026-12-13 14:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12732,17 +12732,6 @@
         <vendor>BOSCH</vendor>
         <barcodes>
           <barcode>3165140006804</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2690</price>
-      </offer>
-      <offer sku="00000034629">
-        <name>Набор пилок для лобзика BOSCH T244D 5 шт. 2608630058</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140006859</barcode>
         </barcodes>
         <pickup-options>
           <pickup-option id="PP1"/>

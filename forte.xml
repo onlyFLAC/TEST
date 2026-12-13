@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-13 10:49">
+<fm_catalog date="2026-12-13 11:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2129,14 +2129,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1864</price>
-      </offer>
-      <offer sku="УТ-00020396">
-        <name>Воздушный фильтр</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8320</price>
       </offer>
       <offer sku="УТ-00020404">
         <name>Диск пильный Bosch Cordless Standard for Wood 136x20x1.5/1.0x24T</name>
@@ -23819,17 +23811,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21500</price>
-      </offer>
-      <offer sku="УТ-00063898">
-        <name>Смазка для редукторов и гибкого вала STIHL 80 г 07811201117</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711017835</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3100</price>
       </offer>
       <offer sku="УТ-00064098">
         <name>Электроды сварочные ARCUS AHO-21 СТАНДАРТ 3 мм 2.5 кг 00000000336</name>

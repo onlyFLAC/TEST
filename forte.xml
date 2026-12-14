@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 16:08">
+<fm_catalog date="2026-12-14 16:38">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10691,14 +10691,6 @@
         </pickup-options>
         <price>27000</price>
       </offer>
-      <offer sku="00000031839">
-        <name>Стремянка односторонняя KRAUSE CORDA 8 ступ. 767</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>70500</price>
-      </offer>
       <offer sku="00000031878">
         <name>Лестница трехсекционная KRAUSE TRIBILO 3x12 ступ. 120953</name>
         <vendor>Krause</vendor>
@@ -14969,6 +14961,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>373800</price>
+      </offer>
+      <offer sku="00000041444">
+        <name>Моторное масло ( 5л. ) Stihl 1:50 HP ULTRA</name>
+        <vendor>STIHL</vendor>
+        <barcodes>
+          <barcode>795711411237</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>78800</price>
       </offer>
       <offer sku="00000041493">
         <name>Перфоратор электрический Фиолент П7-1500-Э ИДФР298417006</name>
@@ -20746,6 +20749,17 @@
         </pickup-options>
         <price>19990</price>
       </offer>
+      <offer sku="УТ-00048837">
+        <name>Нож 63407020100</name>
+        <vendor>STIHL</vendor>
+        <barcodes>
+          <barcode>795711345983</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14520</price>
+      </offer>
       <offer sku="УТ-00048896">
         <name>K33 ver. A дизель - 3-х разрядный механический счетчик дизельного топлива, 20-120 л/мин</name>
         <vendor>PIUSI</vendor>
@@ -20848,6 +20862,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>60600</price>
+      </offer>
+      <offer sku="УТ-00049815">
+        <name>Коленчатый вал 42290300400</name>
+        <vendor>STIHL</vendor>
+        <barcodes>
+          <barcode>795711572563</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14700</price>
+      </offer>
+      <offer sku="УТ-00050450">
+        <name>Муфта Stihl 41481602000</name>
+        <vendor>STIHL</vendor>
+        <barcodes>
+          <barcode>795711556310</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13000</price>
       </offer>
       <offer sku="УТ-00051229">
         <name>Дрель-шуруповерт аккумуляторная DeWALT DCD800E2T</name>
@@ -21971,6 +22007,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>151000</price>
+      </offer>
+      <offer sku="УТ-00058555">
+        <name>Корпус муфты 41481600610</name>
+        <vendor>STIHL</vendor>
+        <barcodes>
+          <barcode>886661557837</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>26880</price>
       </offer>
       <offer sku="УТ-00058648">
         <name>Канистра Total Tools "Military" 20 л KH005-20</name>
@@ -26925,6 +26972,22 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>5500</price>
+      </offer>
+      <offer sku="УТ-00098224">
+        <name>Съемник шруса механический. P-9T0505 P-9T0505</name>
+        <vendor>PATRON</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6400</price>
+      </offer>
+      <offer sku="УТ-00098515">
+        <name>Головка ударная глубокая 36мм 1/2" (12гр.) RF-4488536 RF-4488536</name>
+        <vendor>Rock FORCE</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5000</price>
       </offer>
       <offer sku="УТ-00098555">
         <name>Домкрат бутылочный гидравлический 5,5т RF-T90604DX RF-T90604DX</name>

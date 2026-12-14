@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 13:42">
+<fm_catalog date="2026-12-14 14:11">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23076,6 +23076,17 @@
         </pickup-options>
         <price>6626</price>
       </offer>
+      <offer sku="УТ-00060804">
+        <name>Компрессор безмасляный ECO AE-50-OF1</name>
+        <vendor>ECO</vendor>
+        <barcodes>
+          <barcode>8213112891554</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>127880</price>
+      </offer>
       <offer sku="УТ-00060869">
         <name>Набор пневмоинструмента ECO SGK-5 (5 предметов,верх. бак)</name>
         <vendor>ECO</vendor>
@@ -23105,6 +23116,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11670</price>
+      </offer>
+      <offer sku="УТ-00061154">
+        <name>Шланг армированный ф 8/14 мм с быстросъемн. соед. ECO (длина 10 м)</name>
+        <vendor>ECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12790</price>
       </offer>
       <offer sku="УТ-00061185">
         <name>Сушилка напольная двухсекционная Nika СБ8П/С серебряный</name>
@@ -24112,6 +24131,14 @@
         </pickup-options>
         <price>19790</price>
       </offer>
+      <offer sku="УТ-00068661">
+        <name>Мусат Functional Form Fiskars</name>
+        <vendor>FISKARS</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17790</price>
+      </offer>
       <offer sku="УТ-00069675">
         <name>Машина подметальная WORTEX HPS 6518 механическая 1334415</name>
         <vendor>Wortex</vendor>
@@ -24827,6 +24854,14 @@
         </pickup-options>
         <price>84300</price>
       </offer>
+      <offer sku="УТ-00076084">
+        <name>Домкрат механический (ромб) 2т 105-420мм STARTUL AUTO (ST8021-02)</name>
+        <vendor>Startul</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13790</price>
+      </offer>
       <offer sku="УТ-00076263">
         <name>Комплект сварочный для MMA (до 200А, 3 + 3 м) SOLARIS</name>
         <vendor>SOLARIS</vendor>
@@ -24838,6 +24873,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13790</price>
+      </offer>
+      <offer sku="УТ-00076435">
+        <name>Лопата снеговая 350х570 тротуарная (алюм. с дер.черенком) STARTUL (ST9069-2)</name>
+        <vendor>Startul</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13590</price>
       </offer>
       <offer sku="УТ-00076445">
         <name>Лопата снеговая пластм. 465х340мм со стальн.черенком STARTUL MASTER (ST9056-8)</name>

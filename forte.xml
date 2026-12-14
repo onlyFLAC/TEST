@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 13:12">
+<fm_catalog date="2026-12-14 13:42">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10019,17 +10019,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>26990</price>
-      </offer>
-      <offer sku="00000024898">
-        <name>Перфоратор электрический ALTECO SDS-Plus RH 850-26 Standard 12755</name>
-        <vendor>ALTECO</vendor>
-        <barcodes>
-          <barcode>4870216450427</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>29500</price>
       </offer>
       <offer sku="00000024981">
         <name>Краскопульт электрический ALTECO SG 2203 27633</name>

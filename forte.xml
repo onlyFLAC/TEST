@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 12:14">
+<fm_catalog date="2026-12-14 12:43">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1594,17 +1594,6 @@
         </pickup-options>
         <price>2173</price>
       </offer>
-      <offer sku="УТ-00013814">
-        <name>GRINDA объем 5 л, пластиковый, рукомойник (428494-5) 428494-5_z01</name>
-        <vendor>Grinda</vendor>
-        <barcodes>
-          <barcode>4893925600662</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2246</price>
-      </offer>
       <offer sku="УТ-00013854">
         <name>RACO Original, из ударопрочного пластика, штуцерный переходник (4250-55210T) 4250-55210T</name>
         <vendor>RACO</vendor>
@@ -1615,17 +1604,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>822</price>
-      </offer>
-      <offer sku="УТ-00013892">
-        <name>Лейка для комнатных растений Grinda 2 л 40320-02_z02</name>
-        <vendor>Grinda</vendor>
-        <barcodes>
-          <barcode>4893925600075</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1690</price>
       </offer>
       <offer sku="УТ-00014013">
         <name>ЗУБР Оптимальный рез 190 x 30/20мм 40Т, диск пильный по дереву 36912-190-30-40_z01</name>
@@ -1982,14 +1960,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>839</price>
-      </offer>
-      <offer sku="УТ-00015777">
-        <name>STAYER 350 мм, Столярный угольник (3431-35)</name>
-        <vendor>STAYER</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3605</price>
       </offer>
       <offer sku="УТ-00015851">
         <name>Бур по бетону ЗУБР SDS+ 12х310 мм 29314-310-12_z02</name>
@@ -2769,17 +2739,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2980</price>
-      </offer>
-      <offer sku="УТ-00025013">
-        <name>Штангенциркуль пластиковый Сибртех 150 мм 31621</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4044996222646</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1240</price>
       </offer>
       <offer sku="УТ-00025069">
         <name>Удлинитель шнека мотобура EXT-1000, длина 1000мм,соединение 20мм// Denzel</name>
@@ -4917,17 +4876,6 @@
         </pickup-options>
         <price>5990</price>
       </offer>
-      <offer sku="00000003050">
-        <name>Горелка газовая STAYER MaxTerm 1300°С MG100 55584</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229211332</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2900</price>
-      </offer>
       <offer sku="00000003103">
         <name>STAYER PROFESSIONAL 25 мм лезвия сегментированные, 5 шт</name>
         <vendor>STAYER</vendor>
@@ -5111,17 +5059,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1490</price>
-      </offer>
-      <offer sku="00000004157">
-        <name>Водосгон ЗУБР "Мастер", 160мм</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373132209</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1290</price>
       </offer>
       <offer sku="00000004252">
         <name>Герметик силиконовый ЗУБР "ЭКСПЕРТ" белый универсальный 280 мл 41233-0</name>
@@ -5364,17 +5301,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>142810</price>
-      </offer>
-      <offer sku="00000004761">
-        <name>ЗУБР "Профессионал". Щетка чашечная для УШМ, витая латунированная стальная проволока 0,3мм, 100ммхМ14</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373240317</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4823</price>
       </offer>
       <offer sku="00000004802">
         <name>Кувалда ЗУБР 1.5 кг 2010-15_z01</name>
@@ -6315,14 +6241,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>68370</price>
-      </offer>
-      <offer sku="00000008142">
-        <name>МК-У 400 г молоток каменщика с фиберглассовой рукояткой, ЗУБР</name>
-        <vendor>ЗУБР</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4540</price>
       </offer>
       <offer sku="00000008166">
         <name>Монтировка, 200 мм, лопатка 6 мм, кованая, ЗУБР</name>
@@ -8434,17 +8352,6 @@
         </pickup-options>
         <price>2173</price>
       </offer>
-      <offer sku="00000016790">
-        <name>Лопата снеговая Сибртех 360х405х1550 мм 61574</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4606800043740</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6790</price>
-      </offer>
       <offer sku="00000016826">
         <name>Лопата для уборки снега пластиковая LUXE, 540х375х1520 мм, стальной черенок// Palisad</name>
         <vendor>Palisad</vendor>
@@ -9166,17 +9073,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3290</price>
-      </offer>
-      <offer sku="00000021155">
-        <name>Лезвия, 19 мм, трапециевидные, пластиковый пенал, 12 шт.// Gross</name>
-        <vendor>Gross</vendor>
-        <barcodes>
-          <barcode>4044996062136</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3131</price>
       </offer>
       <offer sku="00000021210">
         <name>Нож канцелярский Matrix 18 мм 78933</name>
@@ -18205,17 +18101,6 @@
         </pickup-options>
         <price>452050</price>
       </offer>
-      <offer sku="00000074006">
-        <name>Горелка газовая ЗУБР ГП-500 55552</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373432361</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7410</price>
-      </offer>
       <offer sku="00000074020">
         <name>Поливочный шланг GRINDA PROLine EXPERT 5 3/4" 50 м 30 атм пятислойный плетёное армирование</name>
         <vendor>Grinda</vendor>
@@ -18826,17 +18711,6 @@
         </pickup-options>
         <price>4820</price>
       </offer>
-      <offer sku="УТ-00000489">
-        <name>Горелка газовая ЗУБР ГРМ-200 55556</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373432378</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5930</price>
-      </offer>
       <offer sku="УТ-00000490">
         <name>ЗУБР УД-3, HEX 32 - круг 30мм, удлинитель, набор 2 шт</name>
         <vendor>ЗУБР</vendor>
@@ -19320,17 +19194,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2210</price>
-      </offer>
-      <offer sku="УТ-00001483">
-        <name>ЗУБР ПРОФЕССИОНАЛ БУРАН SDS-Plus Набор зубил 250 мм, 4 шт</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373044977</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8900</price>
       </offer>
       <offer sku="УТ-00001522">
         <name>Лопата снеговая ЗУБР "АНГАРА" 52 см 39980</name>
@@ -21894,6 +21757,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9090</price>
+      </offer>
+      <offer sku="УТ-00056405">
+        <name>ЗУБР БИНОМ, синяя, ударопрочный корпус, укороченный козырёк 55 мм, размер от 54 до 59 см, защитная каскетка, Профессионал (11095)</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13310</price>
       </offer>
       <offer sku="УТ-00056463">
         <name>Лопата снеговая ЗУБР "УРАЛ" 400 мм 39927</name>
@@ -26831,17 +26702,6 @@
         </pickup-options>
         <price>91590</price>
       </offer>
-      <offer sku="УТ-00093243">
-        <name>KRAFTOOL Kayman, просекатель для монтажа металлических профилей (31352)</name>
-        <vendor>KRAFTOOL</vendor>
-        <barcodes>
-          <barcode>4034229236915</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>29810</price>
-      </offer>
       <offer sku="УТ-00093321">
         <name>KRAFTOOL AC-80, глубина зажима 70 мм, мощная алюминиевая угловая струбцина (32202)</name>
         <vendor>KRAFTOOL</vendor>
@@ -27473,6 +27333,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37600</price>
+      </offer>
+      <offer sku="УТ-00104313">
+        <name>Шлифмашина угловая (болгарка) сетевая MYTOL 125 мм MT13747-125</name>
+        <vendor>MYTOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11000</price>
       </offer>
       <offer sku="УТ-00104317">
         <name>Лобзик сетевой MYTOL MT15352-65</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 12:43">
+<fm_catalog date="2026-12-14 13:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5997,17 +5997,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2280</price>
-      </offer>
-      <offer sku="00000007331">
-        <name>Краскопульт электрический ЗУБР КПЭ-350</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373210655</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21220</price>
       </offer>
       <offer sku="00000007360">
         <name>Крепление GRINDA для подвязки растений, регулируемое, тип - пластиковый хомут с фиксатором, 125мм, 50шт</name>

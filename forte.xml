@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 09:47">
+<fm_catalog date="2026-12-14 10:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -872,6 +872,14 @@
         </pickup-options>
         <price>84540</price>
       </offer>
+      <offer sku="УТ-00006788">
+        <name>Аккумулятор для электроинструментов Bosch GBA 12V 2 Ач 0602494020</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13880</price>
+      </offer>
       <offer sku="УТ-00006801">
         <name>Экран подпружиненный PROscreen EWS3120</name>
         <vendor>PROscreen</vendor>
@@ -983,6 +991,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4643</price>
+      </offer>
+      <offer sku="УТ-00008235">
+        <name>Ножовка для быстрого реза сырой древесины ЗУБР "ПОХОДНАЯ 7" 270 мм 15166-35</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373390883</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3853</price>
       </offer>
       <offer sku="УТ-00008693">
         <name>Колонки Microlab B55(13) черный 17322</name>
@@ -1276,6 +1295,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>10183</price>
+      </offer>
+      <offer sku="УТ-00012121">
+        <name>Удлинитель У04К 2Р+РЕ/3 16А/250 IEK wyp10-16-04-03-zk-n</name>
+        <vendor>IEK</vendor>
+        <barcodes>
+          <barcode>4606056358537</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3090</price>
       </offer>
       <offer sku="УТ-00012181">
         <name>Прокладка уплотнительная BOSCH 2609006628</name>
@@ -2110,6 +2140,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1864</price>
+      </offer>
+      <offer sku="УТ-00020396">
+        <name>Воздушный фильтр</name>
+        <vendor>STIHL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8320</price>
       </offer>
       <offer sku="УТ-00020404">
         <name>Диск пильный Bosch Cordless Standard for Wood 136x20x1.5/1.0x24T</name>
@@ -8995,6 +9033,17 @@
         </pickup-options>
         <price>1388</price>
       </offer>
+      <offer sku="00000021095">
+        <name>Ножницы по металлу, 250 мм, правые, обрезиненные рукоятки// Matrix</name>
+        <vendor>Matrix</vendor>
+        <barcodes>
+          <barcode>4044996025438</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3290</price>
+      </offer>
       <offer sku="00000021210">
         <name>Нож канцелярский Matrix 18 мм 78933</name>
         <vendor>Matrix</vendor>
@@ -13899,6 +13948,17 @@
         </pickup-options>
         <price>2890</price>
       </offer>
+      <offer sku="00000036734">
+        <name>Сверло CYL-9 Ceramic 10х90мм</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140599269</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3213</price>
+      </offer>
       <offer sku="00000036781">
         <name>Тарелка опорная с гайкой Bosch 125 мм 1608601033</name>
         <vendor>BOSCH</vendor>
@@ -17311,6 +17371,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>34100</price>
+      </offer>
+      <offer sku="00000070600">
+        <name>Краска аэрозольная NOVA серебро 450 мл Nova36</name>
+        <vendor>NOVA</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>950</price>
       </offer>
       <offer sku="00000070642">
         <name>Цепь STIHL 76 зв. 0.325 1.5 мм 25RM RAPIDMICRO COMFORT 36850000076</name>
@@ -21665,14 +21733,6 @@
         </pickup-options>
         <price>12467</price>
       </offer>
-      <offer sku="УТ-00056480">
-        <name>ЗУБР ТАЙГА, 650 мм, пластиковый ковш, с алюминиевой планкой, снеговой движок (скрепер), Профессионал (39934)</name>
-        <vendor>ЗУБР</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10927</price>
-      </offer>
       <offer sku="УТ-00056482">
         <name>Лопата снеговая Grinda FIBER-400 39941</name>
         <vendor>Grinda</vendor>
@@ -25926,6 +25986,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9550</price>
+      </offer>
+      <offer sku="УТ-00091562">
+        <name>Отвертка с трещоткой BOSCH 1600A027PP</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952614199</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8540</price>
       </offer>
       <offer sku="УТ-00091565">
         <name>Набор TORX-отверток BOSCH 5 предметов 1600A02BX6</name>

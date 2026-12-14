@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 09:18">
+<fm_catalog date="2026-12-14 09:47">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2153,7 +2153,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>85300</price>
+        <price>84990</price>
       </offer>
       <offer sku="УТ-00021970">
         <name>Генератор бензиновый Husqvarna G3200P 967 66 51-02</name>
@@ -2692,7 +2692,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>2990</price>
+        <price>2980</price>
       </offer>
       <offer sku="УТ-00025069">
         <name>Удлинитель шнека мотобура EXT-1000, длина 1000мм,соединение 20мм// Denzel</name>
@@ -7408,7 +7408,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6918</price>
+        <price>6906</price>
       </offer>
       <offer sku="00000011814">
         <name>Киянка резиновая, 680 г, черная резина, фибергласовая рукоятка// Matrix</name>
@@ -7551,7 +7551,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>2049</price>
+        <price>2038</price>
       </offer>
       <offer sku="00000012803">
         <name>Набор ключей трубчатых торцевых 9 пр// Matrix</name>
@@ -7595,7 +7595,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4848</price>
+        <price>4837</price>
       </offer>
       <offer sku="00000013155">
         <name>Ключ комбинированный трещоточный, 8мм, CrV, шарнирный, зерк.хром// Matrix</name>
@@ -7871,7 +7871,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7970</price>
+        <price>7490</price>
       </offer>
       <offer sku="00000014886">
         <name>Ножовка по дереву,450 мм,7-8 TPI,зуб-3D,каленый зуб,тефл.покр.полотна,2-х комп..рук-ка// Matrix</name>
@@ -7893,7 +7893,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1709</price>
+        <price>1576</price>
       </offer>
       <offer sku="00000015063">
         <name>Лом-гвоздодер, двутавровый профиль, 600х30х17 мм// Gross</name>
@@ -8025,7 +8025,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7389</price>
+        <price>7378</price>
       </offer>
       <offer sku="00000015921">
         <name>Набор металлических хомутов Сибртех 50-70 мм 50 шт. 47563</name>
@@ -8036,7 +8036,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4616</price>
+        <price>4605</price>
       </offer>
       <offer sku="00000015949">
         <name>Набор стальных хомутов Сибртех 120-140 мм 25 шт. 47591</name>
@@ -8091,7 +8091,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4709</price>
+        <price>4641</price>
       </offer>
       <offer sku="00000016200">
         <name>Набор саморезов, винтов, гаек, шайб Сибртех 347 шт. 47609</name>
@@ -8102,7 +8102,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3772</price>
+        <price>3210</price>
       </offer>
       <offer sku="00000016208">
         <name>Набор винтов, гаек, шайб, 420 предм.// Сибртех</name>
@@ -8113,7 +8113,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4137</price>
+        <price>4126</price>
       </offer>
       <offer sku="00000016383">
         <name>Домкрат гидравлический подкатной, поворотная рукоятка, 2т LOW PROFILE, 100-350 мм// Stels</name>
@@ -8494,7 +8494,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>6050</price>
+        <price>6035</price>
       </offer>
       <offer sku="00000017672">
         <name>Бак для воды оцинкованный с крышкой (крышка с ручкой) 32л, без крана// Россия</name>
@@ -8971,7 +8971,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4266</price>
+        <price>4255</price>
       </offer>
       <offer sku="00000020911">
         <name>Набор метчиков и плашек Sparta М3-М12 20 шт. 773105</name>
@@ -8982,7 +8982,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>9202</price>
+        <price>9191</price>
       </offer>
       <offer sku="00000020955">
         <name>Набор полотен для ножовки Сибртех 300 мм 12 шт. 77764</name>
@@ -9026,7 +9026,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3476</price>
+        <price>3465</price>
       </offer>
       <offer sku="00000021317">
         <name>Валик с ручкой Сибртех 200 мм 80134</name>
@@ -9081,7 +9081,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>1740</price>
+        <price>1663</price>
       </offer>
       <offer sku="00000021616">
         <name>Кювета пластмассовая для валиков, 350х330 мм// Sparta</name>
@@ -9094,17 +9094,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>790</price>
-      </offer>
-      <offer sku="00000021618">
-        <name>Кювета пластмассовая для валиков, 120х260 мм, Россия// Сибртех</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4606800031983</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>420</price>
       </offer>
       <offer sku="00000021627">
         <name>Таз круглый строительный Сибртех 90 л 81442</name>
@@ -9126,7 +9115,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3990</price>
+        <price>3975</price>
       </offer>
       <offer sku="00000021631">
         <name>Таз круглый строительный, 40 л Россия// Sparta</name>
@@ -9171,7 +9160,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>3190</price>
+        <price>3175</price>
       </offer>
       <offer sku="00000021648">
         <name>Таз строительный прямоугольный Sparta 60 л 814525</name>
@@ -9430,7 +9419,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>8948</price>
+        <price>8937</price>
       </offer>
       <offer sku="00000022756">
         <name>Ящик для инструмента STELS 23" 90706</name>
@@ -9474,7 +9463,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>4350</price>
+        <price>4339</price>
       </offer>
       <offer sku="00000022868">
         <name>Пакеты для мусора 120л х 10шт пвд, короткий ролик, тип дна "Звезда",Россия// Сибртех</name>
@@ -10322,6 +10311,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13490</price>
+      </offer>
+      <offer sku="00000027293">
+        <name>Пила торцовочная ЗУБР ЗПТК-210-1500</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373119477</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>81710</price>
       </offer>
       <offer sku="00000027294">
         <name>Гравер электрический ЗУБР КН41 ЗГ-160 КН41</name>
@@ -15466,6 +15466,14 @@
         </pickup-options>
         <price>62000</price>
       </offer>
+      <offer sku="00000054069">
+        <name>Машина шлифовальная эксцентриковая Вихрь ЭШМ-125/5Э</name>
+        <vendor>Вихрь</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>26990</price>
+      </offer>
       <offer sku="00000054104">
         <name>Масло моторное 5W-30 синтетическое для четырёхтактных двигателей, для техники Huter, 1л.</name>
         <vendor>Huter</vendor>
@@ -16237,6 +16245,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8000</price>
+      </offer>
+      <offer sku="00000059393">
+        <name>Дрель-шуруповерт аккумуляторная ЗУБР ДШЛ-185-22</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373395406</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>42086</price>
       </offer>
       <offer sku="00000061125">
         <name>Сушилка на радиатор Nika СБ6-65П/С серый</name>
@@ -17292,14 +17311,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>34100</price>
-      </offer>
-      <offer sku="00000070600">
-        <name>Краска аэрозольная NOVA серебро 450 мл Nova36</name>
-        <vendor>NOVA</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>950</price>
       </offer>
       <offer sku="00000070642">
         <name>Цепь STIHL 76 зв. 0.325 1.5 мм 25RM RAPIDMICRO COMFORT 36850000076</name>
@@ -19172,7 +19183,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>7744</price>
+        <price>7733</price>
       </offer>
       <offer sku="УТ-00001721">
         <name>Лом-гвоздодер усиленный, 1200х29х15 мм// Matrix</name>
@@ -20086,6 +20097,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>52670</price>
+      </offer>
+      <offer sku="УТ-00045416">
+        <name>Magnetta, GW220, Сварочный генератор бензиновый 5 кВт</name>
+        <vendor>Magnetta</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>224110</price>
       </offer>
       <offer sku="УТ-00045515">
         <name>Эмаль ПФ-115 вишнева 2,6кг Оптима_(8668)</name>
@@ -22093,6 +22112,17 @@
         </pickup-options>
         <price>13990</price>
       </offer>
+      <offer sku="УТ-00059638">
+        <name>Комплект детской мебели Nika КА2/СН сиреневый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111534666</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15031</price>
+      </offer>
       <offer sku="УТ-00059643">
         <name>Доска знаний-мольберт двусторонний Nika М2S/1 белый</name>
         <vendor>Nika</vendor>
@@ -22422,6 +22452,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>72130</price>
+      </offer>
+      <offer sku="УТ-00059840">
+        <name>Пила торцовочная BOSCH GCM 340-305 D 0601B60000</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>321120</price>
       </offer>
       <offer sku="УТ-00059841">
         <name>Насадка для пылеудаления Bosch GDE HEX 1600A001GA</name>
@@ -24898,6 +24936,17 @@
         </pickup-options>
         <price>32566</price>
       </offer>
+      <offer sku="УТ-00085186">
+        <name>Доска гладильная Nika "ВАЛЕНСИЯ 2" НВ2/11</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111522663</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>31941</price>
+      </offer>
       <offer sku="УТ-00085187">
         <name>Доска гладильная Nika "ВАЛЕНСИЯ 1" НВ1/23</name>
         <vendor>Nika</vendor>
@@ -25128,14 +25177,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>214990</price>
-      </offer>
-      <offer sku="УТ-00087775">
-        <name>Лента для рулетки Husqvarna 15 м 505 69 73-01</name>
-        <vendor>Husqvarna</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6500</price>
       </offer>
       <offer sku="УТ-00089267">
         <name>Шлифмашина угловая (болгарка) аккумуляторная BOSCH GWS 18V-8 SOLO 06019N9000</name>

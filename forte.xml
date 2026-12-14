@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 14:11">
+<fm_catalog date="2026-12-14 14:40">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4208,17 +4208,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>405830</price>
-      </offer>
-      <offer sku="УТ-00040107">
-        <name>Машина шлифовальная экцентриковая Bosch GEX 125 06013A8020</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4053423242270</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>44100</price>
       </offer>
       <offer sku="УТ-00040139">
         <name>Доска гладильная Nika "ЛИНА 1" ДЛ1 (в ассортименте)</name>
@@ -25941,14 +25930,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11470</price>
-      </offer>
-      <offer sku="УТ-00091531">
-        <name>Длинногубцы BOSCH 200 мм 1600A01TH8</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8710</price>
       </offer>
       <offer sku="УТ-00091533">
         <name>Инструмент для зачистки проводов BOSCH 55 мм 1600A01V03</name>

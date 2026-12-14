@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-14 10:46">
+<fm_catalog date="2026-12-14 11:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -333,6 +333,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>29043</price>
+      </offer>
+      <offer sku="УТ-00004331">
+        <name>Стремянка односторонняя PROFSET 1x7 ступеней DLH107</name>
+        <vendor>PROFSET</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>26568</price>
       </offer>
       <offer sku="УТ-00004332">
         <name>Стремянка односторонняя PROFSET 1x8 ступеней DLH108</name>
@@ -22161,6 +22169,17 @@
         </pickup-options>
         <price>27900</price>
       </offer>
+      <offer sku="УТ-00059635">
+        <name>Доска гладильная навесная Nika ДН1Т/1 с линиями на сером</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111525282</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15000</price>
+      </offer>
       <offer sku="УТ-00059636">
         <name>Доска гладильная навесная Nika ДН1Т/2 шоколадный</name>
         <vendor>Nika</vendor>
@@ -24222,17 +24241,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>16995</price>
-      </offer>
-      <offer sku="УТ-00072478">
-        <name>Компактный болторез KNIPEX 71 01 160</name>
-        <vendor>KNIPEX</vendor>
-        <barcodes>
-          <barcode>4003773082668</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28785</price>
       </offer>
       <offer sku="УТ-00072486">
         <name>Круглогубцы KNIPEX 25 01 160</name>

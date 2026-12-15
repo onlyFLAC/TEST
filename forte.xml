@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-15 14:37">
+<fm_catalog date="2026-12-15 15:06">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4886,6 +4886,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6688</price>
+      </offer>
+      <offer sku="00000002888">
+        <name>STAYER HERCULES Желтые, очки защитные открытого типа, мягкие двухкомпонентные дужки.</name>
+        <vendor>STAYER</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2689</price>
       </offer>
       <offer sku="00000002925">
         <name>Ключ трубный STAYER "HERCULES-L" №1 27331-1</name>
@@ -17189,6 +17197,17 @@
         </pickup-options>
         <price>11250</price>
       </offer>
+      <offer sku="00000064265">
+        <name>Вешалка гардеробная ЗМИ "ВАЛЕНСИЯ 22М" ВГВ22М белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093787267</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13710</price>
+      </offer>
       <offer sku="00000064267">
         <name>Вешалка гардеробная ЗМИ "ВАЛЕНСИЯ 22М" черная ВГВ22М</name>
         <vendor>ЗМИ</vendor>
@@ -17389,6 +17408,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>5250</price>
+      </offer>
+      <offer sku="00000064362">
+        <name>Табурет квадратный ЗМИ "ПЕНЕК ЛЕГКИЙ" 184 Т271Л бежевый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011874489</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4290</price>
       </offer>
       <offer sku="00000064364">
         <name>Табурет квадратный ЗМИ "ПЕНЕК ЛЕГКИЙ" 184 Т271Л оливковый</name>
@@ -17679,14 +17709,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>34100</price>
-      </offer>
-      <offer sku="00000070600">
-        <name>Краска аэрозольная NOVA серебро 450 мл Nova36</name>
-        <vendor>NOVA</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>950</price>
       </offer>
       <offer sku="00000070642">
         <name>Цепь STIHL 76 зв. 0.325 1.5 мм 25RM RAPIDMICRO COMFORT 36850000076</name>
@@ -23160,6 +23182,17 @@
         </pickup-options>
         <price>33100</price>
       </offer>
+      <offer sku="УТ-00060212">
+        <name>Душ гигиенический Frap встраиваемый сатин F72801</name>
+        <vendor>Frap</vendor>
+        <barcodes>
+          <barcode>6959477625817</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>29970</price>
+      </offer>
       <offer sku="УТ-00060227">
         <name>Клапан донный Frap 32 мм черный F62-7</name>
         <vendor>Frap</vendor>
@@ -25640,6 +25673,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>214990</price>
+      </offer>
+      <offer sku="УТ-00087775">
+        <name>Лента для рулетки Husqvarna 15 м 505 69 73-01</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6500</price>
       </offer>
       <offer sku="УТ-00089267">
         <name>Шлифмашина угловая (болгарка) аккумуляторная BOSCH GWS 18V-8 SOLO 06019N9000</name>

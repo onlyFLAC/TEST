@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-15 17:05">
+<fm_catalog date="2026-12-15 17:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23619,7 +23619,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>12790</price>
+        <price>10430</price>
       </offer>
       <offer sku="УТ-00061185">
         <name>Сушилка напольная двухсекционная Nika СБ8П/С серебряный</name>
@@ -25345,7 +25345,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>13790</price>
+        <price>11460</price>
       </offer>
       <offer sku="УТ-00076263">
         <name>Комплект сварочный для MMA (до 200А, 3 + 3 м) SOLARIS</name>
@@ -25365,7 +25365,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>13590</price>
+        <price>11250</price>
       </offer>
       <offer sku="УТ-00076445">
         <name>Лопата снеговая пластм. 465х340мм со стальн.черенком STARTUL MASTER (ST9056-8)</name>

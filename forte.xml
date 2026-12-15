@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-15 15:06">
+<fm_catalog date="2026-12-15 15:36">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8247,6 +8247,17 @@
         </pickup-options>
         <price>6440</price>
       </offer>
+      <offer sku="00000016537">
+        <name>Трос буксировочный 7 тонн, 2 крюка, сумка на молнии, Россия // Stels</name>
+        <vendor>STELS</vendor>
+        <barcodes>
+          <barcode>4606800046390</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3094</price>
+      </offer>
       <offer sku="00000016544">
         <name>Органайзер автомобильный на спинку сиденья // Stels</name>
         <vendor>STELS</vendor>
@@ -9518,6 +9529,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11990</price>
+      </offer>
+      <offer sku="00000022759">
+        <name>Органайзер двухсторонний 325х280х85 мм, пластик Россия// Stels</name>
+        <vendor>STELS</vendor>
+        <barcodes>
+          <barcode>4044996122984</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4224</price>
       </offer>
       <offer sku="00000022772">
         <name>Ящик для инструмента STELS 285х155х125 мм 90723</name>
@@ -16201,6 +16223,28 @@
         </pickup-options>
         <price>11195</price>
       </offer>
+      <offer sku="00000059133">
+        <name>Вешалка с полкой 80 ЗМИ Белый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093784785</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7410</price>
+      </offer>
+      <offer sku="00000059134">
+        <name>Вешалка с полкой ЗМИ ВСП169 черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011872829</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9485</price>
+      </offer>
       <offer sku="00000059139">
         <name>Вешалка настенная ЗМИ "НОРМА 3" ВН64 черная</name>
         <vendor>ЗМИ</vendor>
@@ -16211,6 +16255,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1765</price>
+      </offer>
+      <offer sku="00000059140">
+        <name>Вешалка настенная ЗМИ "НОРМА 5" ВН24 черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011871976</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2140</price>
       </offer>
       <offer sku="00000059141">
         <name>Вешалка настенная ЗМИ "НОРМА 7" ВН66 белая</name>
@@ -16245,6 +16300,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8200</price>
+      </offer>
+      <offer sku="00000059159">
+        <name>Подставка для обуви 3-х полочная 60 с сиденьем</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093787458</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14960</price>
       </offer>
       <offer sku="00000059163">
         <name>Подставка для обуви ЗМИ "АЛЬФА 33" ПДОА33 черная</name>
@@ -16411,6 +16477,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11000</price>
+      </offer>
+      <offer sku="00000059232">
+        <name>Вешалка напольная ЗМИ "ДЕРЕВО" ВНП211 черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011873123</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16890</price>
       </offer>
       <offer sku="00000059252">
         <name>Санки детский Nika "ТИМКА 5 КОМФОРТ" зеленый Т5К/З2</name>
@@ -16948,6 +17025,17 @@
         </pickup-options>
         <price>11500</price>
       </offer>
+      <offer sku="00000064144">
+        <name>Вешалка с полкой ЗМИ ВСП7 черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011871655</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4930</price>
+      </offer>
       <offer sku="00000064145">
         <name>Вешалка с полкой ЗМИ ВСП169 белая</name>
         <vendor>ЗМИ</vendor>
@@ -17034,6 +17122,17 @@
         </pickup-options>
         <price>13380</price>
       </offer>
+      <offer sku="00000064189">
+        <name>Подставка для обуви ЗМИ "АЛЬФА 23" ПДОА23 белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093787588</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9840</price>
+      </offer>
       <offer sku="00000064191">
         <name>Подставка для обуви с сиденьем ЗМИ "АЛЬФА 23" ПДОА23С белая (ПДОСС89)</name>
         <vendor>ЗМИ</vendor>
@@ -17088,6 +17187,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12530</price>
+      </offer>
+      <offer sku="00000064211">
+        <name>Подставка для обуви ЗМИ ''ЖЕНЕВА 13'' Графит</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093788547</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12570</price>
       </offer>
       <offer sku="00000064214">
         <name>Подставка для обуви ЗМИ ''ЖЕНЕВА 33'' Белый</name>
@@ -17431,6 +17541,17 @@
         </pickup-options>
         <price>5310</price>
       </offer>
+      <offer sku="00000064366">
+        <name>Табурет квадратный ЗМИ "ПЕНЕК ЛЕГКИЙ" 184 Т271Л серый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011874472</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4745</price>
+      </offer>
       <offer sku="00000064367">
         <name>Табурет круглый ЗМИ "ПЕНЕК КРЕПКИЙ" 220 Т266 ваниль</name>
         <vendor>ЗМИ</vendor>
@@ -17728,6 +17849,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14010</price>
+      </offer>
+      <offer sku="00000070610">
+        <name>Вешалка костюмная ЗМИ "РИМИНИ 2" ВКР2 черная</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093787120</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13960</price>
       </offer>
       <offer sku="00000070611">
         <name>Вешалка костюмная ЗМИ "РИМИНИ 2М" ВКР2М молочно-белый</name>
@@ -18482,14 +18614,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9136</price>
-      </offer>
-      <offer sku="00000074239">
-        <name>Подставка складная KRAUSE ROLLY 2х2 ступ. зеленая 130143</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>46500</price>
       </offer>
       <offer sku="00000074255">
         <name>Аккумуляторный гайковёрт Makita DTW700Z (DTW700Z)</name>
@@ -19814,6 +19938,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14990</price>
+      </offer>
+      <offer sku="УТ-00002303">
+        <name>Банкетка ЗМИ ''Торонто 13S'' БТ13С белый/бежевый</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195632496</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>23360</price>
       </offer>
       <offer sku="УТ-00002304">
         <name>Банкетка ЗМИ "ТОРОНТО 13S" БТ13С графит/серый</name>
@@ -21483,6 +21618,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4700</price>
+      </offer>
+      <offer sku="УТ-00053713">
+        <name>Вешалка-стойка напольная ЗМИ "ТОРОНТО 1" черная ВНПТ1</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610195635855</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17310</price>
       </offer>
       <offer sku="УТ-00053799">
         <name>HS004GZ Пила дисковая аккум XGT BL 40В, 185/190 мм</name>
@@ -24859,17 +25005,6 @@
         </pickup-options>
         <price>26500</price>
       </offer>
-      <offer sku="УТ-00072729">
-        <name>Санки детские Nika "ТИМКА 5 УНИВЕРСАЛ" Т5У/Б белый</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111513593</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28006</price>
-      </offer>
       <offer sku="УТ-00072735">
         <name>Сушилка напольная Nika СБ4/Б белый</name>
         <vendor>Nika</vendor>
@@ -27725,6 +27860,22 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>54900</price>
+      </offer>
+      <offer sku="УТ-00104285">
+        <name>Вешалка настенная ЗМИ "РОНДИК 3" ВНСР3 черный</name>
+        <vendor>ЗМИ</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4990</price>
+      </offer>
+      <offer sku="УТ-00104287">
+        <name>Вешалка настенная ЗМИ "РОНДИК 5" ВНСР5 черный</name>
+        <vendor>ЗМИ</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4990</price>
       </offer>
       <offer sku="УТ-00104308">
         <name>Дрель-шуруповерт аккумуляторная MYTOL MT21172-1.5C1</name>

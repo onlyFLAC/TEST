@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-15 18:04">
+<fm_catalog date="2026-12-15 18:33">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4938,17 +4938,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37290</price>
-      </offer>
-      <offer sku="00000003259">
-        <name>STAYER SQUARE-8 угольник лазерный для кафеля, 8 м, точн. +/-0,4 мм/м,</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4606373293313</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7590</price>
       </offer>
       <offer sku="00000003273">
         <name>Молоток-гвоздодер STAYER "STRIKE" 450 гр. 2025-450</name>

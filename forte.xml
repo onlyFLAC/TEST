@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-15 14:08">
+<fm_catalog date="2026-12-15 14:37">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2028,6 +2028,25 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2500</price>
+      </offer>
+      <offer sku="УТ-00016718">
+        <name>Набор перовых сверл 6 шт ткан. чехол 14/16/18/20/22/24 мм Expert Bosch 2608900332</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12418</price>
+      </offer>
+      <offer sku="УТ-00016719">
+        <name>Набор перовых сверл Bosch 20/22/25 мм 3 шт. 2608900331</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952534053</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6528</price>
       </offer>
       <offer sku="УТ-00016958">
         <name>DeWalt, DCG418NT, Машина углошлифовальная аккумуляторная 155 мм</name>
@@ -10797,6 +10816,17 @@
         </pickup-options>
         <price>11590</price>
       </offer>
+      <offer sku="00000032151">
+        <name>Набор сверл по дереву Bosch ROBUST LINE 8 шт. 2607010533</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140446174</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7606</price>
+      </offer>
       <offer sku="00000032156">
         <name>Набор пильных насадок BOSCH 2609256979</name>
         <vendor>BOSCH</vendor>
@@ -10873,6 +10903,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>20990</price>
+      </offer>
+      <offer sku="00000032284">
+        <name>Диск алмазный BOSCH 230х22.2 мм 2608602200</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140441285</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14913</price>
+      </offer>
+      <offer sku="00000032286">
+        <name>Диск алмазный BOSCH 230х22.2 мм 2608602601</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140581073</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>22302</price>
       </offer>
       <offer sku="00000032287">
         <name>Диск отрезной алмазный Bosch 125х22.2 мм 2608602394</name>
@@ -10972,6 +11024,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9228</price>
+      </offer>
+      <offer sku="00000032361">
+        <name>Диск алмазный BOSCH 230х22.2 мм 2608615065</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140869751</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14636</price>
       </offer>
       <offer sku="00000032362">
         <name>Набор алмазных отрезных дисков Bosch 180х22.2 мм 10 шт. 2608615064</name>
@@ -12433,6 +12496,17 @@
         </pickup-options>
         <price>6999</price>
       </offer>
+      <offer sku="00000034012">
+        <name>Биты Impact Control 25 мм, T25, 25 шт. TicTac Bosch 2607002806</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140980258</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6519</price>
+      </offer>
       <offer sku="00000034363">
         <name>Набор торцовых головок BOSCH 6-14х50 мм 9 шт. 2608551097</name>
         <vendor>BOSCH</vendor>
@@ -12741,6 +12815,17 @@
         </pickup-options>
         <price>2711</price>
       </offer>
+      <offer sku="00000034645">
+        <name>Набор лобзиковых пилок BOSCH T118В 5 шт. 2608631014</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140007306</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2632</price>
+      </offer>
       <offer sku="00000034646">
         <name>Набор лобзиковых пилок Bosch T127D 5 шт. 2608631017</name>
         <vendor>BOSCH</vendor>
@@ -12785,6 +12870,17 @@
         </pickup-options>
         <price>6041</price>
       </offer>
+      <offer sku="00000034688">
+        <name>Набор лобзиковых пилок BOSCH T101BRF 5 шт. 2608634235</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140091862</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6490</price>
+      </offer>
       <offer sku="00000034719">
         <name>Набор лобзиковых пилок BOSCH T301CD 5 шт. 2608637590</name>
         <vendor>BOSCH</vendor>
@@ -12817,6 +12913,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>35206</price>
+      </offer>
+      <offer sku="00000034773">
+        <name>Набор лобзиковых пилок Bosch 5 шт. T102H 2608667446</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140691505</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3900</price>
+      </offer>
+      <offer sku="00000034815">
+        <name>Набор сверл по дереву Bosch ROBUST LINE 5 шт. 2607010527</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140446112</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7269</price>
       </offer>
       <offer sku="00000034849">
         <name>Набор X-Pro CYL-3 Silver Perc 7 шт.</name>
@@ -12894,6 +13012,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6206</price>
+      </offer>
+      <offer sku="00000035150">
+        <name>Диск пильный сегментированный BOSCH STARLOCK 85 мм 2608661643</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140492461</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6490</price>
       </offer>
       <offer sku="00000035161">
         <name>Нож сегментированный BOSCH STARLOCK 2608661693</name>
@@ -13027,6 +13156,17 @@
         </pickup-options>
         <price>2790</price>
       </offer>
+      <offer sku="00000035405">
+        <name>Набор пилок для ножовочных пил Bosch S1531L 240 мм 5 шт. 2608650676</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140016056</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7350</price>
+      </offer>
       <offer sku="00000035409">
         <name>Набор сабельных пилок Bosch S1542K 2 шт. 2608650681</name>
         <vendor>BOSCH</vendor>
@@ -13081,6 +13221,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9130</price>
+      </offer>
+      <offer sku="00000035454">
+        <name>Набор сабельных полотен BOSCH S922HF 2 шт. 2608656039</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140093415</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2947</price>
       </offer>
       <offer sku="00000035457">
         <name>2 САБЕЛЬНЫЕ ПИЛКИ S 1122 EF</name>
@@ -13467,6 +13618,17 @@
         </pickup-options>
         <price>4490</price>
       </offer>
+      <offer sku="00000036030">
+        <name>Набор сверл Bosch 2-6 мм 5 шт. 2608595525</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140395502</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7142</price>
+      </offer>
       <offer sku="00000036034">
         <name>Сверло по дереву BOSCH 6х50 мм 2608596303</name>
         <vendor>BOSCH</vendor>
@@ -13477,6 +13639,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>790</price>
+      </offer>
+      <offer sku="00000036035">
+        <name>1 СВЕРЛО ДЕРЕВО 8 X 65</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140059114</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>848</price>
+      </offer>
+      <offer sku="00000036036">
+        <name>1 СВЕРЛО ДЕРЕВО 9 X 70</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140059121</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>916</price>
       </offer>
       <offer sku="00000036039">
         <name>Сверло по дереву BOSCH 14х9 мм 2608596311</name>
@@ -13940,6 +14124,17 @@
         </pickup-options>
         <price>2890</price>
       </offer>
+      <offer sku="00000036733">
+        <name>Сверло CYL-9 Ceramic 8х80мм</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140599252</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2434</price>
+      </offer>
       <offer sku="00000036734">
         <name>Сверло CYL-9 Ceramic 10х90мм</name>
         <vendor>BOSCH</vendor>
@@ -14264,6 +14459,17 @@
         </pickup-options>
         <price>3623</price>
       </offer>
+      <offer sku="00000038470">
+        <name>Диск алмазный Bosch ECO Universal Turbo (180х22.2 мм) 2608615038</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140857154</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6849</price>
+      </offer>
       <offer sku="00000038677">
         <name>Держатель для ударных бит Quick Release</name>
         <vendor>BOSCH</vendor>
@@ -14341,6 +14547,28 @@
         </pickup-options>
         <price>6342</price>
       </offer>
+      <offer sku="00000038960">
+        <name>2 HSS PointTeQ Сверла 1.0mm</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140906623</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>412</price>
+      </offer>
+      <offer sku="00000038961">
+        <name>Набор сверл по металлу BOSCH PointTeQ 1.5 мм 2 шт. 2608577154</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140906630</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>412</price>
+      </offer>
       <offer sku="00000038965">
         <name>Набор сверл по металлу BOSCH PointTeQ 3х33х61 мм 2 шт. 2608577158</name>
         <vendor>BOSCH</vendor>
@@ -14362,6 +14590,61 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1790</price>
+      </offer>
+      <offer sku="00000038970">
+        <name>Сверло по металлу BOSCH PointTeQ 4.5 мм 2608577163</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140906722</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>690</price>
+      </offer>
+      <offer sku="00000038971">
+        <name>Сверло по металлу BOSCH PointTeQ 4.8х86 мм 2608577164</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140906739</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>690</price>
+      </offer>
+      <offer sku="00000038976">
+        <name>Сверло по металлу BOSCH PointTeQ 7 мм 2608577169</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140906784</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>545</price>
+      </offer>
+      <offer sku="00000038977">
+        <name>Сверло по металлу BOSCH PointTeQ 7.5 мм 2608577170</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140906791</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>790</price>
+      </offer>
+      <offer sku="00000038978">
+        <name>Сверло по металлу BOSCH PointTeQ 8 мм 2608577171</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140906807</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>642</price>
       </offer>
       <offer sku="00000038983">
         <name>Сверло по металлу BOSCH PointTeQ 13 мм 2608577177</name>
@@ -14417,6 +14700,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2107</price>
+      </offer>
+      <offer sku="00000039023">
+        <name>Набор сверл по металлу Bosch PointTeQ 4.9 мм 10 шт. 2608577217</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140907262</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2279</price>
       </offer>
       <offer sku="00000039034">
         <name>10 HSS PointTeQ Сверл 6.0mm BOSCH</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-16 00:53">
+<fm_catalog date="2026-12-16 01:22">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2516,14 +2516,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37000</price>
-      </offer>
-      <offer sku="УТ-00022534">
-        <name>ПЕРЧАТКИ HUSQVARNA FUNCTIONAL 16 CLASS 0 С ЗАЩИТОЙ ОТ ПОРЕЗОВ Р.9</name>
-        <vendor>Husqvarna</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>30800</price>
       </offer>
       <offer sku="УТ-00022543">
         <name>ПЕРЧАТКИ HUSQVARNA FUNCTIONAL Р.7</name>

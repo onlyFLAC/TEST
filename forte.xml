@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-15 23:55">
+<fm_catalog date="2026-12-16 00:24">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -14499,17 +14499,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3572</price>
-      </offer>
-      <offer sku="00000038686">
-        <name>Ударные биты PH2 (8шт)</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140851206</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4157</price>
       </offer>
       <offer sku="00000038716">
         <name>Ящик для оснастки BOSCH размер L 2608522363</name>

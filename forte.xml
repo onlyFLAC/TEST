@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-15 16:05">
+<fm_catalog date="2026-12-15 16:35">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -19805,14 +19805,6 @@
         </pickup-options>
         <price>3460</price>
       </offer>
-      <offer sku="УТ-00002068">
-        <name>Выключатель 1607200199 Bosch</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4930</price>
-      </offer>
       <offer sku="УТ-00002073">
         <name>Ротор Bosch 3607030476</name>
         <vendor>BOSCH</vendor>
@@ -25717,14 +25709,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3999</price>
-      </offer>
-      <offer sku="УТ-00085770">
-        <name>Фланец опорный BOSCH 1607000D63</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>23430</price>
       </offer>
       <offer sku="УТ-00085772">
         <name>Штанга ходовая для лобзика BOSCH 2609003490</name>

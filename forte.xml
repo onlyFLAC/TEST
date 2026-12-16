@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-16 11:09">
+<fm_catalog date="2026-12-16 11:38">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8566,17 +8566,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6035</price>
-      </offer>
-      <offer sku="00000017672">
-        <name>Бак для воды оцинкованный с крышкой (крышка с ручкой) 32л, без крана// Россия</name>
-        <vendor>Россия</vendor>
-        <barcodes>
-          <barcode>4606800033642</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8480</price>
       </offer>
       <offer sku="00000017681">
         <name>Лейка садовая Россия 2 л 67505</name>

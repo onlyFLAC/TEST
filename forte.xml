@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-16 14:05">
+<fm_catalog date="2026-12-16 14:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11139,6 +11139,17 @@
         </pickup-options>
         <price>94600</price>
       </offer>
+      <offer sku="00000032394">
+        <name>Дрель-шуруповерт аккумуляторная GSR 18V-110 C, 2 акк GBA 2X5.0 AH, З/У GAL 1840, L</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952525433</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>270540</price>
+      </offer>
       <offer sku="00000032399">
         <name>Дрель-шуруповерт аккумуляторная Bosch GSR 12V-30 06019G9000</name>
         <vendor>BOSCH</vendor>
@@ -11227,6 +11238,17 @@
         </pickup-options>
         <price>1390</price>
       </offer>
+      <offer sku="00000032471">
+        <name>Нивелир лазерный UniversalLevel 3 Set Bosch</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140898386</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>86430</price>
+      </offer>
       <offer sku="00000032486">
         <name>Дальномер лазерный Bosch GLM 40 Professional 0601072900</name>
         <vendor>BOSCH</vendor>
@@ -11237,6 +11259,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>41200</price>
+      </offer>
+      <offer sku="00000032503">
+        <name>Нивелир лазерный GLL 2 + MM2 Bosch</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140835695</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>35100</price>
       </offer>
       <offer sku="00000032505">
         <name>Уровень лазерный Bosch GLL 3Х 0601063CJ0</name>
@@ -11446,6 +11479,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>569130</price>
+      </offer>
+      <offer sku="00000032618">
+        <name>Нивелир лазерный Quigo Green Set (50285730) Bosch</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140995917</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>55332</price>
       </offer>
       <offer sku="00000032628">
         <name>Нивелир оптический GOL 20 D 0601068400 Bosch</name>
@@ -11689,6 +11733,17 @@
         </pickup-options>
         <price>337530</price>
       </offer>
+      <offer sku="00000032723">
+        <name>Пила дисковая настольная (распиловочный стол) Bosch GTS 635-216 0601B42000</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140947008</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>349780</price>
+      </offer>
       <offer sku="00000032728">
         <name>Пила дисковая Bosch GKS 600 06016A9020</name>
         <vendor>BOSCH</vendor>
@@ -11888,6 +11943,17 @@
         </pickup-options>
         <price>856750</price>
       </offer>
+      <offer sku="00000032821">
+        <name>Пила торцовочная Bosch GCM 12 SDE 0601B23100</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140769648</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>832840</price>
+      </offer>
       <offer sku="00000032823">
         <name>ТОЧИЛО GBG 35-15</name>
         <vendor>BOSCH</vendor>
@@ -11921,6 +11987,17 @@
         </pickup-options>
         <price>32900</price>
       </offer>
+      <offer sku="00000032862">
+        <name>Машина шлифовальная угловая (болгарка) Bosch GWS 9-125 S 0601396102</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140861038</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>47830</price>
+      </offer>
       <offer sku="00000032865">
         <name>Машина шлифовальная угловая (болгарка) Bosch GWX 14-125 X-LOCK 06017B7000</name>
         <vendor>BOSCH</vendor>
@@ -11953,6 +12030,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>74600</price>
+      </offer>
+      <offer sku="00000032902">
+        <name>Фен технический Bosch GHG 20-63 06012A6201</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140889452</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>82600</price>
       </offer>
       <offer sku="00000032917">
         <name>Машина фрезерная вертикальная Bosch POF 1200 AE 060326A100</name>
@@ -16598,6 +16686,17 @@
         </pickup-options>
         <price>2705</price>
       </offer>
+      <offer sku="00000061147">
+        <name>Машина шлифовальная угловая (болгарка) аккумуляторная Bosch GWS 180-LI 2х4 Ач 06019H9021</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140978651</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>199888</price>
+      </offer>
       <offer sku="00000061151">
         <name>Гайка круглая BOSCH M14 1603345043</name>
         <vendor>BOSCH</vendor>
@@ -18138,6 +18237,17 @@
         </pickup-options>
         <price>56700</price>
       </offer>
+      <offer sku="00000071614">
+        <name>Перфоратор аккумуляторный Bosch GBH 180-LI (2x4,0 C)+11pcs SDS Plus-Set</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952588889</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>169710</price>
+      </offer>
       <offer sku="00000071951">
         <name>Пила цепная электрическая Bosch UniversalChain 35 06008B8303</name>
         <vendor>BOSCH</vendor>
@@ -19391,6 +19501,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>19360</price>
+      </offer>
+      <offer sku="УТ-00001263">
+        <name>Машина шлифовальная угловая (болгарка) Bosch GWS 30-230 B 06018G1000</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952559766</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>247610</price>
       </offer>
       <offer sku="УТ-00001270">
         <name>Цилиндр с поршнем STIHL Ø44.7 мм 11210201217</name>
@@ -21199,6 +21320,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13000</price>
+      </offer>
+      <offer sku="УТ-00051211">
+        <name>Отвертка аккумуляторная BOSCH GO Gen 3 06019H2201</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952639574</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>31399</price>
       </offer>
       <offer sku="УТ-00051229">
         <name>Дрель-шуруповерт аккумуляторная DeWALT DCD800E2T</name>

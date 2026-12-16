@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-16 12:37">
+<fm_catalog date="2026-12-16 13:06">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -14574,17 +14574,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>790</price>
-      </offer>
-      <offer sku="00000038978">
-        <name>Сверло по металлу BOSCH PointTeQ 8 мм 2608577171</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140906807</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>642</price>
       </offer>
       <offer sku="00000038983">
         <name>Сверло по металлу BOSCH PointTeQ 13 мм 2608577177</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-16 21:26">
+<fm_catalog date="2026-12-16 21:55">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4678,17 +4678,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8080</price>
-      </offer>
-      <offer sku="00000002153">
-        <name>Уровень лазерный Kraftool LL-3D-2 34640-2</name>
-        <vendor>KRAFTOOL</vendor>
-        <barcodes>
-          <barcode>4034229220556</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>77777</price>
       </offer>
       <offer sku="00000002201">
         <name>KRAFTOOL Professional усиленный cкелетный поворотный пистолет для герметика, 320 мл</name>

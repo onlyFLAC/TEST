@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-16 10:39">
+<fm_catalog date="2026-12-16 11:09">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4431,6 +4431,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>312490</price>
+      </offer>
+      <offer sku="00000000712">
+        <name>Лобзик ВИХРЬ ЛЭ-55Б</name>
+        <vendor>Вихрь</vendor>
+        <barcodes>
+          <barcode>4606059027164</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11990</price>
       </offer>
       <offer sku="00000001459">
         <name>Кабель с электрододержателем 25 кв.мм, 3 м РЕСАНТА</name>

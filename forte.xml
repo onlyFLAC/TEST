@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-16 04:48">
+<fm_catalog date="2026-12-16 05:17">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22103,14 +22103,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14390</price>
-      </offer>
-      <offer sku="УТ-00056361">
-        <name>KRAFTOOL KH-5C с быстросъёмным креплением FastClip, 5 карманов и петель, кобура для компактного шуруповерта (38770)</name>
-        <vendor>KRAFTOOL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11240</price>
       </offer>
       <offer sku="УТ-00056371">
         <name>Ножницы технические KRAFTOOL "BULLDOG" 250 мм 23203</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 10:09">
+<fm_catalog date="2026-12-17 10:38">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10086,6 +10086,17 @@
         </pickup-options>
         <price>103260</price>
       </offer>
+      <offer sku="00000025282">
+        <name>Шлифмашина угловая (болгарка) сетевая Makita 150 мм GA6021C</name>
+        <vendor>Makita</vendor>
+        <barcodes>
+          <barcode>088381085991</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>106705</price>
+      </offer>
       <offer sku="00000025326">
         <name>Шлифмашина ленточная Makita 9910</name>
         <vendor>Makita</vendor>
@@ -10821,17 +10832,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>20990</price>
-      </offer>
-      <offer sku="00000032284">
-        <name>Диск алмазный BOSCH 230х22.2 мм 2608602200</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140441285</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14913</price>
       </offer>
       <offer sku="00000032286">
         <name>Диск алмазный BOSCH 230х22.2 мм 2608602601</name>
@@ -25815,6 +25815,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>117140</price>
+      </offer>
+      <offer sku="УТ-00089491">
+        <name>Колесо для мотокультиватора ALTECO MK 7-950 88894</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5490</price>
       </offer>
       <offer sku="УТ-00089534">
         <name>Лестница двухсекционная PROFSET 2х9 ступеней DLE209</name>

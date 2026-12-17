@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 14:04">
+<fm_catalog date="2026-12-17 14:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -9132,17 +9132,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3790</price>
-      </offer>
-      <offer sku="00000021630">
-        <name>Таз строительный Сибртех 90 л прямоугольный 81445</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4606800038272</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3975</price>
       </offer>
       <offer sku="00000021631">
         <name>Таз круглый строительный, 40 л Россия// Sparta</name>

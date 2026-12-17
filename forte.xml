@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 10:38">
+<fm_catalog date="2026-12-17 11:08">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8288,6 +8288,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2173</price>
+      </offer>
+      <offer sku="00000016790">
+        <name>Лопата снеговая Сибртех 360х405х1550 мм 61574</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4606800043740</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6790</price>
       </offer>
       <offer sku="00000016826">
         <name>Лопата для уборки снега пластиковая LUXE, 540х375х1520 мм, стальной черенок// Palisad</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 19:58">
+<fm_catalog date="2026-12-17 20:28">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -830,14 +830,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21690</price>
-      </offer>
-      <offer sku="УТ-00006309">
-        <name>Стремянка односторонняя складная KRAUSE SAFETY 4 ступ. 128942</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>56800</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -23933,17 +23925,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6230</price>
-      </offer>
-      <offer sku="УТ-00060623">
-        <name>Диск отрезной Bosch по дереву 2608901196, 76x10х1 мм</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952567549</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6626</price>
       </offer>
       <offer sku="УТ-00060804">
         <name>Компрессор безмасляный ECO AE-50-OF1</name>

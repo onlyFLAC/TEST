@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 14:34">
+<fm_catalog date="2026-12-17 15:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -793,6 +793,17 @@
         </pickup-options>
         <price>12590</price>
       </offer>
+      <offer sku="УТ-00005971">
+        <name>Уровень тип 80АS-2, 60 см, 3 глазка STABILA 19170</name>
+        <vendor>STABILA</vendor>
+        <barcodes>
+          <barcode>4005069191702</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>22990</price>
+      </offer>
       <offer sku="УТ-00005974">
         <name>Уровень тип 81SM, 25 см, торпедо, магнитный STABILA 02510</name>
         <vendor>STABILA</vendor>
@@ -819,6 +830,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21690</price>
+      </offer>
+      <offer sku="УТ-00006309">
+        <name>Стремянка односторонняя складная KRAUSE SAFETY 4 ступ. 128942</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>56800</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -4090,6 +4109,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>375000</price>
+      </offer>
+      <offer sku="УТ-00026651">
+        <name>Угловая шлифмашина AGH 1100-125 ALTECO HEAVY DUTY</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870216458072</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>20900</price>
       </offer>
       <offer sku="УТ-00026653">
         <name>Шлифмашина угловая (болгарка) сетевая ALTECO AGH 3000-230 S HEAVY DUTY 62583</name>
@@ -9733,6 +9763,17 @@
         </pickup-options>
         <price>21990</price>
       </offer>
+      <offer sku="00000023848">
+        <name>Рубанок CROWN CT14019X</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640177420664</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>33990</price>
+      </offer>
       <offer sku="00000023859">
         <name>Шлифмашина угловая (болгарка) CROWN CT13034</name>
         <vendor>CROWN</vendor>
@@ -9955,6 +9996,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>28900</price>
+      </offer>
+      <offer sku="00000024831">
+        <name>Шлифмашина эксцентриковая ALTECO EX 0910 (EX 480-125 E) 27462</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870216453442</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19580</price>
       </offer>
       <offer sku="00000024889">
         <name>Перфоратор электрический ALTECO RH 0215 Promo 27501</name>
@@ -10695,6 +10747,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>39200</price>
+      </offer>
+      <offer sku="00000031913">
+        <name>Стремянка односторонняя KRAUSE SECURO 6 ступ. 126443</name>
+        <vendor>Krause</vendor>
+        <barcodes>
+          <barcode>4009199126443</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>96300</price>
       </offer>
       <offer sku="00000031981">
         <name>Сейф VALBERG ASM-120 Т</name>
@@ -21075,17 +21138,6 @@
         </pickup-options>
         <price>19990</price>
       </offer>
-      <offer sku="УТ-00048837">
-        <name>Нож 63407020100</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711345983</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14520</price>
-      </offer>
       <offer sku="УТ-00048896">
         <name>K33 ver. A дизель - 3-х разрядный механический счетчик дизельного топлива, 20-120 л/мин</name>
         <vendor>PIUSI</vendor>
@@ -21134,6 +21186,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>25900</price>
+      </offer>
+      <offer sku="УТ-00049375">
+        <name>Дрель-шуруповерт аккумуляторная ALTECO CD 12-23 71390</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870244613788</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13390</price>
       </offer>
       <offer sku="УТ-00049394">
         <name>31320-Li - "P.I.T." Аккумуляторный шуруповерт 24V</name>
@@ -21439,6 +21502,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>27990</price>
+      </offer>
+      <offer sku="УТ-00053222">
+        <name>Аккумуляторная отвёртка угловая CSD 4V ALTECO, шт 67506</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13500</price>
       </offer>
       <offer sku="УТ-00053232">
         <name>Дрель-шуруповерт аккумуляторная ALTECO CID 21-35 71402</name>
@@ -23210,17 +23281,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6310</price>
-      </offer>
-      <offer sku="УТ-00060245">
-        <name>Смеситель для кухни Frap оружейная сталь F4462-9</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477625770</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>24190</price>
       </offer>
       <offer sku="УТ-00060266">
         <name>Смеситель Frap под фильтр F4374-5 с гибким изливом хром, серый</name>
@@ -25805,14 +25865,6 @@
         </pickup-options>
         <price>117140</price>
       </offer>
-      <offer sku="УТ-00089491">
-        <name>Колесо для мотокультиватора ALTECO MK 7-950 88894</name>
-        <vendor>ALTECO</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5490</price>
-      </offer>
       <offer sku="УТ-00089534">
         <name>Лестница двухсекционная PROFSET 2х9 ступеней DLE209</name>
         <vendor>PROFSET</vendor>
@@ -27257,6 +27309,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7900</price>
+      </offer>
+      <offer sku="УТ-00095790">
+        <name>Бесщеточная аккумуляторная цепная пила CCS 21-25 BL Solo ALTECO</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>24900</price>
       </offer>
       <offer sku="УТ-00096158">
         <name>Лезвие для шпателя BIHUI 40 см, толщина 0.5 мм PTKB40-SB</name>

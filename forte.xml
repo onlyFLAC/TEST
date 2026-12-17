@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 12:06">
+<fm_catalog date="2026-12-17 12:36">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7735,6 +7735,17 @@
         </pickup-options>
         <price>490</price>
       </offer>
+      <offer sku="00000014204">
+        <name>Триммер бензиновый DT-52, 52см3, 3 л.с., неразъемная штанга, состоит из 2 частей// Denzel</name>
+        <vendor>Denzel</vendor>
+        <barcodes>
+          <barcode>4044996167992</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>55914</price>
+      </offer>
       <offer sku="00000014262">
         <name>Катушка для триммера универсальная гайка М10х1,25 левая// Denzel</name>
         <vendor>Denzel</vendor>
@@ -9609,17 +9620,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>690</price>
-      </offer>
-      <offer sku="00000023571">
-        <name>Лестница приставная, 7 ступеней, Россия// Сибртех</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4606800044280</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>20490</price>
       </offer>
       <offer sku="00000023590">
         <name>Лестница шарнирная Сибртех 4х2 97879</name>

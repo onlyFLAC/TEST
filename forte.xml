@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 13:06">
+<fm_catalog date="2026-12-17 13:35">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -17964,17 +17964,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7064</price>
-      </offer>
-      <offer sku="00000071256">
-        <name>Поливочный шланг GRINDA PROLine EXPERT 5 1/2" 20 м 35 атм пятислойный армированный</name>
-        <vendor>Grinda</vendor>
-        <barcodes>
-          <barcode>4893925602598</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11518</price>
       </offer>
       <offer sku="00000071272">
         <name>Шланг напорно-всасывающий ЗУБР со спиралью ПВХ 15 м, 25 мм, 3 атм 40325-25-15</name>

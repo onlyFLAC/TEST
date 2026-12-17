@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-17 17:31">
+<fm_catalog date="2026-12-17 18:01">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1407,6 +1407,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6380</price>
+      </offer>
+      <offer sku="УТ-00012977">
+        <name>Зубчатое колесо Bosch 3606337242</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1590</price>
       </offer>
       <offer sku="УТ-00012979">
         <name>Сушилка напольная Nika СБ1/Ч черный</name>
@@ -11477,17 +11485,6 @@
         </pickup-options>
         <price>23653</price>
       </offer>
-      <offer sku="00000032590">
-        <name>Набор принадлежностей BOSCH x-line titanium 33 шт. 2607019325</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140379489</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9156</price>
-      </offer>
       <offer sku="00000032598">
         <name>Набор сверл BOSCH PointTeQ 1-10 мм 18 шт. 2608577350</name>
         <vendor>BOSCH</vendor>
@@ -19090,6 +19087,14 @@
         </pickup-options>
         <price>4539</price>
       </offer>
+      <offer sku="00000075613">
+        <name>Выключатель Bosch 1607200256</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3740</price>
+      </offer>
       <offer sku="00000075846">
         <name>Шпиндель Bosch 1607000D6A</name>
         <vendor>BOSCH</vendor>
@@ -20126,6 +20131,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3460</price>
+      </offer>
+      <offer sku="УТ-00002070">
+        <name>Регулятор числа оборотов Bosch 1607233452</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>21420</price>
       </offer>
       <offer sku="УТ-00002073">
         <name>Ротор Bosch 3607030476</name>
@@ -27447,6 +27460,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11500</price>
+      </offer>
+      <offer sku="УТ-00091756">
+        <name>160720037K Выключатель для GSB 12V-30 и GSR 12V-30</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4539</price>
       </offer>
       <offer sku="УТ-00091949">
         <name>Bosch 1617S01CV8 1 шт</name>

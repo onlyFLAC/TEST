@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 16:02">
+<fm_catalog date="2026-12-18 16:32">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1704,6 +1704,17 @@
         </pickup-options>
         <price>3930</price>
       </offer>
+      <offer sku="УТ-00014776">
+        <name>ЗУБР МАСТЕР 12 x 400 мм сверло по бетону 2922-400-12</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373411984</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2050</price>
+      </offer>
       <offer sku="УТ-00014777">
         <name>ЗУБР МАСТЕР 10 x 400 мм сверло по бетону 2922-400-10</name>
         <vendor>ЗУБР</vendor>
@@ -1744,6 +1755,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3867</price>
+      </offer>
+      <offer sku="УТ-00014949">
+        <name>ЗУБР 500 мм, Плоская монтировка, Профессионал (27560-50) 27560-50_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373137723</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4014</price>
       </offer>
       <offer sku="УТ-00015047">
         <name>STAYER Hercules-B18 18 предм., Отвертка-битодержатель с насадками (2545-H5) 2545-H5_z02</name>
@@ -6482,6 +6504,17 @@
         </pickup-options>
         <price>4408</price>
       </offer>
+      <offer sku="00000008525">
+        <name>Набор: Губцевый инструмент, диэлектрический, высоковольтный до ~1000В, маслобензостойкая рукоятка, 7предм, ЗУБР Профессионал 2214-H7</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373126086</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16165</price>
+      </offer>
       <offer sku="00000008531">
         <name>Набор: Отвертки ударные ЗУБР "Профессионал" "УДАРНИК", сквозной Cr-V стержень с усилит.под ключ, 2-хкомп.рук, магн.наконечник, в коробке, 6предм</name>
         <vendor>ЗУБР</vendor>
@@ -6559,6 +6592,17 @@
         </pickup-options>
         <price>1895</price>
       </offer>
+      <offer sku="00000008754">
+        <name>Нож универсальный Сибин 180 мм 09546</name>
+        <vendor>Сибин</vendor>
+        <barcodes>
+          <barcode>4606373301971</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1990</price>
+      </offer>
       <offer sku="00000008765">
         <name>Ножницы OLFA хозяйственные большие из нержавеющей стали</name>
         <vendor>Olfa</vendor>
@@ -6591,6 +6635,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1413</price>
+      </offer>
+      <offer sku="00000008788">
+        <name>Ножницы ЗУБР "Мастер" хозяйственные, двухкомпонентные ручки, 175мм</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373081675</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1590</price>
       </offer>
       <offer sku="00000008813">
         <name>Ножовка по дереву (пила) "МОЛНИЯ-5" 400 мм, 5 TPI, прямой крупный зуб, быстрый рез поперек волокон, для крупных и средних заготовок, ЗУБР</name>
@@ -19407,6 +19462,17 @@
         </pickup-options>
         <price>4820</price>
       </offer>
+      <offer sku="УТ-00000489">
+        <name>Горелка газовая ЗУБР ГРМ-200 55556</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373432378</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5930</price>
+      </offer>
       <offer sku="УТ-00000490">
         <name>ЗУБР УД-3, HEX 32 - круг 30мм, удлинитель, набор 2 шт</name>
         <vendor>ЗУБР</vendor>
@@ -21174,17 +21240,6 @@
         </pickup-options>
         <price>7200</price>
       </offer>
-      <offer sku="УТ-00048211">
-        <name>Масло для цепных пил Husqvarna 2Т 0.1 л 587 80 85-01</name>
-        <vendor>Husqvarna</vendor>
-        <barcodes>
-          <barcode>7393089245848</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1400</price>
-      </offer>
       <offer sku="УТ-00048213">
         <name>Смазка редуктора 225г Husqvarna 502 51 27-01</name>
         <vendor>Husqvarna</vendor>
@@ -22516,6 +22571,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13310</price>
+      </offer>
+      <offer sku="УТ-00056440">
+        <name>ЗУБР 1.6 м, телескопический штатив для 2х прожекторов, Профессионал (56932)</name>
+        <vendor>ЗУБР</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>10870</price>
       </offer>
       <offer sku="УТ-00056463">
         <name>Лопата снеговая ЗУБР "УРАЛ" 400 мм 39927</name>
@@ -27622,6 +27685,17 @@
         </pickup-options>
         <price>3099</price>
       </offer>
+      <offer sku="УТ-00093442">
+        <name>KRAFTOOL BlackMax-A24, 10 шт, трапециевидные лезвия (09624-S10)</name>
+        <vendor>KRAFTOOL</vendor>
+        <barcodes>
+          <barcode>4034229261467</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2000</price>
+      </offer>
       <offer sku="УТ-00093453">
         <name>STAYER Hercules-А24, универсальный металлический нож с трапециевидным лезвием (0946)</name>
         <vendor>STAYER</vendor>
@@ -27632,6 +27706,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2850</price>
+      </offer>
+      <offer sku="УТ-00093596">
+        <name>GRINDA AMBER, M (8), садовые перчатки из искусственной кожи с усиленным наладонником и кончиками пальцев, PRO Line (1139-M)</name>
+        <vendor>Grinda</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6050</price>
       </offer>
       <offer sku="УТ-00093614">
         <name>STAYER MASTER, защита до 105 дБ, защитные наушники со складным мягким оголовьем (11386)</name>

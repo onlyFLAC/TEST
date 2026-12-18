@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 19:59">
+<fm_catalog date="2026-12-18 20:29">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23533,14 +23533,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>29510</price>
-      </offer>
-      <offer sku="УТ-00059933">
-        <name>Душевой трап GAPPO G87007-3 7*70 см</name>
-        <vendor>GAPPO</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>29280</price>
       </offer>
       <offer sku="УТ-00059936">
         <name>Трап душевой GAPPO 70х600 мм хром G86007-4</name>

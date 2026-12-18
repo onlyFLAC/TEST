@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 13:35">
+<fm_catalog date="2026-12-18 14:04">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -24093,17 +24093,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13119</price>
-      </offer>
-      <offer sku="УТ-00061475">
-        <name>Сушилка напольная двухсекционная Nika СБ8П/МС матово-серый</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111511995</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12180</price>
       </offer>
       <offer sku="УТ-00061477">
         <name>Сиденье в ванну пластмассовое Nika СВ4/БЖ бежевый</name>

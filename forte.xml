@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 08:12">
+<fm_catalog date="2026-12-18 08:41">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -20565,17 +20565,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>47200</price>
-      </offer>
-      <offer sku="УТ-00040680">
-        <name>Стремянка Nika 4 ступ. СМ4 оранжевый</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075830691</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12980</price>
       </offer>
       <offer sku="УТ-00040681">
         <name>Стремянка Nika 3 ступ. СМ3 оранжевый</name>

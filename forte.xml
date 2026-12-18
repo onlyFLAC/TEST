@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 19:30">
+<fm_catalog date="2026-12-18 19:59">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -25929,14 +25929,6 @@
         </pickup-options>
         <price>190</price>
       </offer>
-      <offer sku="УТ-00084690">
-        <name>Битодержатель Wera с битами 6 шт. 05008875001</name>
-        <vendor>Wera</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14390</price>
-      </offer>
       <offer sku="УТ-00084942">
         <name>Газонокосилка электрическая Bosch EasyRotak 32-205 06008A6300</name>
         <vendor>BOSCH</vendor>
@@ -26044,14 +26036,6 @@
       </offer>
       <offer sku="УТ-00085494">
         <name>Набор напильников Husqvarna 4.8 мм 3 шт. 597 35 58-01</name>
-        <vendor>Husqvarna</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3300</price>
-      </offer>
-      <offer sku="УТ-00085495">
-        <name>Набор напильников Husqvarna 5.2 мм 3 шт. 597 35 59-01</name>
         <vendor>Husqvarna</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>

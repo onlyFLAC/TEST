@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 09:10">
+<fm_catalog date="2026-12-18 09:40">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8373,17 +8373,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7780</price>
-      </offer>
-      <offer sku="00000016945">
-        <name>Совок глубокий, 120х330 мм, пластиковый, NYLON// Palisad</name>
-        <vendor>Palisad</vendor>
-        <barcodes>
-          <barcode>4044996169576</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1239</price>
       </offer>
       <offer sku="00000017039">
         <name>Полольник петлеобразный, 115 мм, рессорно-пружинная сталь, без черенка, Россия// Сибртех</name>

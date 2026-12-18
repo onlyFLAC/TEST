@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 11:08">
+<fm_catalog date="2026-12-18 11:38">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1290,17 +1290,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>915</price>
-      </offer>
-      <offer sku="УТ-00011225">
-        <name>Сверло универсальное Bosch CYL-9 6х100 мм 2608900611</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952539041</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1590</price>
       </offer>
       <offer sku="УТ-00011761">
         <name>Стол раскладной и 4 табурета GREENWAY 8833В -4</name>
@@ -9678,6 +9667,14 @@
         </pickup-options>
         <price>16990</price>
       </offer>
+      <offer sku="00000023761">
+        <name>Дрель ударная CROWN CT10032</name>
+        <vendor>CROWN</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>36990</price>
+      </offer>
       <offer sku="00000023767">
         <name>Дрель ударная электрическая CROWN CT10068</name>
         <vendor>CROWN</vendor>
@@ -9751,6 +9748,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21990</price>
+      </offer>
+      <offer sku="00000023825">
+        <name>Лобзик электрический CROWN CT15189</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640177420688</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>36990</price>
       </offer>
       <offer sku="00000023848">
         <name>Рубанок CROWN CT14019X</name>
@@ -10178,17 +10186,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>30252</price>
-      </offer>
-      <offer sku="00000025385">
-        <name>Вешалка напольная Nika "КОМФОРТ 5" ВК5/Ч черный</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075838437</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9800</price>
       </offer>
       <offer sku="00000025386">
         <name>Вешалка настенная Nika ВП8М/Ч черный</name>

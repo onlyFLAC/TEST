@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 12:36">
+<fm_catalog date="2026-12-18 13:06">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -15567,17 +15567,6 @@
         </pickup-options>
         <price>373800</price>
       </offer>
-      <offer sku="00000041444">
-        <name>Моторное масло ( 5л. ) Stihl 1:50 HP ULTRA</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711411237</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>78800</price>
-      </offer>
       <offer sku="00000041493">
         <name>Перфоратор электрический Фиолент П7-1500-Э ИДФР298417006</name>
         <vendor>Фиолент</vendor>
@@ -21636,17 +21625,6 @@
         </pickup-options>
         <price>60600</price>
       </offer>
-      <offer sku="УТ-00049815">
-        <name>Коленчатый вал 42290300400</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711572563</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14700</price>
-      </offer>
       <offer sku="УТ-00050450">
         <name>Муфта Stihl 41481602000</name>
         <vendor>STIHL</vendor>
@@ -22218,17 +22196,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7040</price>
-      </offer>
-      <offer sku="УТ-00055358">
-        <name>Нож измельчитель Shredru 270 мм. Для FS 350, FS 400 40007133903</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711318291</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>18290</price>
       </offer>
       <offer sku="УТ-00055365">
         <name>Плоский напильник 150 мм 08142523356</name>

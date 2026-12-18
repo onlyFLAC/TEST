@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 14:33">
+<fm_catalog date="2026-12-18 15:03">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1279,6 +1279,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>915</price>
+      </offer>
+      <offer sku="УТ-00011225">
+        <name>Сверло универсальное Bosch CYL-9 6х100 мм 2608900611</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952539041</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1590</price>
       </offer>
       <offer sku="УТ-00011761">
         <name>Стол раскладной и 4 табурета GREENWAY 8833В -4</name>
@@ -19333,17 +19344,6 @@
         </pickup-options>
         <price>21500</price>
       </offer>
-      <offer sku="УТ-00000276">
-        <name>PK-26 стриппер многофункциональный, 0.6 - 2.6 мм, KRAFTOOL</name>
-        <vendor>KRAFTOOL</vendor>
-        <barcodes>
-          <barcode>4034229240547</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4910</price>
-      </offer>
       <offer sku="УТ-00000286">
         <name>Труборез по металлопластиковым и пластиковым трубам Kraftool EXPERT до 42 мм 23381-42_z02</name>
         <vendor>KRAFTOOL</vendor>
@@ -21889,6 +21889,14 @@
         </pickup-options>
         <price>32900</price>
       </offer>
+      <offer sku="УТ-00053245">
+        <name>Угловая шлифмашина AGH 1000-125 ALTECO HEAVY DUTY, шт 76164</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>21900</price>
+      </offer>
       <offer sku="УТ-00053261">
         <name>Шлифмашина угловая (болгарка) ALTECO AG 800-125 80138</name>
         <vendor>ALTECO</vendor>
@@ -22840,6 +22848,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>116890</price>
+      </offer>
+      <offer sku="УТ-00058888">
+        <name>Стремянка односторонняя KRAUSE SEPRO S 5 ступ. 124197</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>92000</price>
       </offer>
       <offer sku="УТ-00058894">
         <name>Лестница-стремянка двухсторонняя деревянная KRAUSE STABILO 2х5 ступ. 170255</name>
@@ -25345,6 +25361,17 @@
         </pickup-options>
         <price>312000</price>
       </offer>
+      <offer sku="УТ-00072729">
+        <name>Санки детские Nika "ТИМКА 5 УНИВЕРСАЛ" Т5У/Б белый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111513593</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>28006</price>
+      </offer>
       <offer sku="УТ-00072735">
         <name>Сушилка напольная Nika СБ4/Б белый</name>
         <vendor>Nika</vendor>
@@ -27145,6 +27172,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7800</price>
+      </offer>
+      <offer sku="УТ-00091603">
+        <name>Молоток-гвоздодер BOSCH 225 г 1600A02ZA3</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423254402</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5300</price>
       </offer>
       <offer sku="УТ-00091605">
         <name>Зубило каменное плоское BOSCH 22 мм 1600A02ZA5</name>

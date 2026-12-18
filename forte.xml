@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-18 06:14">
+<fm_catalog date="2026-12-18 06:44">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -28016,14 +28016,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8600</price>
-      </offer>
-      <offer sku="УТ-00100529">
-        <name>Термоклеящий пистолет 11.2мм, 45Вт, с кнопкой вкл/выкл. TT401116</name>
-        <vendor>Total</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11000</price>
       </offer>
       <offer sku="УТ-00100683">
         <name>Колесо большегрузное TOR 46х100 мм, резина на ось (F) 1027160</name>

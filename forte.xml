@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-23 10:30">
+<fm_catalog date="2026-12-23 10:59">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21764,17 +21764,6 @@
         </pickup-options>
         <price>15400</price>
       </offer>
-      <offer sku="УТ-00052885">
-        <name>Сумка для переноски бензопилы STIHL 00008810508</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711258979</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>30900</price>
-      </offer>
       <offer sku="УТ-00052918">
         <name>Корпус вентилятора с пусковым устройством STIHL 11480802108</name>
         <vendor>STIHL</vendor>
@@ -22802,17 +22791,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9990</price>
-      </offer>
-      <offer sku="УТ-00058676">
-        <name>Нож 110/125 см 61707020110</name>
-        <vendor>STIHL</vendor>
-        <barcodes>
-          <barcode>795711391621</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>14080</price>
       </offer>
       <offer sku="УТ-00058679">
         <name>Отрезной круг Standard for Metal 180x1,6мм ECO, прямой</name>
@@ -25660,14 +25638,6 @@
         </pickup-options>
         <price>173000</price>
       </offer>
-      <offer sku="УТ-00075820">
-        <name>Штанга 25,4 мм 00007107102</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>84300</price>
-      </offer>
       <offer sku="УТ-00076084">
         <name>Домкрат механический (ромб) 2т 105-420мм STARTUL AUTO (ST8021-02)</name>
         <vendor>Startul</vendor>
@@ -25791,14 +25761,6 @@
         </pickup-options>
         <price>1210</price>
       </offer>
-      <offer sku="УТ-00081661">
-        <name>Нож слева Stihl 61707020100</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21560</price>
-      </offer>
       <offer sku="УТ-00081662">
         <name>Нож слева Stihl 61707020130</name>
         <vendor>STIHL</vendor>
@@ -25806,14 +25768,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>31200</price>
-      </offer>
-      <offer sku="УТ-00081666">
-        <name>Нож справа Stihl 61707020105</name>
-        <vendor>STIHL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21560</price>
       </offer>
       <offer sku="УТ-00081867">
         <name>Пистолет-распылитель с манометром Stihl 42555009106</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-23 10:01">
+<fm_catalog date="2026-12-23 10:30">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4966,6 +4966,18 @@
         </pickup-options>
         <price>6990</price>
       </offer>
+      <offer sku="00000003457">
+        <name>STAYER ножницы угловые для пластмассовых и резиновых профилей</name>
+        <vendor>STAYER</vendor>
+        <barcodes>
+          <barcode>4034229038298</barcode>
+          <barcode>4606373118296</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6776</price>
+      </offer>
       <offer sku="00000003497">
         <name>Мотоблок бензиновый Steher 212 см3 GT-300</name>
         <vendor>STEHER</vendor>
@@ -7986,6 +7998,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7439</price>
+      </offer>
+      <offer sku="00000015245">
+        <name>Рулетка геодезическая, 50 м х 12,5 мм, металлическая лента, открытый корпус// Matrix</name>
+        <vendor>Matrix</vendor>
+        <barcodes>
+          <barcode>4044996087498</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9418</price>
       </offer>
       <offer sku="00000015301">
         <name>Уровень алюминиевый, 600 мм, фрезерованный, 3 глазка, 2 эргономичные ручки// Matrix</name>

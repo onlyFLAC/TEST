@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-23 08:32">
+<fm_catalog date="2026-12-23 09:02">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22821,14 +22821,6 @@
         </pickup-options>
         <price>116890</price>
       </offer>
-      <offer sku="УТ-00058888">
-        <name>Стремянка односторонняя KRAUSE SEPRO S 5 ступ. 124197</name>
-        <vendor>Krause</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>92000</price>
-      </offer>
       <offer sku="УТ-00058894">
         <name>Лестница-стремянка двухсторонняя деревянная KRAUSE STABILO 2х5 ступ. 170255</name>
         <vendor>Krause</vendor>
@@ -22973,6 +22965,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13990</price>
+      </offer>
+      <offer sku="УТ-00059638">
+        <name>Комплект детской мебели Nika КА2/СН сиреневый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111534666</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15031</price>
       </offer>
       <offer sku="УТ-00059643">
         <name>Доска знаний-мольберт двусторонний Nika М2S/1 белый</name>

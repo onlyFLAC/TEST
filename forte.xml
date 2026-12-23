@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-23 06:35">
+<fm_catalog date="2026-12-23 07:05">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -13994,17 +13994,6 @@
         </pickup-options>
         <price>6071</price>
       </offer>
-      <offer sku="00000036305">
-        <name>Набор сверл по металлу BOSCH 3.5 мм 10 шт. 2608585879</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140521147</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6790</price>
-      </offer>
       <offer sku="00000036306">
         <name>Набор сверл по металлу BOSCH 4 мм 10 шт. 2608585880</name>
         <vendor>BOSCH</vendor>
@@ -14015,28 +14004,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6718</price>
-      </offer>
-      <offer sku="00000036308">
-        <name>Набор сверл по металлу BOSCH 4.2 мм 10 шт. 2608585882</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140521178</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8890</price>
-      </offer>
-      <offer sku="00000036309">
-        <name>Набор сверл по металлу BOSCH 4.5 мм 10 шт. 2608585883</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140521185</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9390</price>
       </offer>
       <offer sku="00000036318">
         <name>Набор сверл по металлу BOSCH 7 мм 10 шт. 2608585892</name>

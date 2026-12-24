@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-24 18:35">
+<fm_catalog date="2026-12-24 19:04">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5304,17 +5304,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>195890</price>
-      </offer>
-      <offer sku="00000004671">
-        <name>ЗУБР ЗПТК-255-1800 пила торцовочная комбинированная, d 250 х 30 мм, 1800 Вт</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373119484</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>142810</price>
       </offer>
       <offer sku="00000004802">
         <name>Кувалда ЗУБР 1.5 кг 2010-15_z01</name>

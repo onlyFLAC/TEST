@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-24 08:01">
+<fm_catalog date="2026-12-24 08:30">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -6661,17 +6661,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>5640</price>
-      </offer>
-      <offer sku="00000009017">
-        <name>Паяльник STAYER "MASTER" 55310-100</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229204167</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6790</price>
       </offer>
       <offer sku="00000009020">
         <name>Паяльник с деревянной рукояткой и долговечным жалом, STAYER "MASTER" MAXTerm, 55311-150, 150 Вт, клин</name>

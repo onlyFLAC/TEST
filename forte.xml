@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-24 11:27">
+<fm_catalog date="2026-12-24 11:56">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1208,7 +1208,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>33870</price>
+        <price>29995</price>
       </offer>
       <offer sku="УТ-00011119">
         <name>Набор кровельных саморезов АМЗ 5.5х40 мм 100 шт. 400 г</name>
@@ -7810,7 +7810,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>73866</price>
+        <price>67800</price>
       </offer>
       <offer sku="00000014296">
         <name>Бетоносмеситель Denzel B-200 95424</name>
@@ -8065,6 +8065,17 @@
         </pickup-options>
         <price>315</price>
       </offer>
+      <offer sku="00000015842">
+        <name>Хомуты, 150 х 2,5 мм, пластиковые, черные, 100 шт.// Сибртех</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4044996109497</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>890</price>
+      </offer>
       <offer sku="00000015916">
         <name>Набор металлических хомутов Сибртех 16-27 мм 100 шт. 47558</name>
         <vendor>Сибртех</vendor>
@@ -8197,6 +8208,18 @@
         </pickup-options>
         <price>8480</price>
       </offer>
+      <offer sku="00000016485">
+        <name>Поддон для сбора масла, 8 л // Stels</name>
+        <vendor>STELS</vendor>
+        <barcodes>
+          <barcode>4044996030432</barcode>
+          <barcode>4606800050670</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4979</price>
+      </offer>
       <offer sku="00000016510">
         <name>Провода стартовые, 200 А, 2,3 м, сумка на молнии// Stels</name>
         <vendor>STELS</vendor>
@@ -8207,6 +8230,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6440</price>
+      </offer>
+      <offer sku="00000016537">
+        <name>Трос буксировочный 7 тонн, 2 крюка, сумка на молнии, Россия // Stels</name>
+        <vendor>STELS</vendor>
+        <barcodes>
+          <barcode>4606800046390</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3094</price>
       </offer>
       <offer sku="00000016544">
         <name>Органайзер автомобильный на спинку сиденья // Stels</name>
@@ -8320,6 +8354,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2173</price>
+      </offer>
+      <offer sku="00000016779">
+        <name>Лопата снеговая без черенка Сибртех 330х365 мм 61536</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4044996063782</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>3970</price>
       </offer>
       <offer sku="00000016790">
         <name>Лопата снеговая Сибртех 360х405х1550 мм 61574</name>
@@ -8565,6 +8610,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>697</price>
+      </offer>
+      <offer sku="00000017833">
+        <name>Рукавицы специальные двунитка, огнеупорные, утеплённые, ватин, 2 размер, Россия// Сибртех</name>
+        <vendor>Сибртех</vendor>
+        <barcodes>
+          <barcode>4606800046369</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1612</price>
       </offer>
       <offer sku="00000017837">
         <name>Рукавицы специальные Сибртех 68156</name>
@@ -8853,6 +8909,18 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3890</price>
+      </offer>
+      <offer sku="00000019967">
+        <name>Круг шлифовальный, 125 х 16 х 12,7 мм, 63С, F60, K (Луга)// Россия</name>
+        <vendor>Россия</vendor>
+        <barcodes>
+          <barcode>4603347370940</barcode>
+          <barcode>4603347506479</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2990</price>
       </offer>
       <offer sku="00000019971">
         <name>Диск шлифовальный LUGAABRASIV 25A F60 150х20х12.7 мм 73479</name>
@@ -15569,17 +15637,6 @@
         </pickup-options>
         <price>72000</price>
       </offer>
-      <offer sku="00000041722">
-        <name>Штроборез Фиолент Б3-40 1600 Вт ИДФР298416003</name>
-        <vendor>Фиолент</vendor>
-        <barcodes>
-          <barcode>4670016120021</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>78400</price>
-      </offer>
       <offer sku="00000041752">
         <name>Лобзик электрический Фиолент ПМ З-650Э ИДФР298256004</name>
         <vendor>Фиолент</vendor>
@@ -18870,7 +18927,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>56005</price>
+        <price>57955</price>
       </offer>
       <offer sku="00000074432">
         <name>Ключ динамометрический щелчкового типа 28-210Нм 1/2''(Тайвань),в пластиковом футляре</name>

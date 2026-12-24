@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-24 09:58">
+<fm_catalog date="2026-12-24 10:28">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -811,6 +811,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>21690</price>
+      </offer>
+      <offer sku="УТ-00006423">
+        <name>Опорные насадки боковины (пара) KRAUSE MONTO 2К, 40х20 мм 214614</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7000</price>
       </offer>
       <offer sku="УТ-00006504">
         <name>Кусторез электрический Bosch UniversalHedgeCut 60 06008C0703</name>
@@ -20481,17 +20489,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12500</price>
-      </offer>
-      <offer sku="УТ-00040682">
-        <name>Стремянка Nika 5 ступ. СМ5 оранжевый</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075830707</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>16828</price>
       </offer>
       <offer sku="УТ-00040683">
         <name>Стремянка Nika 6 ступ. СМ6 оранжевый</name>

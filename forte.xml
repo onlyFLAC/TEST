@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-24 19:33">
+<fm_catalog date="2026-12-24 20:03">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -14146,17 +14146,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3999</price>
-      </offer>
-      <offer sku="00000036353">
-        <name>Сверло по металлу BOSCH 6.5 мм 2608585927</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140521628</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1390</price>
       </offer>
       <offer sku="00000036355">
         <name>Сверло по металлу BOSCH 7 мм 2608585929</name>

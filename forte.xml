@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-24 20:32">
+<fm_catalog date="2026-12-24 21:01">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23618,17 +23618,6 @@
         </pickup-options>
         <price>6310</price>
       </offer>
-      <offer sku="УТ-00060245">
-        <name>Смеситель для кухни Frap оружейная сталь F4462-9</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477625770</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>24190</price>
-      </offer>
       <offer sku="УТ-00060266">
         <name>Смеситель Frap под фильтр F4374-5 с гибким изливом хром, серый</name>
         <vendor>Frap</vendor>
@@ -24384,17 +24373,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11720</price>
-      </offer>
-      <offer sku="УТ-00063824">
-        <name>Набор инструмента расширенный BOSCH 52 предмета 1600A02BY7</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952643373</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>73280</price>
       </offer>
       <offer sku="УТ-00063825">
         <name>Набор торцевых головок 1/4" BOSCH 34 предмета 1600A02BY1</name>

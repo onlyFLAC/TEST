@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 08:14">
+<fm_catalog date="2026-12-25 08:43">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2799,14 +2799,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6689</price>
-      </offer>
-      <offer sku="УТ-00025651">
-        <name>Топор, 1000 г, кованый, буковое топорище// Denzel</name>
-        <vendor>Denzel</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8879</price>
       </offer>
       <offer sku="УТ-00025716">
         <name>Распылитель, 8 режимов// Palisad</name>

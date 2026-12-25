@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 17:58">
+<fm_catalog date="2026-12-25 18:28">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11983,17 +11983,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14010</price>
-      </offer>
-      <offer sku="00000032809">
-        <name>Набор бит и сверл Bosch X-Line 34 шт. 2607010608</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140563147</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8690</price>
       </offer>
       <offer sku="00000032810">
         <name>Набор сверл и насадок-бит Bosch X-Line Classic 54 шт. 2607010610</name>

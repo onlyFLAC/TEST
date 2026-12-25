@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 09:12">
+<fm_catalog date="2026-12-25 09:41">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -9866,17 +9866,6 @@
         </pickup-options>
         <price>33990</price>
       </offer>
-      <offer sku="00000023859">
-        <name>Шлифмашина угловая (болгарка) CROWN CT13034</name>
-        <vendor>CROWN</vendor>
-        <barcodes>
-          <barcode>7640186249652</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>25700</price>
-      </offer>
       <offer sku="00000023865">
         <name>Машина шлифовальная угловая (болгарка) CROWN CT13290</name>
         <vendor>CROWN</vendor>
@@ -11061,17 +11050,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4470</price>
-      </offer>
-      <offer sku="00000032301">
-        <name>Кейс для инструментов BOSCH SystemBox S 1600A016CT</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140951883</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12800</price>
       </offer>
       <offer sku="00000032334">
         <name>Гайковерт импульсный GDR 120-Li без ЗУ И АКБ (50283210) Bosch</name>

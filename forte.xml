@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 14:04">
+<fm_catalog date="2026-12-25 14:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -8902,18 +8902,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2990</price>
-      </offer>
-      <offer sku="00000019971">
-        <name>Диск шлифовальный LUGAABRASIV 25A F60 150х20х12.7 мм 73479</name>
-        <vendor>LUGAABRASIV</vendor>
-        <barcodes>
-          <barcode>4603347066850</barcode>
-          <barcode>4603347067062</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3360</price>
       </offer>
       <offer sku="00000020001">
         <name>Диск отрезной по металлу LUGAABRASIV 150х22.2 мм 73664</name>

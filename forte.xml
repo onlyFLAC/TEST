@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 12:36">
+<fm_catalog date="2026-12-25 13:06">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -18153,6 +18153,17 @@
         </pickup-options>
         <price>13230</price>
       </offer>
+      <offer sku="00000070833">
+        <name>Заточной набор 325" Stihl</name>
+        <vendor>STIHL</vendor>
+        <barcodes>
+          <barcode>795711087524</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12870</price>
+      </offer>
       <offer sku="00000070866">
         <name>Косильная головка AutoCut 3-2, 2,0 мм. (Для FSA 57, FSE 52) Stihl</name>
         <vendor>STIHL</vendor>
@@ -18190,6 +18201,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>900</price>
+      </offer>
+      <offer sku="00000071085">
+        <name>Перчатки рабочие STIHL FUNCTION Universal 00886111410</name>
+        <vendor>STIHL</vendor>
+        <barcodes>
+          <barcode>886661916054</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4070</price>
       </offer>
       <offer sku="00000071175">
         <name>Пила дисковая, 90°-85 мм, диск 235 мм, 2200 Вт, ЗУБР</name>

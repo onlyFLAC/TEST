@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 17:29">
+<fm_catalog date="2026-12-25 17:58">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2096,6 +2096,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37800</price>
+      </offer>
+      <offer sku="УТ-00019960">
+        <name>Тепловентилятор Ресанта ТВС-2000 67/2/11</name>
+        <vendor>Ресанта</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7790</price>
       </offer>
       <offer sku="УТ-00019980">
         <name>Этажерка с мягким сиденьем Nika "ЛЮКС" ЭТЛ6/БЖ бежевый</name>

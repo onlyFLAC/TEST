@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 16:31">
+<fm_catalog date="2026-12-25 17:00">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -26951,14 +26951,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9440</price>
-      </offer>
-      <offer sku="УТ-00091612">
-        <name>Пила японская BOSCH Kataba 270 мм 1600A02ZB6</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10740</price>
       </offer>
       <offer sku="УТ-00091614">
         <name>Полотно пильное для японской пилы BOSCH Kataba/Dozuki 270 мм 1600A02ZB8</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-25 14:34">
+<fm_catalog date="2026-12-25 15:03">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4100,14 +4100,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37700</price>
-      </offer>
-      <offer sku="УТ-00028675">
-        <name>Электропечь SHIVAKI MD 4218 E серый/черный</name>
-        <vendor>Shivaki</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>39990</price>
       </offer>
       <offer sku="УТ-00028791">
         <name>Вешалка настенная ЗМИ "ТОРОНТО 5" ВНТ5Б белая</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 16:03">
+<fm_catalog date="2026-12-26 16:32">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4430,17 +4430,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>312490</price>
-      </offer>
-      <offer sku="00000000711">
-        <name>Лобзик электрический ВИХРЬ ЛЭ-55</name>
-        <vendor>Вихрь</vendor>
-        <barcodes>
-          <barcode>4606059018018</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12690</price>
       </offer>
       <offer sku="00000000742">
         <name>Термопистолет ВИХРЬ ТП-2000М</name>

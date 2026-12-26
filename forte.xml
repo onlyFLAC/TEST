@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 15:04">
+<fm_catalog date="2026-12-26 15:33">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -16859,17 +16859,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>98020</price>
-      </offer>
-      <offer sku="00000059364">
-        <name>Аккумулятор для инструментов BOSCH ProCore 18 V 5.5 Aч 1600A02149</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952560076</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>78670</price>
       </offer>
       <offer sku="00000059370">
         <name>Шлифмашина эксцентриковая электрическая BOSCH GEX 34-150 0601372800</name>

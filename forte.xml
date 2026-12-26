@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 19:27">
+<fm_catalog date="2026-12-26 19:57">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -16256,17 +16256,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>88550</price>
-      </offer>
-      <offer sku="00000057534">
-        <name>Пила дисковая аккумуляторная Bosch GKS 12V-26 0615990M41</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952592305</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>108590</price>
       </offer>
       <offer sku="00000057792">
         <name>Кувалда PATRIOT SHF-6,0 350001260</name>

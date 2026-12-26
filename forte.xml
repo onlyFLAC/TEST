@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 10:09">
+<fm_catalog date="2026-12-26 10:39">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11039,6 +11039,17 @@
         </pickup-options>
         <price>4470</price>
       </offer>
+      <offer sku="00000032301">
+        <name>Кейс для инструментов BOSCH SystemBox S 1600A016CT</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140951883</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12800</price>
+      </offer>
       <offer sku="00000032334">
         <name>Гайковерт импульсный GDR 120-Li без ЗУ И АКБ (50283210) Bosch</name>
         <vendor>BOSCH</vendor>
@@ -11356,6 +11367,17 @@
         </pickup-options>
         <price>70300</price>
       </offer>
+      <offer sku="00000032515">
+        <name>Лобзик сетевой Bosch GST 150 BCE</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140463560</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>155420</price>
+      </offer>
       <offer sku="00000032519">
         <name>Лобзик электрический BOSCH PST 700 E 06033A0020</name>
         <vendor>BOSCH</vendor>
@@ -11476,6 +11498,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>16006</price>
+      </offer>
+      <offer sku="00000032563">
+        <name>Набор буров Bosch SDS+ 6-12х160 мм 2608579120</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>6949509230065</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4090</price>
       </offer>
       <offer sku="00000032567">
         <name>Набор шестигранных ключей Bosch 4 шт. 2609255904</name>
@@ -11872,6 +11905,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>20885</price>
+      </offer>
+      <offer sku="00000032746">
+        <name>Диск пильный по металлу BOSCH ECO AL T64 210x30 мм 2608644391</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140891127</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11353</price>
       </offer>
       <offer sku="00000032754">
         <name>Пильный диск OP WO H 230*30-48</name>
@@ -14615,6 +14659,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3572</price>
+      </offer>
+      <offer sku="00000038686">
+        <name>Ударные биты PH2 (8шт)</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140851206</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4157</price>
       </offer>
       <offer sku="00000038716">
         <name>Ящик для оснастки BOSCH размер L 2608522363</name>
@@ -19803,6 +19858,17 @@
         </pickup-options>
         <price>15900</price>
       </offer>
+      <offer sku="УТ-00001331">
+        <name>Комплект угольных щеток BOSCH 1607000CZ1</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4059952058702</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4999</price>
+      </offer>
       <offer sku="УТ-00001335">
         <name>Коробка редуктора BOSCH 1600A00P8Z</name>
         <vendor>BOSCH</vendor>
@@ -20764,6 +20830,17 @@
         </pickup-options>
         <price>81710</price>
       </offer>
+      <offer sku="УТ-00044387">
+        <name>Шлифмашина эксцентриковая ALTECO EX 400-125 E 66548</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870244612477</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17790</price>
+      </offer>
       <offer sku="УТ-00044464">
         <name>Сверло по металлу Cutop EXPERT , 10х133 мм (5шт) Cutop 53-458, шт</name>
         <vendor>Cutop</vendor>
@@ -21028,6 +21105,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>99990</price>
+      </offer>
+      <offer sku="УТ-00047882">
+        <name>Компрессор безмаслянный ALTECO ACO 30L 63424</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870244611609</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>70000</price>
       </offer>
       <offer sku="УТ-00047894">
         <name>Мойка высокого давления электрическая ALTECO CPW 140-8 Home &amp; Car 66882</name>
@@ -21720,6 +21808,14 @@
         </pickup-options>
         <price>712</price>
       </offer>
+      <offer sku="УТ-00053215">
+        <name>Бензопила GCS 52-45 ALTECO, шт 80608</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>38900</price>
+      </offer>
       <offer sku="УТ-00053232">
         <name>Дрель-шуруповерт аккумуляторная ALTECO CID 21-35 71402</name>
         <vendor>ALTECO</vendor>
@@ -22105,6 +22201,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>59990</price>
+      </offer>
+      <offer sku="УТ-00055539">
+        <name>Дрель ударная DP 550-13 ALTECO 79166</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870244618400</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13900</price>
       </offer>
       <offer sku="УТ-00055543">
         <name>Насадка пылеуловитель для пылесоса ADE 132 ALTECO 82335</name>
@@ -27499,6 +27606,17 @@
         </pickup-options>
         <price>24530</price>
       </offer>
+      <offer sku="УТ-00095267">
+        <name>Мультитул BOSCH 16-в-1 1600A02Z98</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>4053423254082</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12030</price>
+      </offer>
       <offer sku="УТ-00095668">
         <name>Насос центробежный ALTECO CHF 1500-50 CB</name>
         <vendor>ALTECO</vendor>
@@ -27993,6 +28111,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>54900</price>
+      </offer>
+      <offer sku="УТ-00104280">
+        <name>Шлифмашина угловая (болгарка) сетевая Dong Cheng 125 мм DSM21-125E</name>
+        <vendor>Dong Cheng</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19900</price>
       </offer>
       <offer sku="УТ-00104285">
         <name>Вешалка настенная ЗМИ "РОНДИК 3" ВНСР3 черный</name>

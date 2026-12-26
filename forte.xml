@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-27 00:49">
+<fm_catalog date="2026-12-27 01:18">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7667,17 +7667,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>15390</price>
-      </offer>
-      <offer sku="00000013177">
-        <name>Ключ комбинированный Gross 12 мм 15131</name>
-        <vendor>Gross</vendor>
-        <barcodes>
-          <barcode>4044996052311</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>845</price>
       </offer>
       <offer sku="00000013214">
         <name>Набор ключей комбинированных 6-32 мм, 20 шт., CrV, полированный хром// Matrix</name>

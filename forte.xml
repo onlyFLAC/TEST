@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 10:39">
+<fm_catalog date="2026-12-26 11:08">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1567,6 +1567,14 @@
         </pickup-options>
         <price>2173</price>
       </offer>
+      <offer sku="УТ-00013813">
+        <name>GRINDA EXPERT 5, 1/2", 15 м, 35 атм, пятислойный, плетёное армирование, поливочный шланг, PROLine (429007-1/2-15) 429007-1/2-15</name>
+        <vendor>Grinda</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6890</price>
+      </offer>
       <offer sku="УТ-00014013">
         <name>ЗУБР Оптимальный рез 190 x 30/20мм 40Т, диск пильный по дереву 36912-190-30-40_z01</name>
         <vendor>ЗУБР</vendor>
@@ -1795,6 +1803,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>990</price>
+      </offer>
+      <offer sku="УТ-00015441">
+        <name>Фрезер кромочный ЗУБР ФПК-750Н</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373362187</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>73430</price>
       </offer>
       <offer sku="УТ-00015474">
         <name>STEHER для пистолета G-180, 15 м, шланг для прочистки труб (75414-180-15)</name>
@@ -5643,6 +5662,17 @@
         </pickup-options>
         <price>33200</price>
       </offer>
+      <offer sku="00000006248">
+        <name>ЗУБР ПТ-500 тачка с П-образной ручкой, строительная двухколесная, 260 кг</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373378713</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>48310</price>
+      </offer>
       <offer sku="00000006259">
         <name>ЗУБР сверло алмазное по керамограниту, вакуумное спекание алмазов, d=6 мм, хвостовик HEX 1/4", Профессионал</name>
         <vendor>ЗУБР</vendor>
@@ -5760,6 +5790,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>790</price>
+      </offer>
+      <offer sku="00000006421">
+        <name>Шлифмашина угловая (болгарка) ЗУБР УШМ-115-800 М3</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373204333</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15849</price>
       </offer>
       <offer sku="00000006505">
         <name>ЗУБР Шланг напорно-всасывающий со спиралью ПВХ, 10 атм, 25мм х 15м</name>
@@ -7182,6 +7223,17 @@
         </pickup-options>
         <price>11090</price>
       </offer>
+      <offer sku="00000010273">
+        <name>Лопата снеговая без черенка Сибин 385 мм 421832</name>
+        <vendor>Сибин</vendor>
+        <barcodes>
+          <barcode>4606373292903</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2360</price>
+      </offer>
       <offer sku="00000010276">
         <name>Лопата снеговая Сибин ЛПА-410 421845</name>
         <vendor>Сибин</vendor>
@@ -7296,6 +7348,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4234</price>
+      </offer>
+      <offer sku="00000010997">
+        <name>Фен строительный ЗУБР ФТ-1600</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373206290</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12590</price>
       </offer>
       <offer sku="00000011025">
         <name>Фумлента ЗУБР 12 мм 15 м 12373-12-025</name>
@@ -16322,6 +16385,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13600</price>
+      </offer>
+      <offer sku="00000058908">
+        <name>Пила сабельная аккумуляторная ЗУБР СПЛ-125 без АКБ</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373395512</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17190</price>
       </offer>
       <offer sku="00000058925">
         <name>Набор тряпочных фильтр-мешков для пылесоса STIHL SE122/122E 5 шт. 49015009007</name>
@@ -27413,6 +27487,14 @@
         </pickup-options>
         <price>16390</price>
       </offer>
+      <offer sku="УТ-00093428">
+        <name>KRAFTOOL Electrо 76 мм, магнитный уровень (34786)</name>
+        <vendor>KRAFTOOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7730</price>
+      </offer>
       <offer sku="УТ-00093438">
         <name>KRAFTOOL 25 мм, 5 шт, сегментированные лезвия (09602-25-S5)</name>
         <vendor>KRAFTOOL</vendor>
@@ -27442,6 +27524,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4110</price>
+      </offer>
+      <offer sku="УТ-00093565">
+        <name>KRAFTOOL EXTREM 4-in-1 310 мл, антикапельная система, регулировка силы давления, усиленный скелетный поворотный пистолет для герметика (06676)</name>
+        <vendor>KRAFTOOL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9470</price>
       </offer>
       <offer sku="УТ-00093596">
         <name>GRINDA AMBER, M (8), садовые перчатки из искусственной кожи с усиленным наладонником и кончиками пальцев, PRO Line (1139-M)</name>

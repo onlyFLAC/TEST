@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 11:08">
+<fm_catalog date="2026-12-26 11:38">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7734,6 +7734,17 @@
         </pickup-options>
         <price>1628</price>
       </offer>
+      <offer sku="00000013700">
+        <name>Бокорезы Sparta Mini, 130 мм, никелированные, авторазжим 17824</name>
+        <vendor>Sparta</vendor>
+        <barcodes>
+          <barcode>4044996036250</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>1680</price>
+      </offer>
       <offer sku="00000013771">
         <name>Тиски, 75 мм, крепление для стола// Sparta красный</name>
         <vendor>Sparta</vendor>
@@ -10332,6 +10343,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>30252</price>
+      </offer>
+      <offer sku="00000025385">
+        <name>Вешалка напольная Nika "КОМФОРТ 5" ВК5/Ч черный</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075838437</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9800</price>
       </offer>
       <offer sku="00000025386">
         <name>Вешалка настенная Nika ВП8М/Ч черный</name>
@@ -26088,6 +26110,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>329690</price>
+      </offer>
+      <offer sku="УТ-00087588">
+        <name>Снегоуборщик электрический HYUNDAI S 500</name>
+        <vendor>HYUNDAI</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>109590</price>
       </offer>
       <offer sku="УТ-00087646">
         <name>Полотенцесушитель электрический I-образный Profset T1 1 секция</name>

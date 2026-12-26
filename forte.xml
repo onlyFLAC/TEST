@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 14:05">
+<fm_catalog date="2026-12-26 14:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2055,6 +2055,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24100</price>
+      </offer>
+      <offer sku="УТ-00018746">
+        <name>Банкетка ЗМИ ''Торонто 23S'' Черный цвет сиденья горчичный</name>
+        <vendor>ЗМИ</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>24566</price>
       </offer>
       <offer sku="УТ-00018764">
         <name>Громкоговоритель потолочный AUDAC CENA506/B</name>
@@ -4433,17 +4441,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12690</price>
-      </offer>
-      <offer sku="00000000712">
-        <name>Лобзик ВИХРЬ ЛЭ-55Б</name>
-        <vendor>Вихрь</vendor>
-        <barcodes>
-          <barcode>4606059027164</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11990</price>
       </offer>
       <offer sku="00000000742">
         <name>Термопистолет ВИХРЬ ТП-2000М</name>
@@ -21343,7 +21340,7 @@
         <price>15418</price>
       </offer>
       <offer sku="УТ-00048469">
-        <name>AC-15A - Механический пистолет с эл.счетчиком для бензина и ДТ, 1" BSP (F),120 л/мин</name>
+        <name>Пистолет заправочный Petropump AC-15A PP740001</name>
         <vendor>Petropump</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -21359,7 +21356,7 @@
         <price>5030</price>
       </offer>
       <offer sku="УТ-00048476">
-        <name>AC-TM-1 - турбинный счетчик для ДТ и керосина, 1" BSP (F)</name>
+        <name>Счетчик турбинный Petropump AC-TM-1 PP820001</name>
         <vendor>Petropump</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -22645,14 +22642,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>132800</price>
-      </offer>
-      <offer sku="УТ-00056637">
-        <name>Сирена пьезоэлектрическая Pandora PS-330</name>
-        <vendor>Pandora</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7500</price>
       </offer>
       <offer sku="УТ-00056639">
         <name>Видеорегистратор SilverStone F-1 INTEGRAL 2.0 Wi-Fi</name>

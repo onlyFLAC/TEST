@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 12:07">
+<fm_catalog date="2026-12-26 12:36">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5400,17 +5400,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12300</price>
-      </offer>
-      <offer sku="00000005061">
-        <name>Домкрат бутылочный гидравлический ЗУБР "ПРОФЕССИОНАЛ" T50 4 т 43060-4_z01</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373275418</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10820</price>
       </offer>
       <offer sku="00000005128">
         <name>Набор метчиков и плашек ЗУБР 65 шт. 28118-H65_z01</name>

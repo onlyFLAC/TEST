@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 09:40">
+<fm_catalog date="2026-12-26 10:09">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2655,6 +2655,17 @@
         </pickup-options>
         <price>4990</price>
       </offer>
+      <offer sku="УТ-00024705">
+        <name>Пылесос строительный DENZEL RVC20 28202</name>
+        <vendor>Denzel</vendor>
+        <barcodes>
+          <barcode>4044996234830</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>49970</price>
+      </offer>
       <offer sku="УТ-00024706">
         <name>Пылесос строительный Denzel RVC30 28203</name>
         <vendor>Denzel</vendor>
@@ -4400,6 +4411,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>312490</price>
+      </offer>
+      <offer sku="00000000711">
+        <name>Лобзик электрический ВИХРЬ ЛЭ-55</name>
+        <vendor>Вихрь</vendor>
+        <barcodes>
+          <barcode>4606059018018</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12690</price>
       </offer>
       <offer sku="00000000712">
         <name>Лобзик ВИХРЬ ЛЭ-55Б</name>

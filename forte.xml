@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 05:17">
+<fm_catalog date="2026-12-26 05:47">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -6575,17 +6575,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1413</price>
-      </offer>
-      <offer sku="00000008788">
-        <name>Ножницы ЗУБР "Мастер" хозяйственные, двухкомпонентные ручки, 175мм</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373081675</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1590</price>
       </offer>
       <offer sku="00000008813">
         <name>Ножовка по дереву (пила) "МОЛНИЯ-5" 400 мм, 5 TPI, прямой крупный зуб, быстрый рез поперек волокон, для крупных и средних заготовок, ЗУБР</name>

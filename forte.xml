@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-26 18:58">
+<fm_catalog date="2026-12-26 19:27">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10321,17 +10321,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>30252</price>
-      </offer>
-      <offer sku="00000025385">
-        <name>Вешалка напольная Nika "КОМФОРТ 5" ВК5/Ч черный</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075838437</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9800</price>
       </offer>
       <offer sku="00000025386">
         <name>Вешалка настенная Nika ВП8М/Ч черный</name>

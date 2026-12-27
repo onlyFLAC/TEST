@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-27 15:26">
+<fm_catalog date="2026-12-27 15:55">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -15644,17 +15644,6 @@
         </pickup-options>
         <price>18451</price>
       </offer>
-      <offer sku="00000042340">
-        <name>Пушка тепловая электрическая ЗУБР ЗТП-М5-2000</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373293405</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13100</price>
-      </offer>
       <offer sku="00000042346">
         <name>Станок шлифовальный ЗУБР ЗШС-330</name>
         <vendor>ЗУБР</vendor>
@@ -25079,17 +25068,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>32335</price>
-      </offer>
-      <offer sku="УТ-00072609">
-        <name>Поясная сумка KNIPEX 00 19 72 XS LE</name>
-        <vendor>KNIPEX</vendor>
-        <barcodes>
-          <barcode>4003773087335</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9190</price>
       </offer>
       <offer sku="УТ-00072650">
         <name>Труборез для пластиковых труб KNIPEX 90 25 40</name>

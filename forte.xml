@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-27 11:32">
+<fm_catalog date="2026-12-27 12:01">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -25022,17 +25022,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>19300</price>
-      </offer>
-      <offer sku="УТ-00072510">
-        <name>Кусачки диагональные KNIPEX 74 01 180</name>
-        <vendor>KNIPEX</vendor>
-        <barcodes>
-          <barcode>4003773022008</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>21960</price>
       </offer>
       <offer sku="УТ-00072525">
         <name>Кусачки с мультикомпонентной ручкой KNIPEX 78 71 125 ESD</name>

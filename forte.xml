@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-27 21:17">
+<fm_catalog date="2026-12-27 21:46">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -6531,17 +6531,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7890</price>
-      </offer>
-      <offer sku="00000008686">
-        <name>Нож OLFA с выдвижным лезвием, с резиновыми накладками, 25мм</name>
-        <vendor>Olfa</vendor>
-        <barcodes>
-          <barcode>0091511200188</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>8820</price>
       </offer>
       <offer sku="00000008752">
         <name>Нож сапожный, 180 мм, ЗУБР</name>
@@ -20067,17 +20056,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>158290</price>
-      </offer>
-      <offer sku="УТ-00002266">
-        <name>Пила сабельная аккумуляторная Bosch GSA 185-LI Solo 06016C0020</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>4059952641171</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>105530</price>
       </offer>
       <offer sku="УТ-00002269">
         <name>Пила дисковая аккумуляторная Bosch GKM 18V-50 06016B8000 (без АКБ)</name>

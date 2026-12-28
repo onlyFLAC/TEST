@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-28 18:16">
+<fm_catalog date="2026-12-28 18:46">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -18588,17 +18588,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11690</price>
-      </offer>
-      <offer sku="00000071297">
-        <name>GRINDA 22 плоских зубца, 440х260х1500 мм, грабли садовые веерные, с деревянным черенком</name>
-        <vendor>Grinda</vendor>
-        <barcodes>
-          <barcode>4893925602765</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3980</price>
       </offer>
       <offer sku="00000071303">
         <name>GRINDA 14 витых зубьев, 444х95х1300 мм, грабли садовые, с деревянным черенком</name>

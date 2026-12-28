@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-28 11:25">
+<fm_catalog date="2026-12-28 11:55">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7463,7 +7463,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>690</price>
+        <price>290</price>
       </offer>
       <offer sku="00000012263">
         <name>Отвертка реверсивная с набором бит и торцевыми головками, 35 шт., CrV// Сибртех</name>
@@ -10719,6 +10719,17 @@
         </pickup-options>
         <price>27000</price>
       </offer>
+      <offer sku="00000031836">
+        <name>Стремянка односторонняя KRAUSE CORDA 5 ступ. 729</name>
+        <vendor>Krause</vendor>
+        <barcodes>
+          <barcode>4009199000729</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>44800</price>
+      </offer>
       <offer sku="00000031878">
         <name>Лестница трехсекционная KRAUSE TRIBILO 3x12 ступ. 120953</name>
         <vendor>Krause</vendor>
@@ -10742,6 +10753,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>39200</price>
+      </offer>
+      <offer sku="00000031905">
+        <name>Стремянка односторонняя KRAUSE SOLIDY 4 ступ. 126221</name>
+        <vendor>Krause</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>40900</price>
       </offer>
       <offer sku="00000031981">
         <name>Сейф VALBERG ASM-120 Т</name>
@@ -25469,6 +25488,14 @@
         </pickup-options>
         <price>7400</price>
       </offer>
+      <offer sku="УТ-00078800">
+        <name>Втулка Stihl 58057548400</name>
+        <vendor>STIHL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13630</price>
+      </offer>
       <offer sku="УТ-00079727">
         <name>Калибр контрольный Stihl 00008934105</name>
         <vendor>STIHL</vendor>
@@ -25476,6 +25503,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1210</price>
+      </offer>
+      <offer sku="УТ-00081072">
+        <name>Крышка зубчатого редуктора Stihl 43136410400</name>
+        <vendor>STIHL</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>24480</price>
       </offer>
       <offer sku="УТ-00081662">
         <name>Нож слева Stihl 61707020130</name>
@@ -27778,6 +27813,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8000</price>
+      </offer>
+      <offer sku="УТ-00103610">
+        <name>Автосигнализация SL E97 Lora ECO</name>
+        <vendor>Starline</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>99800</price>
       </offer>
       <offer sku="УТ-00103729">
         <name>Мобильный комплект для смазки 50:1 с тележкой, для бочек 15–20 кг</name>

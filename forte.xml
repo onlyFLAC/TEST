@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-28 20:43">
+<fm_catalog date="2026-12-28 21:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -14562,17 +14562,6 @@
         </pickup-options>
         <price>4853</price>
       </offer>
-      <offer sku="00000036860">
-        <name>Фреза карнизная BOSCH 3х8х11 мм 2608628344</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140358057</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5690</price>
-      </offer>
       <offer sku="00000036864">
         <name>Фреза для выборки ламината BOSCH 12.7/8 мм 2608628348</name>
         <vendor>BOSCH</vendor>
@@ -24151,14 +24140,6 @@
         </pickup-options>
         <price>19530</price>
       </offer>
-      <offer sku="УТ-00061350">
-        <name>Душевая стойка Frap F2487-9 оружейная сталь</name>
-        <vendor>Frap</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>96140</price>
-      </offer>
       <offer sku="УТ-00061367">
         <name>Смеситель Frap для кухни F4044-6 Черный</name>
         <vendor>Frap</vendor>
@@ -25792,17 +25773,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>850</price>
-      </offer>
-      <offer sku="УТ-00078022">
-        <name>Вешалка настенная Nika ВП6М/З золотистый</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4630111541350</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4450</price>
       </offer>
       <offer sku="УТ-00078025">
         <name>Стол журнальный Nika HHST2/3 ель умбра/черный</name>

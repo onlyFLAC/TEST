@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-28 15:20">
+<fm_catalog date="2026-12-28 15:50">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -23943,17 +23943,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>122640</price>
-      </offer>
-      <offer sku="УТ-00060367">
-        <name>Стойка душевая Frap хром F2471</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477626067</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>72940</price>
       </offer>
       <offer sku="УТ-00060369">
         <name>Душевая система Frap F2462-9 оружейная сталь</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 12:17">
+<fm_catalog date="2026-12-29 12:46">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1901,6 +1901,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>39450</price>
+      </offer>
+      <offer sku="УТ-00015623">
+        <name>Домкрат бутылочный гидравлический ЗУБР 5 т 43060-5-K_z01</name>
+        <vendor>ЗУБР</vendor>
+        <barcodes>
+          <barcode>4606373044281</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15480</price>
       </offer>
       <offer sku="УТ-00015624">
         <name>Домкрат бутылочный гидравлический ЗУБР 3 т 43060-3-K_z01</name>
@@ -4516,18 +4527,6 @@
         </pickup-options>
         <price>47390</price>
       </offer>
-      <offer sku="00000001766">
-        <name>Секатор с алюминиевыми рукоятками Grinda 210 мм G-11 8-423001_z02</name>
-        <vendor>Grinda</vendor>
-        <barcodes>
-          <barcode>4893925530129</barcode>
-          <barcode>4893925601966</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3309</price>
-      </offer>
       <offer sku="00000001769">
         <name>G-22 Секатор с двухкомпонентными рукоятками, плоскостной, 200 мм, GRINDA</name>
         <vendor>Grinda</vendor>
@@ -4802,14 +4801,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>45090</price>
-      </offer>
-      <offer sku="00000002237">
-        <name>Заклепочник Kraftool 31170-H6_z01</name>
-        <vendor>KRAFTOOL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12760</price>
       </offer>
       <offer sku="00000002240">
         <name>KRAFTOOL X-5F заклепочник с функцией FIX (удержание заклепки) в кейсе</name>
@@ -5655,17 +5646,6 @@
         </pickup-options>
         <price>9990</price>
       </offer>
-      <offer sku="00000005652">
-        <name>ЗУБР М20x2.5мм, плашка, сталь 9ХС, круглая ручная</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373052088</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3160</price>
-      </offer>
       <offer sku="00000005738">
         <name>Сверло по металлу ЗУБР 5.5х93 мм 29605-5.5</name>
         <vendor>ЗУБР</vendor>
@@ -6303,17 +6283,6 @@
         </pickup-options>
         <price>4800</price>
       </offer>
-      <offer sku="00000007637">
-        <name>Лезвие OLFA специальное, круговое, 28мм, 2шт</name>
-        <vendor>Olfa</vendor>
-        <barcodes>
-          <barcode>091511500417</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4990</price>
-      </offer>
       <offer sku="00000007682">
         <name>Леска для триммера КРУГ 2.0 мм 15 м ЗУБР</name>
         <vendor>ЗУБР</vendor>
@@ -6709,17 +6678,6 @@
         </pickup-options>
         <price>12815</price>
       </offer>
-      <offer sku="00000008547">
-        <name>Наколенники ЗУБР ЭКСПЕРТ влагостойкие</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373116773</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>10850</price>
-      </offer>
       <offer sku="00000008583">
         <name>Напильник ЗУБР "Профессионал" с напылением карбида вольфрама, плоский, 200мм</name>
         <vendor>ЗУБР</vendor>
@@ -6763,17 +6721,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7890</price>
-      </offer>
-      <offer sku="00000008706">
-        <name>Нож STAYER складной с деревянными вставками, средний</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229120313</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4536</price>
       </offer>
       <offer sku="00000008752">
         <name>Нож сапожный, 180 мм, ЗУБР</name>
@@ -7650,17 +7597,6 @@
         </pickup-options>
         <price>1380</price>
       </offer>
-      <offer sku="00000011490">
-        <name>Штроборез электрический ЗУБР ЗШ-П30-1400 ПСТ</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373121777</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>62890</price>
-      </offer>
       <offer sku="00000011499">
         <name>Щелочная батарейка 1.5 В, тип АА, 4 шт, ЗУБР Turbo</name>
         <vendor>ЗУБР</vendor>
@@ -7682,17 +7618,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2880</price>
-      </offer>
-      <offer sku="00000011618">
-        <name>Ящик для инструмента "НЕВА-12" пластиковый, ЗУБР</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373294587</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2989</price>
       </offer>
       <offer sku="00000011619">
         <name>Ящик для инструмента ЗУБР НЕВА-17 38323-17</name>
@@ -11331,6 +11256,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>390000</price>
+      </offer>
+      <offer sku="00000032029">
+        <name>Сейф FRS-36.EL</name>
+        <vendor>VALBERG</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>178249</price>
       </offer>
       <offer sku="00000032117">
         <name>Пила торцовочная, ЗУБР "МАСТЕР" d=210*30 мм, 1300 Вт, 5500 об/мин, лазер</name>
@@ -16178,17 +16111,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>22990</price>
-      </offer>
-      <offer sku="00000042324">
-        <name>Набор ЗУБР Стамески-долото "ЭКСПЕРТ" с деревянной ручкой, хромованадиевых, 6; 10; 12; 16; 20; 25мм,</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373031403</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>18451</price>
       </offer>
       <offer sku="00000042346">
         <name>Станок шлифовальный ЗУБР ЗШС-330</name>
@@ -22175,17 +22097,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>22736</price>
-      </offer>
-      <offer sku="УТ-00049951">
-        <name>Мини бокорезы ЗУБР "БУЛЬДОГ" 125 мм 22175-8-15_z01</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373117114</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2219</price>
       </offer>
       <offer sku="УТ-00050450">
         <name>Муфта Stihl 41481602000</name>

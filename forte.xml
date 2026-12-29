@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 14:45">
+<fm_catalog date="2026-12-29 15:14">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -7390,17 +7390,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>22180</price>
-      </offer>
-      <offer sku="00000010390">
-        <name>Одинарный пластмассовый стеклодомкрат STAYER MASTER MAXLift 5 кг 33718-0</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229177096</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1990</price>
       </offer>
       <offer sku="00000010653">
         <name>Торцовая головка KRAFTOOL "INDUSTRIE QUALITAT", Cr-V, FLANK, хромосатинированная, 1/2", 22 мм</name>
@@ -24572,17 +24561,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13251</price>
-      </offer>
-      <offer sku="УТ-00061481">
-        <name>Лестница-стремянка двусторонняя Nika ДЛС3</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075836570</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>13951</price>
       </offer>
       <offer sku="УТ-00061507">
         <name>Штроборез ЗУБР ЗШ-П30-1600 ПСТК</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 09:20">
+<fm_catalog date="2026-12-29 09:49">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1835,7 +1835,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>19500</price>
+        <price>17500</price>
       </offer>
       <offer sku="УТ-00015505">
         <name>ЗУБР для пистолета МИГ-280, 10 м, шланг высокого давления (70411-280-10)</name>

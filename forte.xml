@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 16:13">
+<fm_catalog date="2026-12-29 16:43">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2371,6 +2371,14 @@
         </pickup-options>
         <price>9000</price>
       </offer>
+      <offer sku="УТ-00022375">
+        <name>ШИНА 16'' 3/8 1.3 56DL 7T 1КЛ HSM HUSQVARNA</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13200</price>
+      </offer>
       <offer sku="УТ-00022389">
         <name>ШПРИЦ - МАСЛЕНКА ДЛЯ КОНСИСТЕНТНОЙ СМАЗКИ HUSQVARNA</name>
         <vendor>Husqvarna</vendor>
@@ -2433,6 +2441,17 @@
         </pickup-options>
         <price>13200</price>
       </offer>
+      <offer sku="УТ-00022460">
+        <name>Топор плотницкий 50см 1кг</name>
+        <vendor>Husqvarna</vendor>
+        <barcodes>
+          <barcode>7391883620717</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>57000</price>
+      </offer>
       <offer sku="УТ-00022468">
         <name>Топор-колун 80см 2,5кг</name>
         <vendor>Husqvarna</vendor>
@@ -2483,6 +2502,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>37000</price>
+      </offer>
+      <offer sku="УТ-00022528">
+        <name>Очки защитные Husqvarna Yellow X</name>
+        <vendor>Husqvarna</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11500</price>
       </offer>
       <offer sku="УТ-00022537">
         <name>ПЕРЧАТКИ HUSQVARNA FUNCTIONAL LIGHT Р.8</name>
@@ -2742,6 +2769,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2980</price>
+      </offer>
+      <offer sku="УТ-00025064">
+        <name>Щетка сметка со скребком, телескоп, поворотная голова, водосгон 950-1320 мм //Denzel</name>
+        <vendor>Denzel</vendor>
+        <barcodes>
+          <barcode>4044996239408</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8870</price>
       </offer>
       <offer sku="УТ-00025069">
         <name>Удлинитель шнека мотобура EXT-1000, длина 1000мм,соединение 20мм// Denzel</name>
@@ -20380,17 +20418,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2210</price>
-      </offer>
-      <offer sku="УТ-00001522">
-        <name>Лопата снеговая ЗУБР "АНГАРА" 52 см 39980</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373536953</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12251</price>
       </offer>
       <offer sku="УТ-00001524">
         <name>Шланг поливочный армированный Grinda PROLine FLEX 3 1/2" 15 м 429008-1/2-15</name>

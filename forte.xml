@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 21:36">
+<fm_catalog date="2026-12-29 22:05">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10228,17 +10228,6 @@
         </pickup-options>
         <price>50990</price>
       </offer>
-      <offer sku="00000023800">
-        <name>Перфоратор CROWN CT18102</name>
-        <vendor>CROWN</vendor>
-        <barcodes>
-          <barcode>7640372691968</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>51990</price>
-      </offer>
       <offer sku="00000023802">
         <name>Перфоратор Crown CT18116 SDS+(кейс)</name>
         <vendor>CROWN</vendor>
@@ -13785,17 +13774,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>1849</price>
-      </offer>
-      <offer sku="00000035260">
-        <name>Диск отрезной по камню Bosch 125х3 мм 2608603178</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140658621</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>890</price>
       </offer>
       <offer sku="00000035266">
         <name>Диск отрезной по нержавеющей стали BOSCH 125x22.2 мм 2608600549</name>

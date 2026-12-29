@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 12:46">
+<fm_catalog date="2026-12-29 13:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12571,7 +12571,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>47830</price>
+        <price>47790</price>
       </offer>
       <offer sku="00000032865">
         <name>Шлифмашина угловая (болгарка) электрическая BOSCH GWX 14-125 06017B7000</name>
@@ -22936,17 +22936,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6800</price>
-      </offer>
-      <offer sku="УТ-00056027">
-        <name>Сиденье в ванну раздвижное Nika СВ3</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4607075830875</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>6908</price>
       </offer>
       <offer sku="УТ-00056028">
         <name>Сиденье в ванну пластмассовое раздвижное Nika СВ5/Б белый</name>

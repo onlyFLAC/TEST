@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 14:15">
+<fm_catalog date="2026-12-29 14:45">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2066,17 +2066,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>24566</price>
-      </offer>
-      <offer sku="УТ-00018764">
-        <name>Громкоговоритель потолочный AUDAC CENA506/B</name>
-        <vendor>Audac</vendor>
-        <barcodes>
-          <barcode>5414795042292</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>19065</price>
       </offer>
       <offer sku="УТ-00019383">
         <name>Передатчик видео сигнала MAXON опциональный беспроводной MT-WX02T</name>
@@ -8914,17 +8903,6 @@
         </pickup-options>
         <price>697</price>
       </offer>
-      <offer sku="00000017833">
-        <name>Рукавицы специальные двунитка, огнеупорные, утеплённые, ватин, 2 размер, Россия// Сибртех</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4606800046369</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>1612</price>
-      </offer>
       <offer sku="00000017837">
         <name>Рукавицы специальные Сибртех 68156</name>
         <vendor>Сибртех</vendor>
@@ -10476,6 +10454,17 @@
         </pickup-options>
         <price>24900</price>
       </offer>
+      <offer sku="00000024821">
+        <name>Пила дисковая ALTECO CS 1200-185 L 31015</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870216454814</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>28900</price>
+      </offer>
       <offer sku="00000024831">
         <name>Шлифмашина эксцентриковая ALTECO EX 0910 (EX 480-125 E) 27462</name>
         <vendor>ALTECO</vendor>
@@ -10486,6 +10475,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>19580</price>
+      </offer>
+      <offer sku="00000024874">
+        <name>Станок точильный BG 150-125 ALTECO</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870216450489</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16900</price>
       </offer>
       <offer sku="00000024889">
         <name>Перфоратор электрический ALTECO RH 0215 Promo 27501</name>
@@ -22308,6 +22308,14 @@
         </pickup-options>
         <price>38900</price>
       </offer>
+      <offer sku="УТ-00053222">
+        <name>Аккумуляторная отвёртка угловая CSD 4V ALTECO, шт 67506</name>
+        <vendor>ALTECO</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13500</price>
+      </offer>
       <offer sku="УТ-00053232">
         <name>Дрель-шуруповерт аккумуляторная ALTECO CID 21-35 71402</name>
         <vendor>ALTECO</vendor>
@@ -28237,6 +28245,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>9200</price>
+      </offer>
+      <offer sku="УТ-00095826">
+        <name>Угловая шлифмашина AG 1600-150 EC ALTECO</name>
+        <vendor>ALTECO</vendor>
+        <barcodes>
+          <barcode>4870256641519</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>26900</price>
       </offer>
       <offer sku="УТ-00096158">
         <name>Лезвие для шпателя BIHUI 40 см, толщина 0.5 мм PTKB40-SB</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 13:45">
+<fm_catalog date="2026-12-29 14:15">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -2077,17 +2077,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>19065</price>
-      </offer>
-      <offer sku="УТ-00018768">
-        <name>Громкоговоритель потолочный AUDAC CENA710D/W</name>
-        <vendor>Audac</vendor>
-        <barcodes>
-          <barcode>5414795042797</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>22355</price>
       </offer>
       <offer sku="УТ-00019383">
         <name>Передатчик видео сигнала MAXON опциональный беспроводной MT-WX02T</name>
@@ -12199,7 +12188,7 @@
         <price>114420</price>
       </offer>
       <offer sku="00000032685">
-        <name>Перфоратор электрический Bosch GBH 240 Professional 0611272100</name>
+        <name>Перфоратор электрический BOSCH GBH 240 0611272100</name>
         <vendor>BOSCH</vendor>
         <barcodes>
           <barcode>3165140832205</barcode>
@@ -12563,7 +12552,7 @@
         <price>32900</price>
       </offer>
       <offer sku="00000032862">
-        <name>Машина шлифовальная угловая (болгарка) Bosch GWS 9-125 S 0601396102</name>
+        <name>Шлифмашина угловая (болгарка) электрическая BOSCH GWS 9-125 S 0601396102</name>
         <vendor>BOSCH</vendor>
         <barcodes>
           <barcode>3165140861038</barcode>

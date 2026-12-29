@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-29 15:14">
+<fm_catalog date="2026-12-29 15:44">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -1369,6 +1369,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6790</price>
+      </offer>
+      <offer sku="УТ-00012981">
+        <name>Доска гладильная Nika "BELL CLASSY 2" БК2 серый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075830936</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11990</price>
       </offer>
       <offer sku="УТ-00012982">
         <name>Доска гладильная Nika "BELL CLASSY 3" БК3 серый</name>
@@ -4101,6 +4112,17 @@
         </pickup-options>
         <price>7169</price>
       </offer>
+      <offer sku="УТ-00026332">
+        <name>Вешалка напольная Nika "КОМФОРТ 5" ВК5/МБ матово-белый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111516419</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8678</price>
+      </offer>
       <offer sku="УТ-00026340">
         <name>Сушилка напольная Nika СБ1/Б белый</name>
         <vendor>Nika</vendor>
@@ -4422,6 +4444,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>30661</price>
+      </offer>
+      <offer sku="УТ-00040254">
+        <name>Стол складной туристический Nika ТСТ/ЯС ясень черный</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111522991</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>11471</price>
       </offer>
       <offer sku="УТ-00040256">
         <name>Стул складной туристический Nika TC/ЯC ясень черный</name>
@@ -10691,6 +10724,17 @@
         </pickup-options>
         <price>6999</price>
       </offer>
+      <offer sku="00000025387">
+        <name>Вешалка настенная Nika ВН5/Ч черный</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4640047369560</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2136</price>
+      </offer>
       <offer sku="00000025436">
         <name>Сушилка напольная Nika СБ3/С серебристый</name>
         <vendor>Nika</vendor>
@@ -10745,6 +10789,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6700</price>
+      </offer>
+      <offer sku="00000025441">
+        <name>Табурет круглый Nika "ЭКОНОМ 2" ТЭ2/СК слоновая кость</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4620032741083</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4335</price>
       </offer>
       <offer sku="00000025445">
         <name>Тюбинг принтованный Nika "SPORT" ТБ2К-95/22 фиолетовый/зеленый</name>
@@ -16249,6 +16304,17 @@
         </pickup-options>
         <price>7520</price>
       </offer>
+      <offer sku="00000050361">
+        <name>Доска гладильная Nika "ВЕРОНА 1" ДВ1/1 с девушкой и лошадью</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075837874</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>31000</price>
+      </offer>
       <offer sku="00000050427">
         <name>Краскопульт электрический ЗУБР КПЭ-500</name>
         <vendor>ЗУБР</vendor>
@@ -20992,6 +21058,17 @@
         </pickup-options>
         <price>47200</price>
       </offer>
+      <offer sku="УТ-00040680">
+        <name>Стремянка Nika 4 ступ. СМ4 оранжевый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075830691</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12980</price>
+      </offer>
       <offer sku="УТ-00040681">
         <name>Стремянка Nika 3 ступ. СМ3 оранжевый</name>
         <vendor>Nika</vendor>
@@ -21002,6 +21079,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12500</price>
+      </offer>
+      <offer sku="УТ-00040682">
+        <name>Стремянка Nika 5 ступ. СМ5 оранжевый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075830707</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16828</price>
       </offer>
       <offer sku="УТ-00040683">
         <name>Стремянка Nika 6 ступ. СМ6 оранжевый</name>
@@ -22732,6 +22820,18 @@
         </pickup-options>
         <price>20462</price>
       </offer>
+      <offer sku="УТ-00055700">
+        <name>Вешалка настенная Nika ВНТ5/МС матово-серый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111515016</barcode>
+          <barcode>4630111540223</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>2777</price>
+      </offer>
       <offer sku="УТ-00055705">
         <name>Этажерка Nika ЭТ2/МС матово-серый</name>
         <vendor>Nika</vendor>
@@ -22804,6 +22904,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4390</price>
+      </offer>
+      <offer sku="УТ-00055911">
+        <name>Сиденье в ванну Nika "ЭКОНОМ" СВ1</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075830868</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4945</price>
+      </offer>
+      <offer sku="УТ-00055912">
+        <name>Сиденье в ванну пластмассовое Nika СВ4/Б белый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4640076021439</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4804</price>
       </offer>
       <offer sku="УТ-00055920">
         <name>Система гардеробная ЗМИ "ТОРОНТО 48Л" ГСТ48Л черная</name>
@@ -22922,6 +23044,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6800</price>
+      </offer>
+      <offer sku="УТ-00056025">
+        <name>Табурет круглый Nika "ФАБРИК 2" ТФ02/СК слоновая кость</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4620032741687</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>7120</price>
+      </offer>
+      <offer sku="УТ-00056026">
+        <name>Сиденье в ванну Nika "КЛАССИК" СВ2</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075830851</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8500</price>
       </offer>
       <offer sku="УТ-00056028">
         <name>Сиденье в ванну пластмассовое раздвижное Nika СВ5/Б белый</name>
@@ -23443,6 +23587,17 @@
         </pickup-options>
         <price>15988</price>
       </offer>
+      <offer sku="УТ-00059629">
+        <name>Доска гладильная Nika "SPORT" NST/4 шоколадный</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111518970</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>23500</price>
+      </offer>
       <offer sku="УТ-00059630">
         <name>Доска гладильная Nika "SPORT" NST/5 темно-лазурный</name>
         <vendor>Nika</vendor>
@@ -23464,6 +23619,28 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13990</price>
+      </offer>
+      <offer sku="УТ-00059637">
+        <name>Доска гладильная настольная Nika НД2Т (в ассортименте)</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111518598</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4990</price>
+      </offer>
+      <offer sku="УТ-00059638">
+        <name>Комплект детской мебели Nika КА2/СН сиреневый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111534666</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>15031</price>
       </offer>
       <offer sku="УТ-00059646">
         <name>Коврик для глажки белья Nika КГ/3 с линиями на сером</name>
@@ -23721,6 +23898,17 @@
         </pickup-options>
         <price>8900</price>
       </offer>
+      <offer sku="УТ-00059821">
+        <name>Сушилка напольная Nika СБТ18/РЗ розовое золото</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111514491</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>13999</price>
+      </offer>
       <offer sku="УТ-00059822">
         <name>Доска гладильная Nika Н4 (в ассортименте)</name>
         <vendor>Nika</vendor>
@@ -23742,6 +23930,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6500</price>
+      </offer>
+      <offer sku="УТ-00059829">
+        <name>Комплект детской мебели Nika КП2/ЗМ забавные медвежата</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111502672</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14580</price>
       </offer>
       <offer sku="УТ-00059834">
         <name>Дрель-шуруповерт аккумуляторная Bosch GSB 18V-65 06019N3100</name>
@@ -24314,6 +24513,17 @@
         </pickup-options>
         <price>7900</price>
       </offer>
+      <offer sku="УТ-00060532">
+        <name>Доска гладильная Nika Н5 (в ассортименте)</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4607075830073</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8899</price>
+      </offer>
       <offer sku="УТ-00060533">
         <name>Вешалка напольная Nika "КОМФОРТ 6" ВК6/З золотистый</name>
         <vendor>Nika</vendor>
@@ -24324,6 +24534,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>11900</price>
+      </offer>
+      <offer sku="УТ-00060534">
+        <name>Вешалка напольная Nika "КОМФОРТ 4" ВК4/МБ матово-белый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111516402</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9500</price>
       </offer>
       <offer sku="УТ-00060540">
         <name>Этажерка Nika ЭТ4/А коричневый</name>
@@ -24455,6 +24676,17 @@
         </pickup-options>
         <price>24280</price>
       </offer>
+      <offer sku="УТ-00061457">
+        <name>Доска гладильная Nika "ВАЛЕНСИЯ 1" НВ1Т/6 с линиями на сливовом</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111519069</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>33000</price>
+      </offer>
       <offer sku="УТ-00061459">
         <name>Доска гладильная Nika Н3МТ/П пудровый</name>
         <vendor>Nika</vendor>
@@ -24507,6 +24739,17 @@
         </pickup-options>
         <price>6000</price>
       </offer>
+      <offer sku="УТ-00061469">
+        <name>Сушилка настенная Nika СН90/Б белый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4640076021620</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6853</price>
+      </offer>
       <offer sku="УТ-00061472">
         <name>Доска гладильная Nika НТ11/4 с линиями на сером</name>
         <vendor>Nika</vendor>
@@ -24528,6 +24771,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13119</price>
+      </offer>
+      <offer sku="УТ-00061475">
+        <name>Сушилка напольная двухсекционная Nika СБ8П/МС матово-серый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111511995</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>12180</price>
       </offer>
       <offer sku="УТ-00061477">
         <name>Сиденье в ванну пластмассовое Nika СВ4/БЖ бежевый</name>
@@ -24619,6 +24873,28 @@
         </pickup-options>
         <price>7441</price>
       </offer>
+      <offer sku="УТ-00061760">
+        <name>Комплект детской мебели Nika КП2/Ф с феями</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111532600</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16800</price>
+      </offer>
+      <offer sku="УТ-00061761">
+        <name>Комплект детской мебели Nika КП2/Р с русалочкой</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111532679</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>14500</price>
+      </offer>
       <offer sku="УТ-00062693">
         <name>Стойка с туалетной щеткой RedBlu "Jupiter" DA7733300</name>
         <vendor>RedBlu</vendor>
@@ -24662,6 +24938,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>6230</price>
+      </offer>
+      <offer sku="УТ-00063251">
+        <name>Табурет круглый Nika "ФАБРИК 1" ТФ01/СС светло-серый</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4620032741786</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>8889</price>
       </offer>
       <offer sku="УТ-00063319">
         <name>Доска гладильная Nika БЮ1 (в ассортименте)</name>
@@ -26095,6 +26382,17 @@
         </pickup-options>
         <price>850</price>
       </offer>
+      <offer sku="УТ-00078023">
+        <name>Вешалка настенная Nika ВП6М/Ч черный</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4630111541442</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>6679</price>
+      </offer>
       <offer sku="УТ-00078025">
         <name>Стол журнальный Nika HHST2/3 ель умбра/черный</name>
         <vendor>Nika</vendor>
@@ -26807,6 +27105,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14908</price>
+      </offer>
+      <offer sku="УТ-00090993">
+        <name>Комплект детской мебели (КДМ1/2 ''скетч для девочек'')</name>
+        <vendor>Nika</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17800</price>
       </offer>
       <offer sku="УТ-00091004">
         <name>Батарейки GP 4 шт. 15ARA21-2CRSBC4</name>
@@ -28785,6 +29091,38 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>146300</price>
+      </offer>
+      <offer sku="УТ-00104825">
+        <name>Доска гладильная Nika Haushalt Sophy тефлон SF/PS пудровый</name>
+        <vendor>Nika</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>39000</price>
+      </offer>
+      <offer sku="УТ-00104826">
+        <name>Доска гладильная Nika Haushalt Sophy тефлон SF/L лавандовый</name>
+        <vendor>Nika</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>33000</price>
+      </offer>
+      <offer sku="УТ-00104827">
+        <name>Доска гладильная Nika "ВАЛЕНСИЯ 2" НВ2/13 со штрихами</name>
+        <vendor>Nika</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>37000</price>
+      </offer>
+      <offer sku="УТ-00104828">
+        <name>Доска гладильная Nika Haushalt Sophy тефлон SF/BO с бриллиантами оливковый</name>
+        <vendor>Nika</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>39000</price>
       </offer>
     </offers>
   </shop>

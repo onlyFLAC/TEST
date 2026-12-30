@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 14:10">
+<fm_catalog date="2026-12-30 14:39">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -19122,17 +19122,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13050</price>
-      </offer>
-      <offer sku="00000073693">
-        <name>Подставка для обуви с сиденьем ЗМИ "АЛЬФА 32" ПДОА32С белая</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4610093789032</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>9640</price>
       </offer>
       <offer sku="00000073885">
         <name>Дрель-шуруповерт аккумуляторная Bosch GSR 185-LI 06019K3000</name>

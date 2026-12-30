@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 10:45">
+<fm_catalog date="2026-12-30 11:14">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10795,17 +10795,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14999</price>
-      </offer>
-      <offer sku="00000025447">
-        <name>Тюбинг Nika Граффити ТБ2К-95 95 см мультиколор</name>
-        <vendor>Nika</vendor>
-        <barcodes>
-          <barcode>4640047365777</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>17990</price>
       </offer>
       <offer sku="00000025453">
         <name>Этажерка Nika ЭТ2/А коричневый</name>

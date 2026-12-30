@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 15:37">
+<fm_catalog date="2026-12-30 16:07">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10244,6 +10244,17 @@
         </pickup-options>
         <price>33990</price>
       </offer>
+      <offer sku="00000023859">
+        <name>Шлифмашина угловая (болгарка) CROWN CT13034</name>
+        <vendor>CROWN</vendor>
+        <barcodes>
+          <barcode>7640186249652</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>25700</price>
+      </offer>
       <offer sku="00000023865">
         <name>Машина шлифовальная угловая (болгарка) CROWN CT13290</name>
         <vendor>CROWN</vendor>
@@ -10781,6 +10792,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14999</price>
+      </offer>
+      <offer sku="00000025447">
+        <name>Тюбинг Nika Граффити ТБ2К-95 95 см мультиколор</name>
+        <vendor>Nika</vendor>
+        <barcodes>
+          <barcode>4640047365777</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>17990</price>
       </offer>
       <offer sku="00000025453">
         <name>Этажерка Nika ЭТ2/А коричневый</name>
@@ -12581,7 +12603,7 @@
         <pickup-options>
           <pickup-option id="PP1"/>
         </pickup-options>
-        <price>47790</price>
+        <price>47830</price>
       </offer>
       <offer sku="00000032865">
         <name>Шлифмашина угловая (болгарка) электрическая BOSCH GWX 14-125 06017B7000</name>
@@ -26944,6 +26966,14 @@
         </pickup-options>
         <price>182510</price>
       </offer>
+      <offer sku="УТ-00090916">
+        <name>Система кейсов BOSCH L-BOXX Contractor Set 3 1600A037DY</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>207000</price>
+      </offer>
       <offer sku="УТ-00090917">
         <name>Кейс для инструмента BOSCH L-BOXX Contractor 476 1600A037E1</name>
         <vendor>BOSCH</vendor>
@@ -27449,6 +27479,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>38950</price>
+      </offer>
+      <offer sku="УТ-00091561">
+        <name>Набор отверток BOSCH 6 шт 1600A027PM</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9550</price>
       </offer>
       <offer sku="УТ-00091562">
         <name>Отвертка с трещоткой BOSCH 1600A027PP</name>

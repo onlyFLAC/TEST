@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 11:43">
+<fm_catalog date="2026-12-30 12:13">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -5121,17 +5121,6 @@
         </pickup-options>
         <price>238790</price>
       </offer>
-      <offer sku="00000003688">
-        <name>Алюминиевые заклепки Pro-FIX, 4.8 х 18 мм, 50 шт, STAYER Professional</name>
-        <vendor>STAYER</vendor>
-        <barcodes>
-          <barcode>4034229113650</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>936</price>
-      </offer>
       <offer sku="00000003745">
         <name>Биметаллическое полотно по металлу, 24 TPI: универсальный рез, 300 мм, высококачественная быстрорежущая сталь Р6М5, 1 шт, ЗУБР БИМЕТАЛЛ-24</name>
         <vendor>ЗУБР</vendor>
@@ -8295,17 +8284,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>2710</price>
-      </offer>
-      <offer sku="00000015499">
-        <name>Заклепочник Matrix "ГАРМОШКА" 2.4-3.2-4-4.8-6.4 мм 40548</name>
-        <vendor>Matrix</vendor>
-        <barcodes>
-          <barcode>4044996158563</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>11990</price>
       </offer>
       <offer sku="00000015528">
         <name>Набор заклепок MATRIX RAL 9003 4х10 мм 50 шт. 40682</name>
@@ -18279,17 +18257,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4980</price>
-      </offer>
-      <offer sku="00000064373">
-        <name>Табурет круглый ЗМИ "ПЕНЕК ЛЕГКИЙ" 180 Т270 коричневый</name>
-        <vendor>ЗМИ</vendor>
-        <barcodes>
-          <barcode>4640011874526</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>4360</price>
       </offer>
       <offer sku="00000064375">
         <name>Табурет круглый ЗМИ "ПЕНЕК ЛЕГКИЙ" пыльная роза Т270</name>

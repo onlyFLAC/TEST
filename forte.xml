@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 13:12">
+<fm_catalog date="2026-12-30 13:41">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -4556,6 +4556,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>7790</price>
+      </offer>
+      <offer sku="00000000818">
+        <name>Насосная станция ВИХРЬ АСВ-800/24</name>
+        <vendor>Вихрь</vendor>
+        <barcodes>
+          <barcode>4606059015727</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>54190</price>
       </offer>
       <offer sku="00000000889">
         <name>Тепловентилятор Ресанта ТВК-1 67/2/3</name>
@@ -22213,6 +22224,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>29900</price>
+      </offer>
+      <offer sku="УТ-00052078">
+        <name>Сетев. Настольная пила Einhell TC-TS 8 I (4340412)</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>79900</price>
       </offer>
       <offer sku="УТ-00052702">
         <name>Станок для заточки цепей Einhell GC-CS 85 E Set 4499924</name>

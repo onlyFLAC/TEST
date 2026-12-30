@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 20:59">
+<fm_catalog date="2026-12-30 21:28">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -21992,17 +21992,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>32800</price>
-      </offer>
-      <offer sku="УТ-00049405">
-        <name>Пистолет гвоздезабивной аккумуляторный P.I.T. 93250-Li</name>
-        <vendor>P.I.T.</vendor>
-        <barcodes>
-          <barcode>4870006905410</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>33800</price>
       </offer>
       <offer sku="УТ-00049433">
         <name>Триммер аккумуляторный P.I.T. 51120-Li</name>

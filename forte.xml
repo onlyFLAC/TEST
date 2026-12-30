@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 09:17">
+<fm_catalog date="2026-12-30 09:46">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -12081,6 +12081,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>55332</price>
+      </offer>
+      <offer sku="00000032620">
+        <name>Нивелир лазерный GLL 3-80CG+BM1+12V+L-BOXX</name>
+        <vendor>BOSCH</vendor>
+        <barcodes>
+          <barcode>3165140888424</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>407864</price>
       </offer>
       <offer sku="00000032628">
         <name>Нивелир оптический GOL 20 D 0601068400 Bosch</name>
@@ -25845,6 +25856,14 @@
         </pickup-options>
         <price>18580</price>
       </offer>
+      <offer sku="УТ-00072582">
+        <name>Клещи сантехнические KNIPEX 88 01 250</name>
+        <vendor>KNIPEX</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>19400</price>
+      </offer>
       <offer sku="УТ-00072585">
         <name>Пинцет для прецизионных работ KNIPEX 92 28 71 ESD</name>
         <vendor>KNIPEX</vendor>
@@ -27337,6 +27356,14 @@
         </pickup-options>
         <price>4510</price>
       </offer>
+      <offer sku="УТ-00091525">
+        <name>Отвертка BOSCH SL5.5 x 100 мм 1600A01TG0</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4730</price>
+      </offer>
       <offer sku="УТ-00091526">
         <name>Отвертка BOSCH SL6.5 1600A01TG1</name>
         <vendor>BOSCH</vendor>
@@ -27352,6 +27379,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4580</price>
+      </offer>
+      <offer sku="УТ-00091528">
+        <name>Отвертка крестовая BOSCH PH2x125 1600A01TG3</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>5130</price>
       </offer>
       <offer sku="УТ-00091529">
         <name>Набор шестигранников BOSCH 9 шт 1600A01TH5</name>
@@ -27376,6 +27411,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>8800</price>
+      </offer>
+      <offer sku="УТ-00091534">
+        <name>Отвертка PZ2x124 BOSCH PZ2x124 1600A01V08</name>
+        <vendor>BOSCH</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>4330</price>
       </offer>
       <offer sku="УТ-00091535">
         <name>Набор отверток BOSCH 6 шт. 1600A01V09</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-30 14:39">
+<fm_catalog date="2026-12-30 15:08">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -13802,17 +13802,6 @@
         </pickup-options>
         <price>7350</price>
       </offer>
-      <offer sku="00000035409">
-        <name>Набор сабельных пилок Bosch S1542K 2 шт. 2608650681</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140016773</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3999</price>
-      </offer>
       <offer sku="00000035420">
         <name>Набор пилок для сабельной пилы Bosch S1211K 5 шт. 2608652900</name>
         <vendor>BOSCH</vendor>
@@ -19122,6 +19111,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>13050</price>
+      </offer>
+      <offer sku="00000073693">
+        <name>Подставка для обуви с сиденьем ЗМИ "АЛЬФА 32" ПДОА32С белая</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4610093789032</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9640</price>
       </offer>
       <offer sku="00000073885">
         <name>Дрель-шуруповерт аккумуляторная Bosch GSR 185-LI 06019K3000</name>

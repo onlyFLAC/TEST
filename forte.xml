@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2027-01-01 02:43">
+<fm_catalog date="2027-01-01 03:12">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -28086,14 +28086,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>16390</price>
-      </offer>
-      <offer sku="УТ-00093428">
-        <name>KRAFTOOL Electrо 76 мм, магнитный уровень (34786)</name>
-        <vendor>KRAFTOOL</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>7730</price>
       </offer>
       <offer sku="УТ-00093438">
         <name>KRAFTOOL 25 мм, 5 шт, сегментированные лезвия (09602-25-S5)</name>

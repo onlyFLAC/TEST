@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-31 08:41">
+<fm_catalog date="2026-12-31 09:10">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -754,6 +754,17 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>19190</price>
+      </offer>
+      <offer sku="УТ-00005969">
+        <name>Уровень тип 80АS-2, 120 см, 3 глазка STABILA 19173</name>
+        <vendor>STABILA</vendor>
+        <barcodes>
+          <barcode>4005069191733</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>29080</price>
       </offer>
       <offer sku="УТ-00005971">
         <name>Уровень тип 80АS-2, 60 см, 3 глазка STABILA 19170</name>
@@ -24013,6 +24024,17 @@
         </pickup-options>
         <price>53140</price>
       </offer>
+      <offer sku="УТ-00060053">
+        <name>Трап душевой GAPPO 70х500 мм хром G85007-3</name>
+        <vendor>GAPPO</vendor>
+        <barcodes>
+          <barcode>6959477696688</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>24990</price>
+      </offer>
       <offer sku="УТ-00060058">
         <name>Мыльница Gappo золотой сатин с держателем G30902-3</name>
         <vendor>GAPPO</vendor>
@@ -25985,6 +26007,14 @@
         </pickup-options>
         <price>70965</price>
       </offer>
+      <offer sku="УТ-00074598">
+        <name>Клещи для загибания металла Bessey D331-22</name>
+        <vendor>Bessey</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>32905</price>
+      </offer>
       <offer sku="УТ-00074824">
         <name>Дрель-шуруповерт аккумуляторная IVT в кейсе (1 акб*2 Ач) ICSD 20/2-65 BMC</name>
         <vendor>IVT</vendor>
@@ -26768,14 +26798,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>982</price>
-      </offer>
-      <offer sku="УТ-00089439">
-        <name>Стойка душевая GAPPO оружейная сталь G2499-39</name>
-        <vendor>GAPPO</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>105600</price>
       </offer>
       <offer sku="УТ-00089479">
         <name>Стойка душевая GAPPO золотой сатин G2448-3</name>

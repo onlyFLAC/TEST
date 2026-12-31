@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-31 14:33">
+<fm_catalog date="2026-12-31 15:02">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -11767,17 +11767,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>80130</price>
-      </offer>
-      <offer sku="00000032522">
-        <name>Лобзик электрический Bosch PST 650 06033A0720</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140653275</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>44260</price>
       </offer>
       <offer sku="00000032523">
         <name>Пила отрезная BOSCH GCO 14-24 J 0601B37200</name>

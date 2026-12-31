@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-31 11:07">
+<fm_catalog date="2026-12-31 11:36">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -22616,6 +22616,14 @@
         </pickup-options>
         <price>45200</price>
       </offer>
+      <offer sku="УТ-00055379">
+        <name>Насадки на мультидвиг 4465010</name>
+        <vendor>Einhell</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>10610</price>
+      </offer>
       <offer sku="УТ-00055405">
         <name>Краскопульт электрический WAGNER W690 Flexio KIT 2412558</name>
         <vendor>WAGNER</vendor>
@@ -23210,6 +23218,14 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>51700</price>
+      </offer>
+      <offer sku="УТ-00058071">
+        <name>Лобзик электрический ПМ3 -650ЭА ИДФР298256004-01</name>
+        <vendor>Фиолент</vendor>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>16000</price>
       </offer>
       <offer sku="УТ-00058177">
         <name>MIG Инверторные полуавтоматы MIG 250 (N2S82)</name>

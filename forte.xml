@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-31 11:36">
+<fm_catalog date="2026-12-31 12:06">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -10379,17 +10379,6 @@
         </pickup-options>
         <price>25900</price>
       </offer>
-      <offer sku="00000024802">
-        <name>Рубанок сетевой ALTECO PL 650 30123</name>
-        <vendor>ALTECO</vendor>
-        <barcodes>
-          <barcode>4870216454302</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>28500</price>
-      </offer>
       <offer sku="00000024804">
         <name>Пила сабельная электрическая ALTECO RS 0514 27884</name>
         <vendor>ALTECO</vendor>
@@ -18085,6 +18074,17 @@
         </pickup-options>
         <price>18520</price>
       </offer>
+      <offer sku="00000064350">
+        <name>Вешалка напольная разборная ЗМИ "Луч 3" ВНП338 Черный</name>
+        <vendor>ЗМИ</vendor>
+        <barcodes>
+          <barcode>4640011876896</barcode>
+        </barcodes>
+        <pickup-options>
+          <pickup-option id="PP1"/>
+        </pickup-options>
+        <price>9255</price>
+      </offer>
       <offer sku="00000064351">
         <name>Вешалка напольная разборная ЗМИ "ЛУЧ 5" белая ВНП361/Б</name>
         <vendor>ЗМИ</vendor>
@@ -19877,14 +19877,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>300</price>
-      </offer>
-      <offer sku="УТ-00000806">
-        <name>Заглушка никелированная Emirplast НР 1/2" 35330007001210</name>
-        <vendor>Emirplast</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>230</price>
       </offer>
       <offer sku="УТ-00000847">
         <name>Барабан стартера для бензореза STIHL TS 700, TS 800, TS 460 42241901001</name>
@@ -22617,7 +22609,7 @@
         <price>45200</price>
       </offer>
       <offer sku="УТ-00055379">
-        <name>Насадки на мультидвиг 4465010</name>
+        <name>Насадки на мультидвигатель Einhell для RT-MG 4465010</name>
         <vendor>Einhell</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -23220,7 +23212,7 @@
         <price>51700</price>
       </offer>
       <offer sku="УТ-00058071">
-        <name>Лобзик электрический ПМ3 -650ЭА ИДФР298256004-01</name>
+        <name>Лобзик электрический Фиолент ПМ3-650ЭА ИДФР298256004-01</name>
         <vendor>Фиолент</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>
@@ -28389,7 +28381,7 @@
         <price>61900</price>
       </offer>
       <offer sku="УТ-00095790">
-        <name>Бесщеточная аккумуляторная цепная пила CCS 21-25 BL Solo ALTECO</name>
+        <name>Пила цепная аккумуляторная ALTECO CCS 21-25 BL Solo (без АКБ и ЗУ)</name>
         <vendor>ALTECO</vendor>
         <pickup-options>
           <pickup-option id="PP1"/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-31 17:57">
+<fm_catalog date="2026-12-31 18:26">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -9549,17 +9549,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4390</price>
-      </offer>
-      <offer sku="00000021752">
-        <name>Кисть плоская Сибртех 100 мм 82266</name>
-        <vendor>Сибртех</vendor>
-        <barcodes>
-          <barcode>4044996141336</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>717</price>
       </offer>
       <offer sku="00000021804">
         <name>Кисть плоская MTX "Евро 4" 83057</name>

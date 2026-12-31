@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2026-12-31 19:54">
+<fm_catalog date="2026-12-31 20:23">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -27596,14 +27596,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>14420</price>
-      </offer>
-      <offer sku="УТ-00091595">
-        <name>Отвертка с трещоткой BOSCH PH2х90 мм 1600A02Z9S</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5030</price>
       </offer>
       <offer sku="УТ-00091596">
         <name>Набор отверток с трещоткой и T-образной рукояткой BOSCH 22 шт. 1600A02Z9T</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2027-01-01 15:23">
+<fm_catalog date="2027-01-01 15:52">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -27842,14 +27842,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>12888</price>
-      </offer>
-      <offer sku="УТ-00092180">
-        <name>Фильтр предварительной очистки BOSCH GAS 12-25 PL 2608000700</name>
-        <vendor>BOSCH</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>15316</price>
       </offer>
       <offer sku="УТ-00092188">
         <name>Bosch набор бит 2608522517 36 шт</name>

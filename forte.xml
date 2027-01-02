@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2027-01-02 08:27">
+<fm_catalog date="2027-01-02 08:56">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -19740,17 +19740,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>4820</price>
-      </offer>
-      <offer sku="УТ-00000489">
-        <name>Горелка газовая ЗУБР ГРМ-200 55556</name>
-        <vendor>ЗУБР</vendor>
-        <barcodes>
-          <barcode>4606373432378</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>5930</price>
       </offer>
       <offer sku="УТ-00000490">
         <name>ЗУБР УД-3, HEX 32 - круг 30мм, удлинитель, набор 2 шт</name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2027-01-02 22:05">
+<fm_catalog date="2027-01-02 22:34">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -14704,17 +14704,6 @@
         </pickup-options>
         <price>3790</price>
       </offer>
-      <offer sku="00000036902">
-        <name>Фреза пазовая BOSCH 18/25 мм 2608628389</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140358507</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>3991</price>
-      </offer>
       <offer sku="00000036903">
         <name>Фреза пазовая BOSCH 20/8 мм 2608628390</name>
         <vendor>BOSCH</vendor>
@@ -24129,17 +24118,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>15740</price>
-      </offer>
-      <offer sku="УТ-00060284">
-        <name>Смеситель для кухни Frap нержавеющая сталь F40899</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477622816</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>12140</price>
       </offer>
       <offer sku="УТ-00060328">
         <name>Полотенцедержатель Frap 302 черный F30201</name>

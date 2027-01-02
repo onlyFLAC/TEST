@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2027-01-02 13:19">
+<fm_catalog date="2027-01-02 13:48">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -13306,17 +13306,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>3165</price>
-      </offer>
-      <offer sku="00000034629">
-        <name>Набор пилок для лобзика BOSCH T244D 5 шт. 2608630058</name>
-        <vendor>BOSCH</vendor>
-        <barcodes>
-          <barcode>3165140006859</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>2690</price>
       </offer>
       <offer sku="00000034630">
         <name>5 ЛОБЗИКОВЫХ ПИЛОК T 119 ВО, HCS</name>
@@ -27991,14 +27980,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>56920</price>
-      </offer>
-      <offer sku="УТ-00092991">
-        <name>Гайковерт аккумуляторный STEHER CWB-1000-41</name>
-        <vendor>STEHER</vendor>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>91590</price>
       </offer>
       <offer sku="УТ-00093243">
         <name>KRAFTOOL Kayman, просекатель для монтажа металлических профилей (31352)</name>

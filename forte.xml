@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fm_catalog date="2027-01-02 16:14">
+<fm_catalog date="2027-01-02 16:43">
   <shop>
     <merchant-id>ACJn9EZp0Na9VBnG9A</merchant-id>
     <offers>
@@ -24238,17 +24238,6 @@
           <pickup-option id="PP1"/>
         </pickup-options>
         <price>23080</price>
-      </offer>
-      <offer sku="УТ-00060481">
-        <name>Смеситель для раковины Frap оружейная сталь F1062-9</name>
-        <vendor>Frap</vendor>
-        <barcodes>
-          <barcode>6959477625749</barcode>
-        </barcodes>
-        <pickup-options>
-          <pickup-option id="PP1"/>
-        </pickup-options>
-        <price>29050</price>
       </offer>
       <offer sku="УТ-00060509">
         <name>Табурет круглый Nika "ФАБРИК 1" ТФ01/СК слоновая кость</name>
